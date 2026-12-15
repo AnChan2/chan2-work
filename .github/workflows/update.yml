@@ -1,11 +1,10 @@
-yaml
-name: collect
+name: 자료 수집
 
 on:
   schedule:
-    # every day at 08:00 KST = 23:00 UTC
+    # 매일 오전 8시(한국시간) = 23:00 UTC
     - cron: "0 23 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # Actions 탭에서 수동 실행 가능
 
 permissions:
   contents: write
@@ -23,13 +22,13 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Run collector
+      - name: 수집 실행
         run: python collect.py
 
-      - name: Save data.json
+      - name: 바뀐 data.json 저장
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data.json
-          git diff --cached --quiet || git commit -m "update data $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "자료 갱신 $(date -u +%F)"
           git push
