@@ -1,4 +1,4 @@
-name: collect
+name: 자료 수집
 
 on:
   schedule:
