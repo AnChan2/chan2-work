@@ -85,7 +85,7 @@ def from_links(src):
     skip_titles = set(src.get("skip_titles", []))
     base = url.split("#")[0]
 
-    items, seen, js_links = [], set(), 0
+    items, seen, js_links, real_links = [], set(), 0, 0
     for a in root.find_all("a", href=True):
         href = a["href"].strip()
         if href.startswith("javascript:"):
@@ -93,6 +93,7 @@ def from_links(src):
             continue
         if href.startswith(("#", "mailto:", "tel:")):
             continue
+        real_links += 1
         title = " ".join(a.get_text(" ", strip=True).split())
         if not title or title in skip_titles:
             continue
@@ -107,7 +108,7 @@ def from_links(src):
         items.append({"title": title, "link": link, "date": row_date(a)})
 
     errors = []
-    if not items and js_links:
+    if not items and js_links and not real_links:
         errors.append(f"{url} -> 자바스크립트 링크라 주소를 읽지 못함")
     return items, errors
 

@@ -61,17 +61,8 @@
       "id": "busan",
       "name": "부산광역시",
       "home": "https://www.busan.go.kr",
-      "note": "통합 공지사항 + 자료실 (검색어 필터 사용, 주소 형식 미확인)",
+      "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "sources": [
-        {
-          "type": "links",
-          "url": "https://www.busan.go.kr/nbnews?curPage=1&srchText=세부평가기준",
-          "keywords": [
-            "평가기준",
-            "사업수행능력"
-          ],
-          "link_regex": "/nbnews/\\d+"
-        },
         {
           "type": "links",
           "url": "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준",
@@ -82,7 +73,7 @@
           "link_regex": "/bireference/\\d+"
         }
       ],
-      "url": "https://www.busan.go.kr/nbnews"
+      "url": "https://www.busan.go.kr/depart/bireference"
     },
     {
       "id": "daegu",
@@ -99,7 +90,43 @@
       "sources": [
         {
           "type": "links",
-          "url": "https://www.incheon.go.kr/build/BU050203",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=1",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/build/BU050203/\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=2",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/build/BU050203/\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=3",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/build/BU050203/\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=4",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/build/BU050203/\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=5",
           "keywords": [
             "평가기준",
             "사업수행능력"
