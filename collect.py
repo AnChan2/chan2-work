@@ -30,6 +30,18 @@ def today():
     return datetime.now(KST).strftime("%Y-%m-%d")
 
 
+def passes(title, src):
+    """제목 필터. keywords(하나라도), require(모두), exclude(하나라도 있으면 제외)."""
+    kw = src.get("keywords") or []
+    if kw and not any(k in title for k in kw):
+        return False
+    if any(r not in title for r in src.get("require", [])):
+        return False
+    if any(x in title for x in src.get("exclude", [])):
+        return False
+    return True
+
+
 def get(url, verify=True, tries=4):
     """접속이 끊기거나 느린 사이트가 있어서 몇 번 다시 시도한다."""
     last = None
@@ -59,6 +71,8 @@ def from_feed(src):
                 date = None
                 if e.get("published_parsed"):
                     date = datetime(*e.published_parsed[:6]).strftime("%Y-%m-%d")
+                if not passes((e.get("title") or "").strip(), src):
+                    continue
                 items.append({
                     "title": (e.get("title") or "").strip(),
                     "link": e.get("link", ""),
@@ -107,7 +121,7 @@ def from_links(src):
         title = " ".join(a.get_text(" ", strip=True).split())
         if not title or title in skip_titles:
             continue
-        if keywords and not any(k in title for k in keywords):
+        if not passes(title, src):
             continue
         link = urljoin(url, href).split("#")[0].split("?")[0]
         if link_rx and not link_rx.search(link):
@@ -165,6 +179,13 @@ def run_site(site, prev):
                 ok_sources += 1
         except Exception as ex:
             errors.append(f"{src.get('url') or src.get('urls')} -> {ex}")
+
+    filters = [x for x in site.get("sources", []) if x["type"] != "hash"]
+    if filters:
+        merged = {
+            k: v for k, v in merged.items()
+            if k.startswith("hash:") or any(passes(v["title"], f) for f in filters)
+        }
 
     for it in fetched:
         iid = it.get("id") or it["link"]

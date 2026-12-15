@@ -12,6 +12,20 @@
             "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
             "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
             "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5/feed"
+          ],
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
           ]
         },
         {
@@ -19,41 +33,48 @@
           "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
           "container": "#sub_centent",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
           "skip_titles": [
             "사업수행능력 세부평가 기준",
             "건설엔지니어링 및 시공평가"
           ],
-          "link_regex": "/archives/\\d+"
+          "link_regex": "/archives/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         },
         {
           "type": "links",
           "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
           "container": "#sub_centent",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
           "skip_titles": [
             "사업수행능력 세부평가 기준",
             "건설엔지니어링 및 시공평가"
           ],
-          "link_regex": "/archives/\\d+"
-        }
-      ]
-    },
-    {
-      "id": "seoul-review",
-      "name": "서울특별시 평가기준 심의 안내 페이지",
-      "home": "https://www.seoul.go.kr",
-      "url": "https://news.seoul.go.kr/citybuild/?p=523731",
-      "sources": [
-        {
-          "type": "hash",
-          "url": "https://news.seoul.go.kr/citybuild/?p=523731",
-          "selector": "#sub_centent"
+          "link_regex": "/archives/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         }
       ]
     },
@@ -67,10 +88,20 @@
           "type": "links",
           "url": "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "/bireference/\\d+"
+          "link_regex": "/bireference/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         }
       ],
       "url": "https://www.busan.go.kr/depart/bireference"
@@ -92,46 +123,96 @@
           "type": "links",
           "url": "https://www.incheon.go.kr/build/BU050203?curPage=1",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "/build/BU050203/\\d+"
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         },
         {
           "type": "links",
           "url": "https://www.incheon.go.kr/build/BU050203?curPage=2",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "/build/BU050203/\\d+"
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         },
         {
           "type": "links",
           "url": "https://www.incheon.go.kr/build/BU050203?curPage=3",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "/build/BU050203/\\d+"
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         },
         {
           "type": "links",
           "url": "https://www.incheon.go.kr/build/BU050203?curPage=4",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "/build/BU050203/\\d+"
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         },
         {
           "type": "links",
           "url": "https://www.incheon.go.kr/build/BU050203?curPage=5",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "/build/BU050203/\\d+"
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         }
       ],
       "url": "https://www.incheon.go.kr/build/BU050203"
@@ -153,10 +234,20 @@
           "type": "links",
           "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634",
           "keywords": [
-            "평가기준",
-            "사업수행능력"
+            "세부평가기준"
           ],
-          "link_regex": "boardNormalView\\.do"
+          "link_regex": "boardNormalView\\.do",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
         }
       ],
       "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634"
