@@ -61,36 +61,78 @@
       "id": "busan",
       "name": "부산광역시",
       "home": "https://www.busan.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "통합 공지사항 + 자료실 (검색어 필터 사용, 주소 형식 미확인)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.busan.go.kr/nbnews?curPage=1&srchText=세부평가기준",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/nbnews/\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/bireference/\\d+"
+        }
+      ],
+      "url": "https://www.busan.go.kr/nbnews"
     },
     {
       "id": "daegu",
       "name": "대구광역시",
       "home": "https://www.daegu.go.kr",
-      "note": "게시판 주소 확인 필요",
+      "note": "고시/공고 시스템(sido.daegu.go.kr)에 올라옴 - 수집 방법 검토 필요",
       "sources": []
     },
     {
       "id": "incheon",
       "name": "인천광역시",
       "home": "https://www.incheon.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "건설 > 기술정보 게시판",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "/build/BU050203/\\d+"
+        }
+      ],
+      "url": "https://www.incheon.go.kr/build/BU050203"
     },
     {
       "id": "gwangju",
       "name": "광주광역시",
       "home": "https://www.gwangju.go.kr",
-      "note": "게시판 주소 확인 필요",
+      "note": "게시판을 찾지 못함 - 주소 확인 필요",
       "sources": []
     },
     {
       "id": "daejeon",
       "name": "대전광역시",
       "home": "https://www.daejeon.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "공고 게시판(추정 주소, 확인 필요)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "link_regex": "boardNormalView\\.do"
+        }
+      ],
+      "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634"
     },
     {
       "id": "ulsan",

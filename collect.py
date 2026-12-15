@@ -59,6 +59,21 @@ def from_feed(src):
     return items, errors
 
 
+DATE_RX = re.compile(r"(20\d{2})[-./](\d{1,2})[-./](\d{1,2})")
+
+
+def row_date(a):
+    """링크가 들어 있는 목록 행(tr/li)에서 YYYY-MM-DD 날짜를 찾는다."""
+    row = a.find_parent(["tr", "li"])
+    if not row:
+        return None
+    m = DATE_RX.search(row.get_text(" ", strip=True))
+    if not m:
+        return None
+    y, mo, d = (int(x) for x in m.groups())
+    return f"{y:04d}-{mo:02d}-{d:02d}"
+
+
 def from_links(src):
     url = src["url"]
     r = get(url, src.get("verify", True))
@@ -89,7 +104,7 @@ def from_links(src):
         if link == base or link in seen:
             continue
         seen.add(link)
-        items.append({"title": title, "link": link, "date": None})
+        items.append({"title": title, "link": link, "date": row_date(a)})
 
     errors = []
     if not items and js_links:
@@ -161,7 +176,7 @@ def run_site(site, prev):
 
     items = sorted(
         merged.values(),
-        key=lambda i: (i.get("date") or i["first_seen"], i["first_seen"]),
+        key=lambda i: (i.get("date") or "", i["first_seen"]),
         reverse=True,
     )[:MAX_ITEMS]
 
