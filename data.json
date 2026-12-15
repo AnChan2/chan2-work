@@ -1,0 +1,279 @@
+{
+  "updated_at": "2026-12-15T16:33+09:00",
+  "sites": [
+    {
+      "id": "seoul",
+      "name": "서울특별시",
+      "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
+      "home": "https://www.seoul.go.kr",
+      "note": "",
+      "status": "ok",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": "2026-12-15T16:33+09:00",
+      "errors": [],
+      "items": [
+        {
+          "id": "https://news.seoul.go.kr/citybuild/archives/510325",
+          "title": "사업수행능력 면접평가공개(응봉)",
+          "link": "https://news.seoul.go.kr/citybuild/archives/510325",
+          "date": "2020-10-19",
+          "first_seen": "2026-12-15",
+          "baseline": true
+        },
+        {
+          "id": "https://news.seoul.go.kr/citybuild/archives/233952",
+          "title": "별내선 사후환경영향조사 용역 사업수행능력 수행실적평가서 제출양식 수정 안내",
+          "link": "https://news.seoul.go.kr/citybuild/archives/233952",
+          "date": "2017-01-12",
+          "first_seen": "2026-12-15",
+          "baseline": true
+        },
+        {
+          "id": "https://news.seoul.go.kr/citybuild/archives/233867",
+          "title": "별내선 사후환경영향조사 용역 사업수행능력 세부평가기준(안) 공개 및 의견수렴",
+          "link": "https://news.seoul.go.kr/citybuild/archives/233867",
+          "date": "2016-12-16",
+          "first_seen": "2026-12-15",
+          "baseline": true
+        },
+        {
+          "id": "https://news.seoul.go.kr/citybuild/archives/227892",
+          "title": "서울특별시 건설공사 계측관리용역 사업수행능력 세부평가기준(안) 공개 및 의견수렴",
+          "link": "https://news.seoul.go.kr/citybuild/archives/227892",
+          "date": "2015-05-22",
+          "first_seen": "2026-12-15",
+          "baseline": true
+        },
+        {
+          "id": "https://news.seoul.go.kr/citybuild/archives/215735",
+          "title": "서울특별시 기술용역 사업수행능력 세부평가기준(2014.6.19.시행)",
+          "link": "https://news.seoul.go.kr/citybuild/archives/215735",
+          "date": "2014-06-18",
+          "first_seen": "2026-12-15",
+          "baseline": true
+        },
+        {
+          "id": "https://news.seoul.go.kr/citybuild/archives/214120",
+          "title": "서울특별시 기술용역 사업수행능력 평가세부기준 개정",
+          "link": "https://news.seoul.go.kr/citybuild/archives/214120",
+          "date": "2013-11-01",
+          "first_seen": "2026-12-15",
+          "baseline": true
+        }
+      ]
+    },
+    {
+      "id": "seoul-review",
+      "name": "서울특별시 평가기준 심의 안내 페이지",
+      "url": "https://news.seoul.go.kr/citybuild/?p=523731",
+      "home": "https://www.seoul.go.kr",
+      "note": "",
+      "status": "ok",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": "2026-12-15T16:33+09:00",
+      "errors": [],
+      "items": [
+        {
+          "id": "hash:9053937b4b1ca471",
+          "title": "페이지 내용 변경 감지",
+          "link": "https://news.seoul.go.kr/citybuild/?p=523731",
+          "date": null,
+          "first_seen": "2026-12-15",
+          "baseline": true
+        }
+      ]
+    },
+    {
+      "id": "busan",
+      "name": "부산광역시",
+      "url": "https://www.busan.go.kr",
+      "home": "https://www.busan.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "daegu",
+      "name": "대구광역시",
+      "url": "https://www.daegu.go.kr",
+      "home": "https://www.daegu.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "incheon",
+      "name": "인천광역시",
+      "url": "https://www.incheon.go.kr",
+      "home": "https://www.incheon.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "gwangju",
+      "name": "광주광역시",
+      "url": "https://www.gwangju.go.kr",
+      "home": "https://www.gwangju.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "daejeon",
+      "name": "대전광역시",
+      "url": "https://www.daejeon.go.kr",
+      "home": "https://www.daejeon.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "ulsan",
+      "name": "울산광역시",
+      "url": "https://www.ulsan.go.kr",
+      "home": "https://www.ulsan.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "sejong",
+      "name": "세종특별자치시",
+      "url": "https://www.sejong.go.kr",
+      "home": "https://www.sejong.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "gyeonggi",
+      "name": "경기도",
+      "url": "https://www.gg.go.kr",
+      "home": "https://www.gg.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "gangwon",
+      "name": "강원특별자치도",
+      "url": "https://www.provin.gangwon.kr",
+      "home": "https://www.provin.gangwon.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "chungbuk",
+      "name": "충청북도",
+      "url": "https://www.chungbuk.go.kr",
+      "home": "https://www.chungbuk.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "chungnam",
+      "name": "충청남도",
+      "url": "https://www.chungnam.go.kr",
+      "home": "https://www.chungnam.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "jeonbuk",
+      "name": "전북특별자치도",
+      "url": "https://www.jeonbuk.go.kr",
+      "home": "https://www.jeonbuk.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "jeonnam",
+      "name": "전라남도",
+      "url": "https://www.jeonnam.go.kr",
+      "home": "https://www.jeonnam.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "gyeongbuk",
+      "name": "경상북도",
+      "url": "https://www.gb.go.kr",
+      "home": "https://www.gb.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "gyeongnam",
+      "name": "경상남도",
+      "url": "https://www.gyeongnam.go.kr",
+      "home": "https://www.gyeongnam.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    },
+    {
+      "id": "jeju",
+      "name": "제주특별자치도",
+      "url": "https://www.jeju.go.kr",
+      "home": "https://www.jeju.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "status": "pending",
+      "checked_at": "2026-12-15T16:33+09:00",
+      "last_success": null,
+      "errors": [],
+      "items": []
+    }
+  ]
+}
