@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사업수행능력 세부평가기준 모니터</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --ink: #17222b;
+    --muted: #5d6b77;
+    --line: #d5dde3;
+    --bg: #f6f8fa;
+    --panel: #ffffff;
+    --accent: #0b5c8f;
+    --new: #c2410c;
+    --new-bg: #fff1e6;
+    --ok: #1f7a4d;
+    --warn: #9a6700;
+    --err: #b42318;
+    --idle: #6b7782;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+    line-height: 1.55;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: .95rem; }
+  .bar {
+    display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
+    padding: 12px 0; margin-bottom: 8px; border-bottom: 1px solid var(--line);
+    font-size: .92rem;
+  }
+  .bar label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .bar .spacer { flex: 1; }
+  .summary b { font-variant-numeric: tabular-nums; }
+  details.site {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-top: 8px;
+  }
+  details.site > summary {
+    list-style: none; cursor: pointer;
+    display: grid; grid-template-columns: 9.5em 1fr auto; gap: 4px 14px;
+    align-items: baseline; padding: 12px 14px;
+  }
+  details.site > summary::-webkit-details-marker { display: none; }
+  details.site > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  .name { font-weight: 650; }
+  .latest { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .latest.has-new { color: var(--ink); }
+  .chip {
+    font-size: .78rem; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor;
+    white-space: nowrap;
+  }
+  .chip.ok { color: var(--ok); }
+  .chip.partial, .chip.empty { color: var(--warn); }
+  .chip.error { color: var(--err); }
+  .chip.pending { color: var(--idle); }
+  .chip.new { color: var(--new); background: var(--new-bg); border-color: var(--new); font-weight: 650; }
+  .detail { padding: 0 14px 14px; border-top: 1px solid var(--line); }
+  .detail .meta { color: var(--muted); font-size: .85rem; margin: 10px 0; }
+  .detail .meta a { color: var(--accent); }
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li {
+    display: grid; grid-template-columns: 6.5em 1fr; gap: 10px;
+    padding: 8px 0; border-bottom: 1px solid var(--line);
+  }
+  ul.items li:last-child { border-bottom: 0; }
+  ul.items time { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
+  ul.items a { color: var(--ink); text-decoration: none; }
+  ul.items a:hover { color: var(--accent); text-decoration: underline; }
+  .errs { margin: 10px 0 0; padding: 8px 10px; background: #fef3f2; color: var(--err); font-size: .8rem; border-radius: 4px; word-break: break-all; }
+  .empty-msg, .load-err { color: var(--muted); padding: 24px 0; }
+  @media (max-width: 600px) {
+    details.site > summary { grid-template-columns: 1fr auto; }
+    .latest { grid-column: 1 / -1; grid-row: 2; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>사업수행능력 세부평가기준 모니터</h1>
+  <p class="sub">광역지자체가 올리는 건설엔지니어링사업자 사업수행능력 세부평가기준 관련 게시물을 매일 확인합니다.</p>
+
+  <div class="bar">
+    <span class="summary" id="summary"></span>
+    <span class="spacer"></span>
+    <label><input type="checkbox" id="onlyNew"> 새 항목이 있는 곳만 보기</label>
+    <label><input type="checkbox" id="hidePending"> 수집 준비 중인 곳 숨기기</label>
+  </div>
+
+  <div id="list"><p class="load-err">불러오는 중…</p></div>
+</main>
+
+<script>
+const NEW_DAYS = 14;
+const STATUS = {
+  ok: "정상", partial: "일부 실패", empty: "항목 없음",
+  error: "수집 실패", pending: "수집 준비 중"
+};
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (iso) => iso ? iso.replace("T", " ").slice(0, 16) : "-";
+
+function isNew(item) {
+  if (item.baseline || !item.first_seen) return false;
+  const days = (Date.now() - new Date(item.first_seen + "T00:00:00+09:00")) / 864e5;
+  return days <= NEW_DAYS;
+}
+
+let DATA = null;
+
+function render() {
+  const onlyNew = $("#onlyNew").checked;
+  const hidePending = $("#hidePending").checked;
+  let sites = DATA.sites.map(s => ({ ...s, newItems: s.items.filter(isNew) }));
+
+  const totalNew = sites.reduce((n, s) => n + s.newItems.length, 0);
+  const active = sites.filter(s => s.status !== "pending").length;
+  $("#summary").innerHTML =
+    `마지막 확인 <b>${esc(fmt(DATA.updated_at))}</b> · 수집 중 <b>${active}</b>/${sites.length}곳 · 최근 ${NEW_DAYS}일 새 항목 <b>${totalNew}</b>건`;
+
+  if (onlyNew) sites = sites.filter(s => s.newItems.length);
+  if (hidePending) sites = sites.filter(s => s.status !== "pending");
+  // 새 항목이 있는 곳을 위로, 그다음 원래 순서
+  sites = sites.map((s, i) => ({ s, i })).sort((a, b) =>
+    (b.s.newItems.length > 0) - (a.s.newItems.length > 0) || a.i - b.i).map(x => x.s);
+
+  if (!sites.length) {
+    $("#list").innerHTML = `<p class="empty-msg">조건에 맞는 곳이 없습니다. 필터를 해제해 보세요.</p>`;
+    return;
+  }
+
+  $("#list").innerHTML = sites.map(s => {
+    const top = s.items[0];
+    const latest = top
+      ? `${esc(top.title)}${top.date ? " (" + esc(top.date) + ")" : ""}`
+      : (s.status === "pending" ? esc(s.note || "게시판 주소를 추가하면 수집을 시작합니다") : "수집된 항목이 없습니다");
+    const newChip = s.newItems.length ? `<span class="chip new">새 ${s.newItems.length}</span> ` : "";
+    const rows = s.items.map(i => `
+      <li>
+        <time>${esc(i.date || i.first_seen || "")}</time>
+        <span>${isNew(i) ? '<span class="chip new">새</span> ' : ""}<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></span>
+      </li>`).join("");
+    const errs = s.errors.length
+      ? `<div class="errs">${s.errors.map(esc).join("<br>")}</div>` : "";
+    return `
+      <details class="site"${s.newItems.length ? " open" : ""}>
+        <summary>
+          <span class="name">${esc(s.name)}</span>
+          <span class="latest${s.newItems.length ? " has-new" : ""}">${latest}</span>
+          <span>${newChip}<span class="chip ${esc(s.status)}">${STATUS[s.status] || esc(s.status)}</span></span>
+        </summary>
+        <div class="detail">
+          <p class="meta">확인 ${esc(fmt(s.checked_at))} · <a href="${esc(s.url)}" target="_blank" rel="noopener">원본 페이지</a> · 항목 ${s.items.length}개</p>
+          ${rows ? `<ul class="items">${rows}</ul>` : ""}
+          ${errs}
+        </div>
+      </details>`;
+  }).join("");
+}
+
+fetch("data.json", { cache: "no-store" })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { DATA = d; render(); })
+  .catch(() => {
+    $("#summary").textContent = "";
+    $("#list").innerHTML = `<p class="load-err">아직 수집된 자료(data.json)가 없습니다. GitHub의 Actions 탭에서 "자료 수집"을 한 번 실행하면 생깁니다.</p>`;
+  });
+
+$("#onlyNew").addEventListener("change", () => DATA && render());
+$("#hidePending").addEventListener("change", () => DATA && render());
+</script>
+</body>
+</html>
