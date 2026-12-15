@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:22+09:00",
+  "updated_at": "2026-12-15T16:30+09:00",
   "sites": [
     {
       "id": "seoul",
@@ -8,8 +8,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "",
       "status": "ok",
-      "checked_at": "2026-12-15T16:22+09:00",
-      "last_success": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
+      "last_success": "2026-12-15T16:30+09:00",
       "errors": [],
       "items": [
         {
@@ -117,8 +117,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "",
       "status": "ok",
-      "checked_at": "2026-12-15T16:22+09:00",
-      "last_success": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
+      "last_success": "2026-12-15T16:30+09:00",
       "errors": [],
       "items": [
         {
@@ -138,7 +138,7 @@
       "home": "https://www.busan.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -150,7 +150,7 @@
       "home": "https://www.daegu.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -162,7 +162,7 @@
       "home": "https://www.incheon.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -174,7 +174,7 @@
       "home": "https://www.gwangju.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -186,7 +186,7 @@
       "home": "https://www.daejeon.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -198,7 +198,7 @@
       "home": "https://www.ulsan.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -210,7 +210,7 @@
       "home": "https://www.sejong.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -222,7 +222,7 @@
       "home": "https://www.gg.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -234,7 +234,7 @@
       "home": "https://www.provin.gangwon.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -246,7 +246,7 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -258,7 +258,7 @@
       "home": "https://www.chungnam.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -270,7 +270,7 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -282,7 +282,7 @@
       "home": "https://www.jeonnam.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -294,7 +294,7 @@
       "home": "https://www.gb.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -306,7 +306,7 @@
       "home": "https://www.gyeongnam.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -318,7 +318,7 @@
       "home": "https://www.jeju.go.kr",
       "note": "게시판 주소 확인 필요",
       "status": "pending",
-      "checked_at": "2026-12-15T16:22+09:00",
+      "checked_at": "2026-12-15T16:30+09:00",
       "last_success": null,
       "errors": [],
       "items": []
