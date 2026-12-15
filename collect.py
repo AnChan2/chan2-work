@@ -10,6 +10,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
@@ -29,12 +30,21 @@ def today():
     return datetime.now(KST).strftime("%Y-%m-%d")
 
 
-def get(url, verify=True):
-    r = requests.get(url, headers=HEADERS, timeout=TIMEOUT, verify=verify)
-    r.raise_for_status()
-    if not r.encoding or r.encoding.lower() == "iso-8859-1":
-        r.encoding = r.apparent_encoding
-    return r
+def get(url, verify=True, tries=4):
+    """접속이 끊기거나 느린 사이트가 있어서 몇 번 다시 시도한다."""
+    last = None
+    for n in range(tries):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=TIMEOUT, verify=verify)
+            r.raise_for_status()
+            if not r.encoding or r.encoding.lower() == "iso-8859-1":
+                r.encoding = r.apparent_encoding
+            return r
+        except requests.RequestException as ex:
+            last = ex
+            if n < tries - 1:
+                time.sleep(3 * (n + 1))
+    raise last
 
 
 def from_feed(src):
