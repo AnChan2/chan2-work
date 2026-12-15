@@ -1,0 +1,173 @@
+{
+  "sites": [
+    {
+      "id": "seoul",
+      "name": "서울특별시",
+      "home": "https://www.seoul.go.kr",
+      "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
+      "sources": [
+        {
+          "type": "feed",
+          "urls": [
+            "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
+            "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
+            "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5/feed"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
+          "container": "#sub_centent",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "skip_titles": [
+            "사업수행능력 세부평가 기준",
+            "건설엔지니어링 및 시공평가"
+          ],
+          "link_regex": "/archives/\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
+          "container": "#sub_centent",
+          "keywords": [
+            "평가기준",
+            "사업수행능력"
+          ],
+          "skip_titles": [
+            "사업수행능력 세부평가 기준",
+            "건설엔지니어링 및 시공평가"
+          ],
+          "link_regex": "/archives/\\d+"
+        }
+      ]
+    },
+    {
+      "id": "seoul-review",
+      "name": "서울특별시 평가기준 심의 안내 페이지",
+      "home": "https://www.seoul.go.kr",
+      "url": "https://news.seoul.go.kr/citybuild/?p=523731",
+      "sources": [
+        {
+          "type": "hash",
+          "url": "https://news.seoul.go.kr/citybuild/?p=523731",
+          "selector": "#sub_centent"
+        }
+      ]
+    },
+    {
+      "id": "busan",
+      "name": "부산광역시",
+      "home": "https://www.busan.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "daegu",
+      "name": "대구광역시",
+      "home": "https://www.daegu.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "incheon",
+      "name": "인천광역시",
+      "home": "https://www.incheon.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "gwangju",
+      "name": "광주광역시",
+      "home": "https://www.gwangju.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "daejeon",
+      "name": "대전광역시",
+      "home": "https://www.daejeon.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "ulsan",
+      "name": "울산광역시",
+      "home": "https://www.ulsan.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "sejong",
+      "name": "세종특별자치시",
+      "home": "https://www.sejong.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "gyeonggi",
+      "name": "경기도",
+      "home": "https://www.gg.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "gangwon",
+      "name": "강원특별자치도",
+      "home": "https://www.provin.gangwon.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "chungbuk",
+      "name": "충청북도",
+      "home": "https://www.chungbuk.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "chungnam",
+      "name": "충청남도",
+      "home": "https://www.chungnam.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "jeonbuk",
+      "name": "전북특별자치도",
+      "home": "https://www.jeonbuk.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "jeonnam",
+      "name": "전라남도",
+      "home": "https://www.jeonnam.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "gyeongbuk",
+      "name": "경상북도",
+      "home": "https://www.gb.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "gyeongnam",
+      "name": "경상남도",
+      "home": "https://www.gyeongnam.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    },
+    {
+      "id": "jeju",
+      "name": "제주특별자치도",
+      "home": "https://www.jeju.go.kr",
+      "note": "게시판 주소 확인 필요",
+      "sources": []
+    }
+  ]
+}
