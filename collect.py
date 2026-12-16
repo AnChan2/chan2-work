@@ -152,6 +152,97 @@ def from_links(src):
     return items, errors
 
 
+def parse_citynet_rows(html, base):
+    """citynet 고시/공고 목록의 행(<tr onclick="viewData('번호','A')">)을 읽는다."""
+    soup = BeautifulSoup(html, "html.parser")
+    rows = []
+    for tr in soup.find_all("tr", onclick=True):
+        m = re.search(r"viewData\('(\d+)'\s*,\s*'(\w*)'", tr["onclick"])
+        tds = tr.find_all("td")
+        if not m or len(tds) < 4:
+            continue
+        sno, gbn = m.group(1), m.group(2) or "A"
+        link = urljoin(
+            base,
+            "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail"
+            f"&flag=gosiGL&svp=Y&sido=&sno={sno}&gosiGbn={gbn}",
+        )
+        title = " ".join(tds[1].get_text(" ", strip=True).split())
+        date = " ".join(tds[3].get_text(" ", strip=True).split())
+        rows.append({"title": title, "link": link,
+                     "date": date if DATE_RX.fullmatch(date) else None})
+    return rows
+
+
+def from_citynet(src):
+    """대구/경남/제주 등이 쓰는 고시공고 시스템. 제목 검색(POST)을 먼저 시도하고,
+    안 되면 최신 목록 몇 페이지에서 제목을 거른다."""
+    base = src["url"]
+    pages = int(src.get("pages", 3))
+    sess = requests.Session()
+    sess.headers.update(HEADERS)
+    verify = src.get("verify", True)
+
+    def fetch(method, url, **kw):
+        last = None
+        for n in range(3):
+            try:
+                r = sess.request(method, url, timeout=TIMEOUT, verify=verify, **kw)
+                r.raise_for_status()
+                r.encoding = r.apparent_encoding or "euc-kr"
+                return r
+            except requests.RequestException as ex:
+                last = ex
+                time.sleep(3 * (n + 1))
+        raise last
+
+    first = fetch("GET", base)
+    soup = BeautifulSoup(first.text, "html.parser")
+    form = soup.find("form", attrs={"name": "myform"}) or soup.find("form")
+    hidden = {}
+    if form:
+        for i in form.find_all("input"):
+            if i.get("name"):
+                hidden[i["name"]] = i.get("value", "")
+    action = urljoin(
+        base,
+        "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=",
+    )
+
+    found, errors = [], []
+    start = (datetime.now(KST) - timedelta(days=365 * 5)).strftime("%Y%m%d")
+    end = datetime.now(KST).strftime("%Y%m%d")
+    for page in range(1, pages + 1):
+        data = dict(hidden)
+        data.update({
+            "conTitle": src.get("search", "세부평가기준"),
+            "conIfmStdt": f"{start[:4]}-{start[4:6]}-{start[6:]}", "conIfmStdt_Date": start,
+            "conIfmEnddt": f"{end[:4]}-{end[4:6]}-{end[6:]}", "conIfmEnddt_Date": end,
+            "currPageNo": str(page), "gosiGbn": hidden.get("gosiGbn") or "A",
+        })
+        try:
+            r = fetch("POST", action, data=urlencode(data, encoding="euc-kr"),
+                      headers={"Content-Type": "application/x-www-form-urlencoded; charset=euc-kr"})
+        except Exception as ex:
+            errors.append(f"{action} (page {page}) -> {ex}")
+            break
+        rows = parse_citynet_rows(r.text, base)
+        if not rows:
+            break
+        found.extend(rows)
+
+    # 검색이 먹히지 않은 경우를 대비해 최신 목록 첫 페이지도 함께 거른다
+    found.extend(parse_citynet_rows(first.text, base))
+
+    seen, items = set(), []
+    for it in found:
+        if it["link"] in seen or not passes(it["title"], src):
+            continue
+        seen.add(it["link"])
+        items.append(it)
+    return items, errors
+
+
 def from_hash(src):
     url = src["url"]
     r = get(url, src.get("verify", True))
@@ -184,6 +275,8 @@ def run_site(site, prev):
                 its, errs = from_feed(src)
             elif kind == "links":
                 its, errs = from_links(src)
+            elif kind == "citynet":
+                its, errs = from_citynet(src)
             elif kind == "hash":
                 its, errs = from_hash(src)
             else:

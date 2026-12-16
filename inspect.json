@@ -1,42 +1,34 @@
 [
   {
-    "name": "daegu_detail",
-    "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=24408&gosiGbn=A"
+    "name": "gg_view",
+    "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547"
   },
   {
-    "name": "daegu_list",
-    "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+    "name": "gg_list_a",
+    "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&bcIdx=&menuId=1547"
   },
   {
-    "name": "gwangju_detail",
-    "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=34613&gosiGbn=A"
+    "name": "gg_list_b",
+    "url": "https://gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547"
   },
   {
-    "name": "gwangju_list",
-    "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+    "name": "gg_list_c",
+    "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547&page=1"
   },
   {
-    "name": "gyeongnam_detail",
-    "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A"
+    "name": "gwangju_gosi",
+    "url": "https://www.gwangju.go.kr/contentsView.do?pageId=www791"
   },
   {
-    "name": "gyeongnam_list",
-    "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+    "name": "merged_home",
+    "url": "https://www.jeonnam-gwangju.go.kr"
   },
   {
-    "name": "jeju_detail",
-    "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=37329&gosiGbn=A"
+    "name": "daejeon_list",
+    "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634"
   },
   {
-    "name": "jeju_list",
-    "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
-  },
-  {
-    "name": "gwangju_home",
-    "url": "https://www.gwangju.go.kr"
-  },
-  {
-    "name": "sejong_home",
-    "url": "https://www.sejong.go.kr"
+    "name": "ulsan_list",
+    "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A"
   }
 ]

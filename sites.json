@@ -110,8 +110,30 @@
       "id": "daegu",
       "name": "대구광역시",
       "home": "https://www.daegu.go.kr",
-      "note": "고시/공고 시스템(sido.daegu.go.kr)에 올라옴 - 수집 방법 검토 필요",
-      "sources": []
+      "note": "고시/공고 시스템 (제목 검색)",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
     },
     {
       "id": "incheon",
@@ -221,8 +243,30 @@
       "id": "gwangju",
       "name": "광주광역시",
       "home": "https://www.gwangju.go.kr",
-      "note": "고시공고 시스템(sido.gwangju.go.kr) 추정 - 전남광주통합특별시 개편 여부 확인 필요",
-      "sources": []
+      "note": "(구)광주 고시/공고 시스템 - 전남광주통합특별시 개편으로 주소 확인 필요",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
     },
     {
       "id": "daejeon",
@@ -510,15 +554,7 @@
           "link_regex": "boardView\\.do"
         }
       ],
-      "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
-      "seed": [
-        {
-          "id": "jn-2025-10-17",
-          "title": "전라남도 건설엔지니어링사업자 사업수행능력 세부평가기준(변경) 공고",
-          "link": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
-          "date": "2025-10-17"
-        }
-      ]
+      "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300"
     },
     {
       "id": "gyeongbuk",
@@ -559,22 +595,66 @@
       "id": "gyeongnam",
       "name": "경상남도",
       "home": "https://www.gyeongnam.go.kr",
-      "note": "고시공고 시스템(minwon.gyeongnam.go.kr) - 수집 방법 검토 필요 (2024-05-09 개정 공고 확인)",
-      "sources": [],
+      "note": "고시/공고 시스템 (제목 검색)",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
       "seed": [
         {
           "title": "경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2024-856호)",
           "link": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A",
           "date": "2024-05-09"
         }
-      ]
+      ],
+      "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
     },
     {
       "id": "jeju",
       "name": "제주특별자치도",
       "home": "https://www.jeju.go.kr",
-      "note": "고시공고 시스템(sido.jeju.go.kr) - 기준 글 아직 확인 못 함",
-      "sources": []
+      "note": "고시/공고 시스템 (제목 검색)",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
     }
   ]
 }
