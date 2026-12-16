@@ -1,0 +1,2 @@
+https://www.gwangju.go.kr/contentsView.do?pageId=www791
+HTTPSConnectionPool(host='www.gwangju.go.kr', port=443): Max retries exceeded with url: /contentsView.do?pageId=www791 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gwangju.go.kr', port=443) at 0x7b2f73f961b0>, 'Connection to www.gwangju.go.kr timed out. (connect timeout=25)'))
