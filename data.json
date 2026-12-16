@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:43+09:00",
+  "updated_at": "2026-12-16T13:49+09:00",
   "sites": [
     {
       "id": "seoul",
@@ -8,8 +8,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "",
       "status": "ok",
-      "checked_at": "2026-12-16T13:42+09:00",
-      "last_success": "2026-12-16T13:42+09:00",
+      "checked_at": "2026-12-16T13:48+09:00",
+      "last_success": "2026-12-16T13:48+09:00",
       "errors": [],
       "items": [
         {
@@ -29,7 +29,7 @@
       "home": "https://www.busan.go.kr",
       "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "status": "stale",
-      "checked_at": "2026-12-16T13:42+09:00",
+      "checked_at": "2026-12-16T13:48+09:00",
       "last_success": "2026-12-16T09:29+09:00",
       "errors": [
         "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
@@ -75,10 +75,12 @@
       "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "ok",
-      "checked_at": "2026-12-16T13:42+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-16T13:48+09:00",
       "last_success": "2026-12-16T13:42+09:00",
-      "errors": [],
+      "errors": [
+        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x711c0ae591c0>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=42855&gosiGbn=A",
@@ -137,8 +139,8 @@
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
       "status": "ok",
-      "checked_at": "2026-12-16T13:42+09:00",
-      "last_success": "2026-12-16T13:42+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -166,7 +168,7 @@
       "home": "https://www.gwangju.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-16T13:42+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -177,11 +179,84 @@
       "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
-      "status": "empty",
-      "checked_at": "2026-12-16T13:42+09:00",
-      "last_success": "2026-12-16T13:42+09:00",
+      "status": "ok",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
-      "items": []
+      "items": [
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=53180&menuSeq=1908",
+          "title": "「대전광역시 건설엔지니어링사업자 사업수행능력 세부평가기준」일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=53180&menuSeq=1908",
+          "date": "2025-11-10",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=50890&menuSeq=1908",
+          "title": "대전광역시 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=50890&menuSeq=1908",
+          "date": "2025-04-17",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=45367&menuSeq=1908",
+          "title": "대전광역시 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=45367&menuSeq=1908",
+          "date": "2024-01-31",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=42355&menuSeq=1908",
+          "title": "대전광역시 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=42355&menuSeq=1908",
+          "date": "2023-04-20",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=40384&menuSeq=1908",
+          "title": "대전광역시 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=40384&menuSeq=1908",
+          "date": "2022-11-08",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=38676&menuSeq=1908",
+          "title": "대전광역시 건설기술용역사업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=38676&menuSeq=1908",
+          "date": "2022-05-24",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=33524&menuSeq=1908",
+          "title": "대전광역시 건설기술용역사업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=33524&menuSeq=1908",
+          "date": "2021-02-01",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=31388&menuSeq=1908",
+          "title": "「대전광역시 건설기술용역사업자 사업수행능력 세부평가기준」일부개정 공고",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=31388&menuSeq=1908",
+          "date": "2020-06-25",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        },
+        {
+          "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=31009&menuSeq=1908",
+          "title": "대전광역시 건설기술용역사업자 사업수행능력 세부평가기준",
+          "link": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=31009&menuSeq=1908",
+          "date": "2020-05-20",
+          "first_seen": "2026-12-16",
+          "baseline": true
+        }
+      ]
     },
     {
       "id": "ulsan",
@@ -190,8 +265,8 @@
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 (목록 주소 추정, 기준 글은 아직 확인 못 함)",
       "status": "empty",
-      "checked_at": "2026-12-16T13:42+09:00",
-      "last_success": "2026-12-16T13:42+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": []
     },
@@ -202,7 +277,7 @@
       "home": "https://www.sejong.go.kr",
       "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
       "status": "pending",
-      "checked_at": "2026-12-16T13:42+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
       "last_success": null,
       "errors": [],
       "items": []
@@ -214,8 +289,8 @@
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -251,8 +326,8 @@
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -280,8 +355,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -309,8 +384,8 @@
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (목록 주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -330,8 +405,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -351,7 +426,7 @@
       "home": "https://www.jeonnam.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
       "last_success": "2026-12-16T12:40+09:00",
       "errors": [],
       "items": [
@@ -380,8 +455,8 @@
       "home": "https://www.gb.go.kr",
       "note": "알림마당 > 공고 (목록 주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -401,8 +476,8 @@
       "home": "https://www.gyeongnam.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
@@ -454,8 +529,8 @@
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-16T13:43+09:00",
-      "last_success": "2026-12-16T13:43+09:00",
+      "checked_at": "2026-12-16T13:49+09:00",
+      "last_success": "2026-12-16T13:49+09:00",
       "errors": [],
       "items": [
         {
