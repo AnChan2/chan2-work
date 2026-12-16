@@ -1,2 +1,0 @@
-https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A
-HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Max retries exceeded with url: /u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))

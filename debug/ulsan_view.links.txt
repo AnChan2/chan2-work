@@ -1,0 +1,158 @@
+URL: https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A
+STATUS: 200  LEN: 150525
+TITLE: 울산광역시 대표누리집 > 시정소식 > 고시공고(입법예고 포함)
+
+FORM action=https://www.ulsan.go.kr/search/front/Search.jsp method=post fields=['qt']
+FORM action= method=POST fields=[]
+FORM action=/ method=None fields=['researchScore', 'researchScore', 'researchScore', 'researchScore', 'researchScore', 'researchContent']
+
+A {'href': 'http://www.enable-javascript.com/ko/'} | 브라우저에서 자바스크립트를 활성화하는 방법
+A {'href': '#gnb'} | 주요 메뉴로 건너뛰기
+A {'href': '#contents_inner'} | 본문으로가기
+A {'href': 'https://www.mois.go.kr/frt/sub/popup/p_taegugki_banner/screen.do'} | 국가상징
+A {'href': 'https://www.ulsan.go.kr/u/safe/contents.ulsan?mId=001003001001000000'} | 재난대응
+A {'href': 'https://www.ulsan.go.kr/s/statData/contents.do?mId=001005002001000000'} | 울산 인구(1,116,930명, '26년 9월 기준 외국인 포함)
+A {'href': 'https://map.ulsan.go.kr/'} | 울산스마트맵
+A {'href': 'https://www.ulsan.go.kr/tour'} | 울산관광
+A {'href': 'https://www.ujf.or.kr/job'} | 일자리포털
+A {'href': 'https://www.ulsan.go.kr/s/ulsanyouth'} | 청년정책플랫폼
+A {'href': '/u/english/'} | English
+A {'href': '/u/japanese/'} | Japanese
+A {'href': '/u/chinese/'} | Chinese
+A {'href': '/u/rep/'} | 울산광역시
+A {'href': 'https://www.ulsan.go.kr/iChat', 'onclick': "window.open(this.href,'_blank','width=500,height=800,resizable=0,scrollbars=1');return false;"} | 
+A {'href': 'http://www.weather.go.kr/weather/main.jsp'} | 9.4 ℃ 울산시 미세먼지( 좋음 ) 초미세먼지( 좋음 ) 방사능수치( 111( nSv/h) )
+A {'href': '/u/rep/contents.ulsan?mId=001005008009000000'} | 사이트맵
+A {'href': '#menuOpen'} | 메뉴보기
+A {'href': '#'} | 민 원
+A {'href': '/u/rep/contents.ulsan?mId=001001001000000000'} | 울산시에 바란다
+A {'href': 'https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001001001000000000'} | 울산시에 바란다
+A {'href': 'https://www.epeople.go.kr/index.jsp'} | 신문고
+A {'href': 'https://www.epeople.go.kr/index.jsp'} | 국민신문고
+A {'href': 'https://gov.cheongwon.go.kr/uat/uia/egovLoginUsr.do'} | 청원24
+A {'href': 'https://www.safetyreport.go.kr/#main'} | 안전신문고
+A {'href': '/u/rep/contents.ulsan?mId=001001013000000000'} | 120울산민원센터
+A {'href': 'https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001001013000000000'} | 120울산민원센터
+A {'href': '/u/rep/contents.ulsan?mId=001001002000000000'} | 민원상담신청
+A {'href': '/u/rep/contents.ulsan?mId=001001002002000000'} | 사전민원심사청구
+A {'href': '/u/rep/contents.ulsan?mId=001001002003000000'} | 무료법률상담
+A {'href': '/u/rep/contents.ulsan?mId=001001002008000000'} | 주택 피해・고충상담 지원센터
+A {'href': '/u/rep/contents.ulsan?mId=001001002004000000'} | 국민콜110 채팅상담
+A {'href': '/u/rep/contents.ulsan?mId=001001002005000000'} | 방문민원 처리공개
+A {'href': '/u/rep/contents.ulsan?mId=001001002007000000'} | 원스톱 기업지원창구
+A {'href': '/u/rep/contents.ulsan?mId=001001004000000000'} | 민원안내
+A {'href': '/u/rep/contents.ulsan?mId=001001004001000000'} | 민원사무편람
+A {'href': '/u/rep/contents.ulsan?mId=001001004002000000'} | 민원서식받기
+A {'href': 'http://www.gov.kr/portal/'} | 정부24
+A {'href': '/u/rep/contents.ulsan?mId=001001004003000000'} | 무인민원발급기
+A {'href': '/u/rep/contents.ulsan?mId=001001004004000000'} | 민원후견인제
+A {'href': '/u/rep/contents.ulsan?mId=001001004005000000'} | 여권발급안내
+A {'href': '/u/rep/contents.ulsan?mId=001001004007000000'} | 온라인 출생신고 안내
+A {'href': 'https://www.ulsan.go.kr/fax'} | 팩스발송 결과 조회
+A {'href': '/u/rep/contents.ulsan?mId=001001004010000000'} | 영조물(광역시도) 배상공제
+A {'href': 'http://www.ulsan.go.kr/s/uapc/main.ulsan'} | 자치경찰위원회
+A {'href': 'https://www.ulsan.go.kr/s/uapc/main.ulsan'} | 자치경찰위원회
+A {'href': '/u/rep/contents.ulsan?mId=001001003000000000'} | 시민고충처리위원회
+A {'href': '/u/rep/contents.ulsan?mId=001001003011000000'} | 시민고충처리위원회 소개
+A {'href': '/u/rep/contents.ulsan?mId=001001003008000000'} | 고충민원 처리 안내
+A {'href': '/u/rep/contents.ulsan?mId=001001003009000000'} | 고충민원 처리절차
+A {'href': '/u/rep/contents.ulsan?mId=001001003010000000'} | 고충민원 신청 및 결과
+A {'href': '/u/rep/contents.ulsan?mId=001001009001000000'} | 인권센터(인권침해 신고)
+A {'href': '/u/rep/contents.ulsan?mId=001001009001000000'} | 인권센터 소개
+A {'href': '/u/rep/contents.ulsan?mId=001001009002000000'} | 상담ㆍ처리 절차
+A {'href': '/u/rep/contents.ulsan?mId=001001009003000000'} | 상담 신청
+A {'href': '/u/rep/contents.ulsan?mId=001001009004000000'} | 결정례
+A {'href': '/u/rep/contents.ulsan?mId=001001009005000000'} | 인권 자료실
+A {'href': '/u/rep/contents.ulsan?mId=001001011000000000'} | 청원신청
+A {'href': 'https://www.ulsan.go.kr/u/rep/contents.ulsan?mId=001001011000000000'} | 청원신청
+A {'href': '/u/rep/contents.ulsan?mId=001001005000000000'} | 민원처리FAQ
+A {'href': 'https://www.ulsan.go.kr/u/rep/bbs/list.ulsan?bbsId=BBS_0000000000000017&mId=001001005000000000'} | 민원처리FAQ
+A {'href': '/u/rep/contents.ulsan?mId=001001006000000000'} | 행정서비스헌장
+A {'href': '/u/rep/contents.ulsan?mId=001001006001000000'} | 개념 및 추진배경
+A {'href': '/u/rep/contents.ulsan?mId=001001006002000000'} | 공통 이행기준
+A {'href': '/u/rep/contents.ulsan?mId=001001006003000000'} | 부서별 행정서비스헌장
+A {'href': '/u/rep/contents.ulsan?mId=001001006004000000'} | 고객만족도조사결과
+A {'href': '/u/rep/contents.ulsan?mId=001001007000000000'} | 신고센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007003000000'} | 부패ㆍ공익 신고
+A {'href': '/u/rep/contents.ulsan?mId=001001007001000000'} | 공무원친절/불친절신고
+A {'href': '/u/rep/contents.ulsan?mId=001001007002000000'} | 공직비리 신고
+A {'href': '/u/rep/contents.ulsan?mId=001001007015000000'} | 소극행정 신고센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007004000000'} | 청탁금지법 신고센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007005000000'} | 예산낭비신고센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007006000000'} | 환경신문고
+A {'href': '/u/rep/contents.ulsan?mId=001001007007000000'} | 규제개혁 신고센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007008000000'} | 규제입증요청
+A {'href': '/u/rep/contents.ulsan?mId=001001007022000000'} | 민생규제 개선센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007011000000'} | 국가유산 부실수리 신고 등
+A {'href': '/u/rep/contents.ulsan?mId=001001007016000000'} | 부동산 불법행위 통합 신고센터
+A {'href': '/u/rep/contents.ulsan?mId=001001007012000000'} | 부동산 불법거래 신고
+A {'href': '/u/rep/contents.ulsan?mId=001001007014000000'} | 시(市) 사업장 안전보건신고
+A {'href': ' http://www.safetyreport.go.kr/api?apiKey=63100000XY022UGD797MPMB6961#safeReport'} | 안전신문고
+A {'href': 'https://www.clean.go.kr/menu.es?mid=a10204000000'} | 복지·보조금부정신고
+A {'href': 'https://mfds.go.kr/wpge/m_46/de010406l001.do'} | 식품안전소비자신고
+A {'href': '#'} | 소통참여
+A {'href': '/u/rep/contents.ulsan?mId=001002003000000000'} | 칭찬합시다
+A {'href': 'https://www.ulsan.go.kr/u/rep/bbs/list.ulsan?bbsId=BBS_0000000000000020&mId=001002003000000000'} | 칭찬합시다
+A {'href': '/u/rep/contents.ulsan?mId=001002004000000000'} | 자유게시판
+A {'href': 'https://www.ulsan.go.kr/u/rep/bbs/list.ulsan?bbsId=BBS_0000000000000021&mId=001002004000000000'} | 자유게시판
+A {'href': 'http://www.ulsan.go.kr/s/jumin/'} | 주민참여예산
+A {'href': 'https://www.ulsan.go.kr/s/jumin/main.ulsan'} | 주민참여예산
+A {'href': 'https://www.juminegov.go.kr/'} | 주민e직접
+A {'href': 'https://www.ulsan.go.kr/s/jumin/main.ulsan'} | 주민e직접
+A {'href': '#'} | 정보공개
+A {'href': '/u/rep/contents.ulsan?mId=001003001000000000'} | 행정정보공개
+A {'href': '/u/rep/contents.ulsan?mId=001003001001000000'} | 정보공개제도
+A {'href': '/u/rep/contents.ulsan?mId=001003001002000000'} | 사전정보공표
+A {'href': '/u/rep/contents.ulsan?mId=001003001003000000'} | 사전공표 대상정보
+A {'href': '/u/rep/contents.ulsan?mId=001003001004000000'} | 정보목록
+A {'href': '/u/rep/contents.ulsan?mId=001003001005000000'} | 청사 신축비용
+A {'href': '/u/gov/transfer/policyRlnm/list.ulsan?mId=001004007002000000'} | 정책실명제
+A {'href': 'http://www.open.go.kr/'} | 결재문서공개
+A {'href': '/u/rep/contents.ulsan?mId=001003001008000000'} | 정책연구용역 결과
+A {'href': '/u/rep/contents.ulsan?mId=001003010000000000'} | 즐겨찾는 정보
+A {'href': 'https://www.ulsan.go.kr/u/rep/transfer/director/list.ulsan?mId=001003002003000000'} | 업무추진비
+A {'href': 'https://contract.ulsan.go.kr/contract/contract_info/'} | 계약정보(1천만원 이상)
+A {'href': 'https://contract.ulsan.go.kr/contract/contract_info/private_contract/all'} | 계약정보(500만원 이상)
+A {'href': 'https://www.ulsan.go.kr/u/gov/bbs/list.ulsan?bbsId=BBS_0000000000000120&mId=001003004000000000'} | 감사 결과
+A {'href': 'https://www.ulsan.go.kr/u/tax/bbs/list.ulsan?bbsId=BBS_0000000000000109&mId=001002002000000000'} | 재정 정보
+A {'href': 'https://www.ulsan.go.kr/u/rep/bbs/list.ulsan?bbsId=BBS_0000000000000029&mId=001004006000000000'} | 주요 업무계획
+A {'href': 'https://www.ulsan.go.kr/u/gov/contents.ulsan?mId=001004010002000000'} | 주요 평가결과
+A {'href': '/u/rep/contents.ulsan?mId=001003002000000000'} | 업무추진비
+A {'href': '/u/rep/contents.ulsan?mId=001003002007000000'} | 시장
+A {'href': '/u/rep/contents.ulsan?mId=001003002001000000'} | 행정부시장
+A {'href': '/u/rep/contents.ulsan?mId=001003002002000000'} | 경제부시장
+A {'href': '/u/rep/contents.ulsan?mId=001003002006000000'} | 경제자유구역청장
+A {'href': '/u/rep/contents.ulsan?mId=001003002003000000'} | 실·국장(신)
+A {'href': '/u/rep/contents.ulsan?mId=001003002004000000'} | 실·국장(구)
+A {'href': '/u/rep/contents.ulsan?mId=001003002005000000'} | 부서장
+A {'href': '/u/rep/contents.ulsan?mId=001003003000000000'} | 위원회 운영정보
+A {'href': '/u/rep/contents.ulsan?mId=001003003001000000'} | 위원회 설치현황
+A {'href': '/u/rep/contents.ulsan?mId=001003003002000000'} | 위원회 개최결과
+A {'href': '/u/rep/contents.ulsan?mId=001003004000000000'} | 백 서
+A {'href': '/u/rep/contents.ulsan?mId=001003004001000000'} | 시정백서
+A {'href': '/u/rep/contents.ulsan?mId=001003004002000000'} | 승격백서
+A {'href': '/u/rep/contents.ulsan?mId=001003004003000000'} | 광역시 승격 10주년
+A {'href': '/u/rep/contents.ulsan?mId=001003004004000000'} | 환경백서
+A {'href': '/u/rep/contents.ulsan?mId=001003004005000000'} | 태화강 국가정원 백서
+A {'href': '/u/rep/contents.ulsan?mId=001003004006000000'} | 인수위원회 백서
+A {'href': 'https://www.ulsan.go.kr/u/metro/contents.ulsan?mId=001007004002001000'} | 데이터개방
+A {'href': 'https://www.ulsan.go.kr/u/metro/contents.ulsan?mId=001007004002001000'} | 데이터개방
+A {'href': '/u/rep/contents.ulsan?mId=001003006000000000'} | 계약정보공개
+A {'href': '/u/rep/contents.ulsan?mId=001003006001000000'} | 계약정보공개시스템
+A {'href': '/u/rep/contents.ulsan?mId=001003007000000000'} | 행정자료
+A {'href': '/u/rep/contents.ulsan?mId=001003007001000000'} | 행정 간행물
+A {'href': 'http://www.ulsan.go.kr/ref/'} | 행정자료실(해울이도서관)
+A {'href': 'https://www.elis.go.kr/locgovalr/locgovClAlrList?ctpvSggCd=31000'} | 자치법규(조례·규칙)
+A {'href': 'https://www.elis.go.kr/locgovalr/locgovClAlrList?ctpvSggCd=31000'} | 자치법규(조례·규칙)
+A {'href': '/u/rep/contents.ulsan?mId=001003009000000000'} | 상품권구매내역
+A {'href': 'https://www.ulsan.go.kr/u/rep/bbs/list.ulsan?bbsId=BBS_0000000000000196&mId=001003009000000000'} | 상품권구매내역
+A {'href': '#'} | 시정소식
+A {'href': '/u/rep/bbs/list.ulsan?bbsId=BBS_0000000000000003&mId=001004001001000000'} | 새소식
+A {'href': '/u/rep/contents.ulsan?mId=001004001001000000'} | 울산소식
+A {'href': '/u/rep/contents.ulsan?mId=001004001002000000'} | 구군소식
+A {'href': '/u/rep/contents.ulsan?mId=001004001003000000'} | 타기관 소식
+A {'href': '/u/rep/contents.ulsan?mId=001004001004000000'} | 대기경보상황
+A {'href': '/u/rep/contents.ulsan?mId=001004002000000000'} | 고시공고(입법예고 포함)
+A {'href': 'https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000'} | 고시공고(입법예고 포함)
+A {'href': '/u/rep/contents.ulsan?mId=001004003000000000'} | 보도 / 해명
+A {'href': '/u/rep/contents.ulsan?mId=001004003001000000'} | 보도자료
