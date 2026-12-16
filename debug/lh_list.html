@@ -1,0 +1,2373 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script language="JavaScript" type="text/JavaScript">
+
+		//window.location = "/common/error/servicepage.jsp";
+
+</script>
+
+
+
+
+
+
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>한국토지주택공사 전자조달 시스템 >> 자료실</title>
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<link href="/common/css/global/import.css"	rel="stylesheet" type="text/css"/>
+<link href="/common/css/behavior.css"        rel="stylesheet" type="text/css"/>
+
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/base.css" rel="stylesheet" type="text/css"/>
+<!-- KICA WebNPKI, V-Keyboard CSS -->
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/wn.css" rel="stylesheet" type="text/css"/>
+<!-- VirtureKeyPad Scripts -->
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/keyboard-basic.css" rel="stylesheet" type="text/css"/>
+
+<script type="text/javascript" src="/common/app/markany/markany_webdrm/jquery-1.11.3.min.js"></script>
+<script type="text/javascript" src="/TouchEn/nxKey/js/TouchEnNx.js"></script>
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/html5/jquery.keyboard.min2.js"></script>
+<script type="text/javascript">
+jQuery.noConflict();
+var jqvar = jQuery;
+</script>
+
+
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/config/nx_config.js"></script>
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/config/LoadSecukitnx.js"></script>
+<!--// WebNPKI API Scripts //-->
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/html5/wn/html5Api.js"></script>
+
+
+<!--  지문보안토큰 정보 추출 결과 Script -->
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/util/BioHSM/BioHSM.js"></script>
+
+
+<script type="text/javascript" src="/common/js/appl/ebid_sg_common3.js"></script>
+
+<script type="text/javascript" src="/common/js/global/prototype.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_base.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_webvalidator.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_effect.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_hhmenu.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_slidemenu.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_tab.js"></script>
+<script type="text/javascript" src="/common/js/global/common.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_strUtil.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_document3.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_message.js"></script>
+
+<script type="text/javascript" src="/common/js/xsync.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_common.js"></script>
+
+<link href="/common/css/calendar/theme.css" rel="stylesheet" type="text/css" title="Aqua"/>
+<script type="text/javascript" src="/common/js/calendar/calendar.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-comm.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-setup.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-lang.js"></script>
+<script type="text/javascript">
+// <![CDATA[
+/*******************************************************************************
+* FUNCTION 명 : ECMOM00422.jsp_OnLoadCompleted (화면 로딩 시 작업)
+*******************************************************************************/
+function fn_Init() {
+
+}
+
+function fn_dds_open(classfiCd, detailClassfiCd) {
+	var pop = window.open("", "attach_pop", "width=500,height=500,scrollbars=yes,toolbar=no,location=no,status=no,menubar=no,resizable=no");
+	document.iform.action = 'ebid.cm.om.cmd.DataOutDetailPopCmd.dev';
+	document.getElementById("classfiCd").value = classfiCd;
+	document.getElementById("detailClassfiCd").value = detailClassfiCd;
+	document.iform.target = "attach_pop";
+	document.iform.submit();
+}
+
+/**
+ * -.제목별 등록일자를 기준으로 하여 자료실이 조회된다.
+ */
+ function fn_dds_search() {
+		if(dui.wv.validate("LblockMainBody") == false){
+		}else{
+			document.sform.action = '/ebid.cm.om.cmd.DataOutListCmd.dev;jsessionid=KWbDc7Ws6jIHh2UNnjFRrNmOo2vfzagZ7MnegAnRIoTcVRM9jBrAWhokYB5uiIqu.lhbidWAS1_servlet_engine1';					
+			document.sform.submit();
+		}
+		return false;		
+}
+
+ function cn_tableList_Clr(obj,types){
+	if(types == 'on'){
+		obj.style.backgroundColor='#f2f2f2';
+	}else if(types == 'off'){
+		obj.style.backgroundColor='#ffffff';
+	}
+}	
+
+ function fn_goPage1(){
+		var pop = window.open("", "newwin", "width=670,height=800,scrollbars=yes,toolbar=no,location=no,status=no,menubar=no,resizable=yes");
+		//document.jform.action = "http://ebidtest.lh.or.kr/src/bidPapers_20091030.html"; // 변경		
+		//document.jform.action = "/DocForm/bidPapers_20091030.html"; // 변경
+		document.jform.action = "/contants/html/bidPapers_20091030.html"; // 변경
+		document.jform.target = "newwin";
+		document.jform.submit();
+		
+}
+	/*
+	 * 내역서 작성 프로그램 화면으로 이동
+	 */
+/*	 
+function fn_goPage2(){
+	var pop = window.open("http://toji.lh.or.kr", "newwin", "width=820,height=800,scrollbars=yes,toolbar=no,location=no,status=no,menubar=no,resizable=yes");	
+}
+*/
+function fn_goPage3(){
+	var pop = window.open("", "newwin", "width=670,height=800,scrollbars=yes,toolbar=no,location=no,status=no,menubar=no,resizable=yes");
+	document.jform.action = "/contants/html/bidPapers_20170201.html"; // 변경
+	document.jform.target = "newwin";
+	document.jform.submit();
+}
+
+// ]]>
+</script>
+
+
+
+
+
+
+
+<style type="text/css">
+/* Page Style을 별도로 정의 할 경우 해당 Area에 정의 합니다. */
+</style>
+</head>
+
+<body onload="fn_Init();cn_page_onLoad('main');">
+<div id="LblockSkipLink">
+  <p><a href="#LblockTopMenu">주메뉴 바로가기</a></p>
+  <p><a href="#LblockLeftMenu">서브메뉴 바로가기</a></p>
+  <p><a href="#LblockMain">콘텐츠 바로가기</a></p>
+</div>
+<hr />
+<div id="LblockWrapper">
+
+
+
+
+<style>
+#LblockHeader {
+	z-index:1;
+	
+		background:url(/img/global/header_bg.gif) no-repeat left top;
+	
+}
+</style>
+
+
+
+
+
+<form name="cnLoginDataFormLh" id="cnLoginDataFormLH">
+	<input type="hidden" name="CHALLENGE" 		id="CHALLENGE" value="KUcgPwGeRJENbkWnB4fvjS+AKbI=" />
+	<input type="hidden" name="ServerKmCert"	id="ServerKmCert" value="-----BEGIN CERTIFICATE-----
+MIIFazCCBFOgAwIBAgIECCuk/zANBgkqhkiG9w0BAQsFADBKMQswCQYDVQQGEwJL
+UjENMAsGA1UECgwES0lDQTEVMBMGA1UECwwMQWNjcmVkaXRlZENBMRUwEwYDVQQD
+DAxzaWduR0FURSBDQTYwHhcNMjYwODExMDIxOTI4WhcNMjcxMDAxMTQ1OTU5WjCB
+kzELMAkGA1UEBhMCS1IxDTALBgNVBAoMBEtJQ0ExEzARBgNVBAsMCmxpY2Vuc2Vk
+Q0ExDzANBgNVBAsMBlNFUlZFUjENMAsGA1UECwwES0lDQTEPMA0GA1UECwwGU0VS
+VkVSMS8wLQYDVQQDDCbtlZzqta3thqDsp4Dso7ztg53qs7XsgqwoMTkyLjE2OC4x
+MS40KTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAKMonfIdU6yR01e3
+QdaTy222LwJkMgYpG6mAi14/wyOVo55WxsB7zu2oFmQN0et+WSHTPaH5S/Y43LAD
+643gCTakFA+bY6PxSXzVENnNQzFEjXd438CRw1YP33x42/zu16SJyHAGzBOlUZO9
+pcia5C/5G7Qdh9eQc0MO9QYqGdbtiTe73Rz8X8yF4hutHGaCKxxylqDFuGONv5GO
+Jm95NqGIwgMIedQ9cLEjbuEhDs8/sM5bYv5ylnCMYhWZIVxRAIhMSjPWrBsU3GTC
+FSW3HFRFKiAlNyzJU1kynQvTP2tfh9aRXzOD+LkHphVJKl9paNmF5Odv5vw2JgMk
+foUivXUCAwEAAaOCAg0wggIJMIGPBgNVHSMEgYcwgYSAFEElAdvtDsgzK4nvSmrc
+EAXSyaJvoWikZjBkMQswCQYDVQQGEwJLUjENMAsGA1UECgwES0lTQTEuMCwGA1UE
+CwwlS29yZWEgQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkgQ2VudHJhbDEWMBQGA1UE
+AwwNS0lTQSBSb290Q0EgNIICEDEwHQYDVR0OBBYEFN4t12DtvrKH2uG4jYKrBfJC
+uxaIMA4GA1UdDwEB/wQEAwIFIDAXBgNVHSAEEDAOMAwGCiqDGoyaRAUCAQQwgYUG
+A1UdEQR+MHygegYJKoMajJpECgEBoG0wawwm7ZWc6rWt7Yag7KeA7KO87YOd6rO1
+7IKsKDE5Mi4xNjguMTEuNCkwQTA/BgoqgxqMmkQKAQEBMDEwCwYJYIZIAWUDBAIB
+oCIEIEeK6H1BGbHsx0u8AiYTHuJhCIEl7qOCOJepMIKmPz+6MF8GA1UdHwRYMFYw
+VKBSoFCGTmxkYXA6Ly9sZGFwLnNpZ25nYXRlLmNvbTozODkvb3U9ZHA4cDI5NTc5
+LG91PWNybGRwLG91PUFjY3JlZGl0ZWRDQSxvPUtJQ0EsYz1LUjBEBggrBgEFBQcB
+AQQ4MDYwNAYIKwYBBQUHMAGGKGh0dHA6Ly9vY3NwLnNpZ25nYXRlLmNvbTo5MDIw
+L09DU1BTZXJ2ZXIwDQYJKoZIhvcNAQELBQADggEBAD0+n1SG43W+tF3d7+5e8WaG
+9qQS2crGWaG8R2BqXsUohSgTHDhJpcpWEDCYaOXxOi+s+OvlqjFfGcRCZaMKDCdc
+YkIyC/EOg7BfLeF0XJWSFgk+U3zeNGy56lAZ/xFngS5ZEJHj0iFhbO5X3WBxGC+F
+1D7ptT7KSmFeRFm3QJHI+Tr0wNm50oAv02j6y+BZ0pIt/BVAZ+pNhzy5KDMdENj1
+zt5qGoEQDLW+Oo29XVx+BvlzulNEOAgl1eHrsLVeoIUTbqasZX0G4aEX1OuP4uK3
+Ymyyoj9JaUW08vxyI4FFJdiuhJGfvfCkgikIFc1lAHY6F5gCLVi1T7B4nhWPQwQ=
+-----END CERTIFICATE-----
+" />
+<!-- 
+아래의 G2BBioInfo는 조달청에서 변경시 변경해줘야하는 내용입니다.
+G2B에 문의하여 받기
+2014.02.26 모본기기도 사용할 수 있도록 조치(김도훈)
+2019.04.24 스마트플러스 기기도 사용할 수 있도록 조치(윤종민)
+-->
+	<input type="hidden" name="G2BBioInfo"		id="G2BBioInfo"
+value="-----BEGIN PKCS7-----
+MIAGCSqGSIb3DQEHAqCAMIIJiAIBATEPMA0GCWCGSAFlAwQCAQUAMIAGCSqGSIb3
+DQEHAaCABIIBuzF8KMHWKb6+xaW+7r+hwMzGvCBFTEZJLTcyTXwxLjEuMC4yfEJI
+U01hcGkuZGxsfGRlNjcyZjI3OWIzYjVlY2Y5ZWIwYTY4ZGQ2NDUxM2E3YzE1Mjg2
+Mjh8MnwowdYpwK+0z7/CxL+5wrTPxrwgQklPLVNFQUx8MS4wLjIuMXxGUF9IU00u
+ZGxsfDM0ODljOTI2YTIxYWY2YWFmYzEzOWQ3OTQzYTgxNjM2N2ExZTExNTZ8M3wo
+wdYpvbTHwbiuuLYgQVNBTTIwNzJGUHwxLjAuMC4xNnxCaW9TaWduLmRsbHxiMmI0
+MGI2MDI4YTJmOGI4YTg4OTBkZmQyZjVkMjY4ZGE2OTNmNTNmfDR8KMHWKbjwursg
+TUtULTEwMDBGfDEuMC4wLjUgfFNBVEJUX2FwaS5kbGx8NDk2OWFiYWExODU4ZjI2
+ZDQzNDdhY2NhMzdjYTkyNzQ3YWQ4MzIwZnw1fCjB1im9uri2xq7Hw7evvbogQlNU
+MjAxRlBNU3wxLjAuMC4xNnxCaW9TaWduLmRsbHxiMmI0MGI2MDI4YTJmOGI4YTg4
+OTBkZmQyZjVkMjY4ZGE2OTNmNTNmAAAAAKCCBbIwggWuMIIElqADAgECAgQEmTom
+MA0GCSqGSIb3DQEBCwUAMEoxCzAJBgNVBAYTAktSMQ0wCwYDVQQKDARLSUNBMRUw
+EwYDVQQLDAxBY2NyZWRpdGVkQ0ExFTATBgNVBAMMDHNpZ25HQVRFIENBNTAeFw0x
+ODEyMjAwMjE1NDJaFw0yMDAxMDIxNDU5NTlaMIGFMQswCQYDVQQGEwJLUjENMAsG
+A1UECgwES0lDQTETMBEGA1UECwwKbGljZW5zZWRDQTEVMBMGA1UECwwM65Ox66Gd
+6riw6rSAMRkwFwYDVQQLDBBLSUNB6rOg6rCd7IS87YSwMREwDwYDVQQLDAjshLzt
+hLBSQTENMAsGA1UEAwwES0lDQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoC
+ggEBAIZLfXC7q0tjOEiHBQzfdXew02ooFI7qygKE7SQkoGRRzXcxvYlO4vyOEEz4
+QjE8dvFS3/gOksC0kBeYqFxDYgMUouYKVvJ6lePYEut3gwN2MdJVyAiWlp8dqkQs
+k+ZftFvOmlcklhIvOZ/Y3qzUynVyUcuYAppsias877DLiWCCSJifZ8K3XFfNEsmI
+wbCULE8fhfbHgVOVOpUN4TCAXRsBbOsa9RPEvndLA5WMXs0tDqAQJs19faqtAmJc
++N1fabpBNs4ncC0lIYM9olcNBi3OIJpW03mnwB9vttjBOmG4cxWCgVnMlYvLu3ev
+Ibs/Lo2hJIbZddHVkd0LVImbQNMCAwEAAaOCAl4wggJaMIGPBgNVHSMEgYcwgYSA
+FNi+OuxFmcWe45zqgR/SHRKwNj6IoWikZjBkMQswCQYDVQQGEwJLUjENMAsGA1UE
+CgwES0lTQTEuMCwGA1UECwwlS29yZWEgQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkg
+Q2VudHJhbDEWMBQGA1UEAwwNS0lTQSBSb290Q0EgNIICEB0wHQYDVR0OBBYEFCeB
+n/cXsvlfBVY7alo5SCgmDP5PMA4GA1UdDwEB/wQEAwIGwDB1BgNVHSAEbjBsMGoG
+CiqDGoyaRAUCAQEwXDAsBggrBgEFBQcCARYgaHR0cDovL3d3dy5zaWduZ2F0ZS5j
+b20vY3BzLmh0bWwwLAYIKwYBBQUHAgIwIB4ex3QAIMd4yZ3BHLKUACCs9cd4x3jJ
+ncEcx4WyyLLkMHkGA1UdEQRyMHCBFHJrZHVkdHRAc2lnbmdhdGUuY29toFgGCSqD
+GoyaRAoBAaBLMEkMBEtJQ0EwQTA/BgoqgxqMmkQKAQEBMDEwCwYJYIZIAWUDBAIB
+oCIEIHyuxazQdJUVSOgYlQCK45wc6dUSAYFIiEryDrWnuPL8MF8GA1UdHwRYMFYw
+VKBSoFCGTmxkYXA6Ly9sZGFwLnNpZ25nYXRlLmNvbTozODkvb3U9ZHA3cDEwMTUx
+LG91PWNybGRwLG91PUFjY3JlZGl0ZWRDQSxvPUtJQ0EsYz1LUjBEBggrBgEFBQcB
+AQQ4MDYwNAYIKwYBBQUHMAGGKGh0dHA6Ly9vY3NwLnNpZ25nYXRlLmNvbTo5MDIw
+L09DU1BTZXJ2ZXIwDQYJKoZIhvcNAQELBQADggEBAIZBYntLboQA0wS1pLkICK8j
+2qYrA+GvBpBfnljCBo/aPcfJYnjV9ftQ7xWrYVjel7nwj0XLYon+O7+EDBzwIy03
+K/p15yS8KOznoL/tO6lv/m6DGGtXC1Iq5glYBjfPQEYIybFk/DU6wDOZU9F5taVh
++PkaGy/aToM/iUuVJZNBKbNwXKd/M/ugLxtl4DTy2p8mZvaUUII4NmS7G+xOTaRV
+ctc6aSLnzu649CHAehuPnu/sAQhXKrlJars49/JRtVfJQkP02OFedQVJV3NCVy2R
+IRBeR/CotJ+0P8Q5uz5dcsPM/C1VVDBpPq1iIoh6iXNkuCNMPOG1hYVGCH/7zTAx
+ggHoMIIB5AIBATBSMEoxCzAJBgNVBAYTAktSMQ0wCwYDVQQKDARLSUNBMRUwEwYD
+VQQLDAxBY2NyZWRpdGVkQ0ExFTATBgNVBAMMDHNpZ25HQVRFIENBNQIEBJk6JjAN
+BglghkgBZQMEAgEFAKBpMBgGCSqGSIb3DQEJAzELBgkqhkiG9w0BBwEwHAYJKoZI
+hvcNAQkFMQ8XDTE5MDQxMTAxMDAxOVowLwYJKoZIhvcNAQkEMSIEIL7bwHcHBkXv
+/gavBYNOGGaUbnFxr8KJs0Dq9+pA+lvdMA0GCSqGSIb3DQEBAQUABIIBAA9F/nQU
+5lDcktQ8tw4ZbjZgxT+cTlGXu4CZftxZXNAmBKQwm2qa/UeZTInJR50eUhZYkAWH
+OOiTdRSX1YguXdMMl5YSqFOSu3OSBCMEKhPll95WDt00u/CP4BmgrqHLdb/Ilyz0
+/P/UkZ4AYXHuZ8aT061MZ+PtUsLYGrxAi+v/W98E4iqA617k0y6C5C+LLyfZ+snD
+zJcWev6yCrviauLEtqGNzU2K0ygMU9tgmHZPgPo5nDOlhek0ZMzhRyRhTVQzNBGR
+L/17ctrMyw6fcI80j3EKjbyfxEGdGHTzBkN7LLK4CoaxGAeYvPgVJ7LWD7CneO89
+nt4Hutk5aqtbCmAAAAAA
+-----END PKCS7-----"/>
+</form>
+<!-- LblockHeader -->
+<div id="LblockHeader">
+	<div id="LblockHeaderIn">
+		<div id="LblockTopLogo">
+			<a href="/ebid.com.cmd.MainCmd.dev"><img src="/img/global/topLogo.gif" alt="한국토지주택공사 전자조달시스템" /></a>
+		</div>
+		
+		
+		<div id="LblockSupportMenu">
+			<ul>
+			<li class="Lfirst"><a href="/ebid.com.cmd.MainCmd.dev">Home</a></li>
+			<li class="Lidx1"><a href="/ebid.com.cmd.MainCmd.dev?param=login">LogIn</a></li>
+			<li class="Lidx2"><a href="/ebid.com.SiteMap.dev">Sitemap</a></li>
+			<li class="Llast"><a href="/ebid.com.Contactus.dev">Contact Us</a></li>
+			</ul>
+		</div>
+				
+		<div id="LblockTopMenu">
+		
+<ul class="Lclear">
+<li class="Lfirst"><span><a href="/ebid.com.ebidInfomation.dev">입찰안내</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.com.ebidInfomation.dev">전자조달시스템안내</a></span></li>
+<li class="Llast"><span><a href="/ebid.com.GuidLine.dev">길라잡이</a></span></li>
+</ul>
+</li>
+<li class="Lidx1"><span><a href="/ebid.op.op.cmd.OrderPlanListCmd.dev">발주</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.op.op.cmd.OrderPlanListCmd.dev">발주계획</a></span></li>
+</ul>
+</li>
+<li class="Lidx2"><span><a href="/ebid.et.tp.cmd.FieldfairDatumListCmd.dev">입찰</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.et.tp.cmd.FieldfairDatumListCmd.dev">현장설명회</a></span></li>
+<li class="Lidx1"><span><a href="/ebid.et.tp.cmd.BidMasterListCmd.dev">입찰공고</a></span></li>
+<li class="Lidx2"><span><a href="/ebid.et.ts.cmd.BidCooperListCmd.dev">투찰</a></span></li>
+<li class="Lidx3"><span><a href="/ebid.et.op.cmd.BidElectronListCmd.dev">전자수의시담</a></span></li>
+<li class="Lidx4"><span><a href="/ebid.et.rs.cmd.RseBidMasterListCmd.dev">정기안전점검</a></span></li>
+<li class="Llast"><span><a href="/ebid.et.re.cmd.RepBidMasterListCmd.dev">기업토지매입</a></span></li>
+</ul>
+</li>
+<li class="Lidx3"><span><a href="/ebid.et.tp.cmd.PqScningInitListCmd.dev?scningGb=01&leftMenuType=pqList">심사</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.et.tp.cmd.PqScningInitListCmd.dev?scningGb=01&leftMenuType=pqList">시설공사</a></span></li>
+<li class="Lidx1"><span><a href="/ebid.et.sc.cmd.EffectnPqOutListCmd.dev">용역</a></span></li>
+<li class="Lidx2"><span><a href="/ebid.et.sc.cmd.FitnessScningResourceOutListCmd.dev">지급자재</a></span></li>
+<li class="Lidx3"><span><a href="/ebid.et.sc.cmd.FitnessScningArticleOutListCmd.dev">물품</a></span></li>
+<li class="Lidx4"><span><a href="/ebid.et.sc.cmd.ScningOutComListCmd.dev">최종낙찰</a></span></li>
+<li class="Llast"><span><a href="/ebid.cm.om.cmd.BbsOpenScnRoomOutListCmd.dev?bbsType=93">심문고</a></span></li>
+</ul>
+</li>
+<li class="Lidx4"><span><a href="/ebid.ct.ct.cmd.CtrctMasterListCmd.dev">계약</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.ct.ct.cmd.CtrctMasterListCmd.dev">전자계약</a></span></li>
+<li class="Llast"><span><a href="/ebid.ct.ct.cmd.SrvcsexpdocListCmd.dev">내역서관리</a></span></li>
+</ul>
+</li>
+<li class="Lidx5"><span><a href="/ebid.pp.pp.cmd.PrePayCompanyCUInitCmd.dev">대금지급</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.pp.pp.cmd.PrePayCompanyCUInitCmd.dev">선급금</a></span></li>
+<li class="Lidx1"><span><a href="/ebid.pp.pp.cmd.PpvunexcListCmd.dev">유보금</a></span></li>
+<li class="Llast"><span><a href="/ebid.pp.pp.cmd.AcpsCompanyCUInitCmd.dev">기성금</a></span></li>
+</ul>
+</li>
+<li class="Llast"><span><a href="/ebid.cm.om.cmd.CcrAppInitCmd.dev">실적증명서발급</a></span>
+<ul>
+<li class="Lfirst"><span><a href="/ebid.cm.om.cmd.CcrAppInitCmd.dev">실적증명서발급</a></span></li>
+<li class="Llast"><span><a href="/ebid.cm.om.cmd.CcrAppTruthCmd.dev">진위확인</a></span></li>
+</ul>
+</li>
+</ul>
+		</div>
+		<div id="MyMenu_Select">
+			<img src="/img/main/i_mymenu.gif" alt="나의메뉴선택하기" />
+			<select id="MyMenu_Select2" name="MyMenu_Select2" onchange="cn_mymenuList()">
+				<option value="-">나의메뉴를선택하세요</option>
+
+	      </select>
+	    </div>
+		<div id="LblockSupportMenu2">
+			<ul>
+			<li class="Lfirst"><span>고객센터</span>
+			<ul>
+			<li class="Lfirst"><a href="/ebid.cm.om.cmd.BbsNoticeInitListCmd.dev">공지사항</a></li>
+			<li class="Lidx1"><a href="/ebid.cm.om.cmd.BbsFaqOutListCmd.dev">FAQ</a></li>
+			<!-- <li class="Lidx2"><a href="/ebid.cm.om.cmd.BbsQnaOutListCmd.dev">Q&amp;A</a></li> --> 
+			<!-- <li class="Lidx2"><a href="#">Q&amp;A</a></li>-->
+			<li class="Lidx2"><a href="/ebid.cm.om.cmd.DataOutListCmd.dev">자료실</a></li>
+			<!-- li class="Llast"><a href="/ebid.cm.om.cmd.CcrreqInitCmd.dev?accpsmt_ctfct_cd=10">증명서발급</a></li-->
+			</ul>
+			</li>
+			<li class="Llast"><span>My Bid</span>
+			<ul>
+			<li class="Lfirst"><a href="/ebid.cm.om.cmd.VndrInfoDetailCmd.dev">나의정보</a></li>
+			<li class="Lidx1"><a href="/ebid.cm.om.cmd.ConcerntndrInitCmd.dev">관심입찰</a></li>
+			<li class="Lidx2"><a href="/ebid.cm.om.cmd.OnlineCtrctDocInitCmd.dev">온라인서류제출</a></li> <!-- 2015.12.10 김기현 추가 -->
+			<li class="Llast"><a href="/ebid.cm.om.cmd.MailboxRecvMasterListCmd.dev">문서함</a></li>
+			</ul>
+			</li>
+			</ul>
+		</div>
+	</div>
+</div><!--// LblockHeader -->
+
+
+<div id="LblockLeft">
+	<div id="LblockLeftTitle"><h1>고객센터</h1></div><div id="LblockLeftMenu" class="LslideMenu"><ul>
+<li class=""><span><a href="/ebid.cm.om.cmd.BbsNoticeInitListCmd.dev">공지사항</a></span></li>
+<li class=""><span><a href="/ebid.cm.om.cmd.BbsFaqOutListCmd.dev">시스템 FAQ</a></span></li>
+<li class="Lopen"><span><a href="#">자료실</a></span>
+<ul>
+<li class="Lcurrent"><span><a href="/ebid.cm.om.cmd.DataOutListCmd.dev">입찰 및 심사기준(지침)</a></span></li>
+<li class=""><span><a href="/ebid.cm.om.cmd.OutbbsListCmd.dev">내역서자료실</a></span></li>
+<li class=""><span><a href="/ebid.cm.om.cmd.BbsManualInitListCmd.dev">사용자매뉴얼</a></span>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="LblockMain">
+
+	<div id="LblockPageTitle">
+		<h1>입찰 및 심사기준(집행)</h1>
+	</div><!-- end LblockPageTitle -->
+<form name="wform" method="post" onSubmit="return false;">
+</form>
+<form name="iform" method="post" onSubmit="return false;">
+	<input type="hidden" id="classfiCd"	name="classfiCd" value="" /> 
+	<input type="hidden" id="classfiNm"	name="classfiNm" value="" /> 
+	<input type="hidden" id="detailClassfiCd"	name="detailClassfiCd" value="" />
+</form>
+<form name="jform" method="post" onSubmit="return false;">
+	<input type="hidden" id="ntcthsSeqNum"	name="ntcthsSeqNum" value="" />
+	<input type="hidden" id="ntcthsViewCnt" name="ntcthsViewCnt" value="" />
+</form>
+
+<div id="LblockMainBody">
+	<div id="LblockSearch">
+		<div>
+			<div>
+				<form name="sform" id="sform" method="post" onSubmit="return fn_dds_search();">
+					<table summary="검색조건">
+						<caption>검색조건</caption>
+						<tbody>
+							<tr>
+								<th><label for="classfiNm">입찰 및 심사기준(집행) 명</label></th>
+								<td>
+									<input type="text" class="Ltext WV:제목:false:maxByteLength=255" id="s_detailClassfiNm" name="s_detailClassfiNm" value="" size="60" />
+								</td>
+							</tr>
+						</tbody>
+					</table>
+					<input type="image" class="Limage" src="/img/global/btn_search.gif" alt="search button" />
+				</form>
+			</div>
+		</div>
+	</div><!-- end LblockSearch -->
+
+	<div id="LblockListTable0" class="LblockListTable">
+		<div class="Lwrapper">
+			<form name="pform" method="post">				
+				<input type="hidden" name="selectednum" value="" />	
+				
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+										
+				
+				
+	
+				<table summary="목록정보">
+					<caption>목록정보</caption>
+					<thead>
+						<tr>
+							<th colspan="2">입찰 및 심사기준(집행)</th>
+						</tr>						
+					</thead>					
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1201','0401');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1201','0401');">		
+								<td style="text-align:left">▶ 건설공사 PQ심사서류 작성시 유의사항(자기평가서 산정시 잘못된 사례를 중심으로)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1201','0501');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1201','0501');">		
+								<td style="text-align:left">▶ 건설기술용역 PQ 및 폐기물 적격심사 등 심사서류 작성시 유의사항</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[공공민간공동사업 등]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1601','0402');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1601','0402');">		
+								<td style="text-align:left">▶ 민간사업자 선정 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[공통]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1017','0201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1017','0201');">		
+								<td style="text-align:left">▶ 전자조달시스템 이용약관</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1017','0202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1017','0202');">		
+								<td style="text-align:left">▶ 전자입찰특별유의서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1017','0203');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1017','0203');">		
+								<td style="text-align:left">▶ 공정경쟁 및 청렴계약입찰특별유의서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1017','0701');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1017','0701');">		
+								<td style="text-align:left">▶ 선금지급기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1017','0702');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1017','0702');">		
+								<td style="text-align:left">▶ 경쟁적 대화에 의한 계약체결 기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[공사]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0201');">		
+								<td style="text-align:left">▶ 입찰참가자격사전심사기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0202');">		
+								<td style="text-align:left">▶ 공사적격심사세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0203');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0203');">		
+								<td style="text-align:left">▶ 최저가 낙찰제 대상공사에 대한 입찰금액의 적정성심사세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0205');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0205');">		
+								<td style="text-align:left">▶ 일괄입찰 등에 의한 낙찰자 결정 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0207');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0207');">		
+								<td style="text-align:left">▶ 견본주택 일괄입찰 적격심사 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0208');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0208');">		
+								<td style="text-align:left">▶ 공사입찰유의서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0209');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0209');">		
+								<td style="text-align:left">▶ 공사입찰특별유의서(1)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0210');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0210');">		
+								<td style="text-align:left">▶ 공사입찰특별유의서(2)(일괄입찰공사)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0211');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0211');">		
+								<td style="text-align:left">▶ 공사계약일반조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0212');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0212');">		
+								<td style="text-align:left">▶ 공사계약특수조건(1)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0213');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0213');">		
+								<td style="text-align:left">▶ 공사계약특수조건(2)(일괄입찰공사)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0215');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0215');">		
+								<td style="text-align:left">▶ 등급별 유자격자명부 등록 및 운용기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0216');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0216');">		
+								<td style="text-align:left">▶ 공사계약 종합심사낙찰제 세부심사기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0302');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0302');">		
+								<td style="text-align:left">▶ 간이형 공사계약 종합심사낙찰제 세부심사기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0502');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0502');">		
+								<td style="text-align:left">▶ 종합심사낙찰제 물량,시공계획 심사위원회 설치 및 운영기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','0601');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','0601');">		
+								<td style="text-align:left">▶ 안전계약특수조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1018','1101');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1018','1101');">		
+								<td style="text-align:left">▶ 시공책임형 건설사업관리 방식 특례운용기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[용역]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0101');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0101');">		
+								<td style="text-align:left">▶ 하도급관리지침(건설엔지니어링)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0102');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0102');">		
+								<td style="text-align:left">▶ 건설엔지니어링(구.건설기술용역) 종합심사낙찰제</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0103');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0103');">		
+								<td style="text-align:left">▶ 기술용역 등 제안서 평가 운영지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0104');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0104');">		
+								<td style="text-align:left">▶ 환경영향평가 등 재대행 승인업무 처리지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0105');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0105');">		
+								<td style="text-align:left">▶ 용역적격심사기준 한시적 운영방안</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0106');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0106');">		
+								<td style="text-align:left">▶ 2단계 경쟁등의 입찰 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0201');">		
+								<td style="text-align:left">▶ 용역적격심사 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0202');">		
+								<td style="text-align:left">▶ 용역계약이행능력심사 세부기준(직할시공)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0203');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0203');">		
+								<td style="text-align:left">▶ 협상에의한 계약체결기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0204');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0204');">		
+								<td style="text-align:left">▶ 용역입찰유의서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0205');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0205');">		
+								<td style="text-align:left">▶ 용역계약일반조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0206');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0206');">		
+								<td style="text-align:left">▶ 용역계약특수조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0207');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0207');">		
+								<td style="text-align:left">▶ 단지조성 설계공모 심사 운영지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0301');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0301');">		
+								<td style="text-align:left">▶ 건설기술 설계용역 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0401');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0401');">		
+								<td style="text-align:left">▶ 일반용역 수의계약 제안서 평가기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1019','0501');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1019','0501');">		
+								<td style="text-align:left">▶ 일반용역 협상에 의한 계약 제안서 평가 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[용역 사업수행능력평가지침]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0101');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0101');">		
+								<td style="text-align:left">▶ 공동주택 정보통신공사 감리용역 사업수행능력 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0301');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0301');">		
+								<td style="text-align:left">▶ 전기설계용역 사업수행능력평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0302');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0302');">		
+								<td style="text-align:left">▶ 영향평가분야용역 사업수행능력평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0303');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0303');">		
+								<td style="text-align:left">▶ 건설엔지니어링사업자 사업수행능력평가 지침(설계)(단지조성 등 설계용역 사업수행능력평가지침)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0304');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0304');">		
+								<td style="text-align:left">▶ 건설폐기물처리용역 적격업체 평가기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0305');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0305');">		
+								<td style="text-align:left">▶ 건설사업관리용역사업자 사업수행능력평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0306');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0306');">		
+								<td style="text-align:left">▶ 주택건설공사 정기안전점검용역 사업수행능력 평가기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0307');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0307');">		
+								<td style="text-align:left">▶ 건축 설계공모 심사운영 지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0401');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0401');">		
+								<td style="text-align:left">▶ 송전선로 이설공사 감리용역 사업수행능력평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0501');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0501');">		
+								<td style="text-align:left">▶ 송전선로 설계용역 사업수행능력평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0502');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0502');">		
+								<td style="text-align:left">▶ 사업장일반폐기물처리용역적격업체평가세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0601');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0601');">		
+								<td style="text-align:left">▶ 전기공사 감리용역 사업수행능력평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0602');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0602');">		
+								<td style="text-align:left">▶ 소방공사 설계감리용역 사업수행능력 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0603');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0603');">		
+								<td style="text-align:left">▶ 지정폐기물처리용역적격업체평가세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0604');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0604');">		
+								<td style="text-align:left">▶ 지반조사용역 사업수행능력 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0605');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0605');">		
+								<td style="text-align:left">▶ 건축사법에 따른 설계자 선정을 위한 사업수행능력평가 지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0701');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0701');">		
+								<td style="text-align:left">▶ 연약지반 침하안정관리용역 사업수행능력 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0702');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0702');">		
+								<td style="text-align:left">▶ 스마트도시 정보통신 설계용역 사업수행능력평가 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0703');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0703');">		
+								<td style="text-align:left">▶ 공동주택 정밀안전진단 등 용역 사업수행능력평가 지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','0901');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','0901');">		
+								<td style="text-align:left">▶ 전과정 사업관리(PM) 용역 시범사업 특례운용 기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','1001');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','1001');">		
+								<td style="text-align:left">▶ 스마트도시 건설사업 감리용역 사업수행능력 평가지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','1002');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','1002');">		
+								<td style="text-align:left">▶ 토양정화사업_적격업체평가_세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','1101');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','1101');">		
+								<td style="text-align:left">▶ 기술용역 등 제안서평가 운영지침</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','1201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','1201');">		
+								<td style="text-align:left">▶ 매장유산 조사용역 수행능력심사기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','1202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','1202');">		
+								<td style="text-align:left">▶ 도로 및 지하시설물 GIS DB 구축용역 사업수행능력평가 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1023','1203');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1023','1203');">		
+								<td style="text-align:left">▶ 건설사업관리용역 종합심사낙찰제 세부심사기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[물품구매(제조)]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0201');">		
+								<td style="text-align:left">▶ 물품구매(제조)적격심사세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0202');">		
+								<td style="text-align:left">▶ 물품구매(제조)계약이행능력심사기준(직할시공)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0203');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0203');">		
+								<td style="text-align:left">▶ 중소기업자간 경쟁제품중 물품의 구매에관한 계약이행능력심사 세부기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0204');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0204');">		
+								<td style="text-align:left">▶ 물품구매(제조) 입찰유의서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0205');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0205');">		
+								<td style="text-align:left">▶ 물품구매(제조) 계약일반조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0206');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0206');">		
+								<td style="text-align:left">▶ 물품구매(제조) 계약특수조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','0701');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','0701');">		
+								<td style="text-align:left">▶ LH 중소기업자간 경쟁물품에 대한 계약이행능력 심사기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1020','1201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1020','1201');">		
+								<td style="text-align:left">▶ 시운전조건부계약 추가특수조건</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[기타]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','0201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','0201');">		
+								<td style="text-align:left">▶ 우수전문건설업체 현황</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','0202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','0202');">		
+								<td style="text-align:left">▶ 매장유산 조사용역 대가산정기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','0301');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','0301');">		
+								<td style="text-align:left">▶ 현재진행중인 용역 및 참여기술자 현황</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','0302');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','0302');">		
+								<td style="text-align:left">▶ 시공평가표 및 평가기준</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','0501');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','0501');">		
+								<td style="text-align:left">▶ 종합심사낙찰제세부심사기준Q&amp;A</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','1001');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','1001');">		
+								<td style="text-align:left">▶ (측량용역)자기평가표 EXCEL 양식</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','1201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','1201');">		
+								<td style="text-align:left">▶ 우수시공업체현황 및 품질하위업체현황</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1021','1202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1021','1202');">		
+								<td style="text-align:left">▶ 최저가낙찰제세부심사기준Q&amp;A</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+									<th colspan="2" style="text-align:left">&nbsp;&nbsp;&nbsp;[서식]</th>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0201');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0201');">		
+								<td style="text-align:left">▶ 공사도급계약서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0202');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0202');">		
+								<td style="text-align:left">▶ 업체별 내역작성 담당 현황</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0203');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0203');">		
+								<td style="text-align:left">▶ 채권자계좌이체 거래약정서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0303');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0303');">		
+								<td style="text-align:left">▶ 담합방지각서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0304');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0304');">		
+								<td style="text-align:left">▶ 공동수급표준협정서(공동,분담,주계약자)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0501');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0501');">		
+								<td style="text-align:left">▶ 청렴계약(서약)서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0502');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0502');">		
+								<td style="text-align:left">▶ 조세포탈 등 유죄판결 비대상자 서약서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0701');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0701');">		
+								<td style="text-align:left">▶ 입찰시 자재업체 선정 관련 양식(주요 마감자재 선정(변경) 계획서, 납품포기 및 변경동의(사유)서, 참고자료)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0702');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0702');">		
+								<td style="text-align:left">▶ 공정계약 서약서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0801');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0801');">		
+								<td style="text-align:left">▶ 하도급대금 직불조건부 입찰참가확약서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','0901');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','0901');">		
+								<td style="text-align:left">▶ 대금청구 절차 및 구비서류</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1001');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1001');">		
+								<td style="text-align:left">▶ 입찰참가신청서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1002');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1002');">		
+								<td style="text-align:left">▶ 입찰서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1101');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1101');">		
+								<td style="text-align:left">▶ 하도급표준계약서(건설)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1102');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1102');">		
+								<td style="text-align:left">▶ 하도급표준계약서(전기)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1103');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1103');">		
+								<td style="text-align:left">▶ 하도급표준계약서(정보통신)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1104');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1104');">		
+								<td style="text-align:left">▶ 건설현장식당 관련 양식(선정확약서,선정계약서,운영계획서,포기서 등)</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1105');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1105');">		
+								<td style="text-align:left">▶ LH 중소기업자간 경쟁물품에 대한 계약 납품이행 동의서</td>
+							</tr>
+						</tbody>
+						
+					
+					
+						<thead>
+							<tr>
+								
+							</tr>											
+						</thead>
+						
+						
+						<tbody>
+							<tr onkeypress="fn_dds_open('1022','1106');" style="cursor:hand" onmouseover="cn_tableList_Clr(this,'on')" onFocus="cn_tableList_Clr(this,'on')" onmouseout="cn_tableList_Clr(this,'off')" onblur="cn_tableList_Clr(this,'off')" onclick="fn_dds_open('1022','1106');">		
+								<td style="text-align:left">▶ 유지보수공사 입찰시 자재 선정 관련 양식(주요 사용자재 선정(변경) 계획서 및 선정업체 사용 확약서, 납품포기 및 변경동의서 양식)</td>
+							</tr>
+						</tbody>
+						
+					
+				</table>
+				<br>
+				<div id="LblockButton">		
+					<a href="#" onclick="fn_goPage1()" onKeyPress="fn_goPage1()" class="Lbtn"><input type="button" value="(구) 대한주택공사 입찰집행 및 심사기준" /></a>
+					<a href="#" onclick="fn_goPage3()" onKeyPress="fn_goPage3()" class="Lbtn"><input type="button" value="(구) 한국토지공사 입찰집행 및 심사기준 " /></a>
+				</div>
+			</form>	
+		</div>
+	</div><!-- end LblockListTable1 -->
+	</div><!-- end LblockMainBody -->
+	</div><!-- end LblockMain -->
+
+<div id="LblockFooter">
+	<div id="LblockFooterIn">
+		<div id="LblockFooterLogo">
+			<a href="#"><img src="/img/global/footerLogo.gif" alt="사이트 하단 로고" /></a>
+		</div>
+		
+		<div id="LblockFooterMenu"> 
+			<ul>
+				<li class="Lfirst"><a href="/ebid.cm.om.cmd.BbsNoticeInitListCmd.dev">고객센터</a></li>
+				<li class="Lidx1"><a href="javascript:cn_contants_userGuid()">이용안내</a></li>
+				<li class="Lidx2"><a href="javascript:cn_contants_personSafe()">개인정보보호</a></li>
+				<li class="Lidx3"><a href="javascript:cn_contants_vndrRegInfo()">업체등록안내</a></li>
+				<li class="Llast"><a href="javascript:cn_contants_email()">Email 무단수집거부</a></li>
+			</ul>
+		</div>
+		
+		<div id="LblockFooterCopyright">
+			<span>경기도 성남시 분당구 주공3길(구미동 175) 한국토지주택공사 대표전화 031-738-3114 COPYRIGHT(C)2009 By Korea National Hausing Corporation. ALL RIGHT RESERVED.</span>
+		</div>
+		
+		<div id="LblockFooterFamilySite">
+			<h1>관련사이트 바로가기</h1>
+			<ul>
+				<li class="Lfirst"><a href="http://www.lh.or.kr" target="_blank">한국토지주택공사</a></li>
+				<li class="Lidx1"><a href="http://cotis.lh.or.kr" target="_blank">건설기술정보시스템(COTIS)</a></li>
+				<li class="Lidx2"><a href="http://www.g2b.go.kr" target="_blank">나라장터</a></li>
+				<li class="Lidx3"><a href="http://www.smpp.go.kr" target="_blank">중소기업공동구매정보망</a></li>
+				<li class="Lidx4"><a href="http://renew.signgate.com" target="_blank">인증서발급안내</a></li>
+				<li class="Lidx5"><a href="http://www.sgic.co.kr" target="_blank">서울보증보험</a></li>
+				<li class="Lidx6"><a href="http://www.cak.or.kr" target="_blank">대한건설협회</a></li>
+				<li class="Lidx7"><a href="http://www.kocea.or.kr" target="_blank">한국건설기술인협회</a></li>
+				<li class="Lidx8"><a href="http://www.kica.or.kr" target="_blank">한국정보통신공사협회</a></li>
+				<li class="Lidx9"><a href="https://www.kfsi.or.kr" target="_blank">한국소방안전원</a></li>
+				<li class="Lidx10"><a href="http://www.cgbest.co.kr" target="_blank">건설공제조합</a></li>
+				<li class="Lidx11"><a href="http://www.nts.go.kr" target="_blank">국세청</a></li>
+				<li class="Lidx12"><a href="http://www.juso.go.kr" target="_blank">도로명주소안내</a></li>
+				<li class="Last"><a href="https://help.lh.or.kr:18443" target="_blank">원격지원서비스</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+</div>
+</body>
+<script type="text/javascript">
+</script>
+</html>
