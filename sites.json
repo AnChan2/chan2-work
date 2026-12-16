@@ -1371,8 +1371,8 @@
    "name": "한국토지주택공사(LH)",
    "group": "공사·공기업",
    "home": "https://www.lh.or.kr",
-   "url": "https://www.lh.or.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
+   "note": "전자조달 자료실 (확인 중)",
    "sources": []
   },
   {
@@ -1380,8 +1380,8 @@
    "name": "경기주택도시공사(GH)",
    "group": "공사·공기업",
    "home": "https://www.gh.or.kr",
-   "url": "https://www.gh.or.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "url": "https://www.gh.or.kr/gh/notice.do",
+   "note": "공지사항 게시판 (확인 중)",
    "sources": []
   },
   {

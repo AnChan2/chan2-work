@@ -1,10 +1,14 @@
 [
   {
-    "name": "dj_search2",
-    "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80"
+    "name": "lh_list",
+    "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev"
   },
   {
-    "name": "ulsan_view",
-    "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A"
+    "name": "gh_notice",
+    "url": "https://www.gh.or.kr/gh/notice.do"
+  },
+  {
+    "name": "gh_search",
+    "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srchKey=title&srchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5"
   }
 ]
