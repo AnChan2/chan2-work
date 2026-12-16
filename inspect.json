@@ -1,5 +1,17 @@
 [
   {
+    "name": "dj_list",
+    "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908"
+  },
+  {
+    "name": "dj_search",
+    "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80"
+  },
+  {
+    "name": "dj_view",
+    "url": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=53180&menuSeq=1908"
+  },
+  {
     "name": "ulsan_view",
     "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A"
   }
