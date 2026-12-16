@@ -1,0 +1,155 @@
+URL: https://www.jeonnam-gwangju.go.kr/contentsView.do?pageId=jngj24
+STATUS: 200  LEN: 76054
+TITLE: 고시공고 | 전남광주통합특별시청
+
+
+A {'href': '#gnbMenu'} | 메뉴 바로가기
+A {'href': '#mainContent'} | 본문 바로가기
+A {'href': 'https://dongbu.jeonnam.go.kr/'} | 구)동부지역본부
+A {'href': 'https://www.jeonnam.go.kr/'} | 구)전라남도
+A {'href': 'https://www.gwangju.go.kr/'} | 구)광주광역시
+A {'href': 'https://council.jeonnam-gwangju.go.kr/'} | 전남광주통합특별시의회
+A {'href': 'https://120.jeonnam-gwangju.go.kr'} | 120콜센터
+A {'href': 'https://www.jeonnam-gwangju.go.kr'} | 
+A {'href': 'https://www.jeonnam.go.kr/'} | 
+A {'href': 'https://www.gwangju.go.kr/'} | 
+A {'href': 'https://dongbu.jeonnam.go.kr/'} | 
+A {'href': 'https://council.jeonnam-gwangju.go.kr/'} | 
+A {'href': 'https://120.jeonnam-gwangju.go.kr'} | 
+A {'href': '/boardList.do?boardId=JG_0000000016&pageId=jngj40'} | 소통참여
+A {'href': '/boardList.do?boardId=JG_0000000016&pageId=jngj40'} | 시민의소리
+A {'href': '/contentsView.do?pageId=jngj41'} | 제안(국민신문고)
+A {'href': 'https://sotong.jeonnam-gwangju.go.kr/intro/intro.html'} | 전남광주소통온(ON)
+A {'href': '/boardList.do?boardId=JG_0000000038&pageId=jngj245'} | 통합지원금 정책제안
+A {'href': '/boardList.do?boardId=JG_0000000031&pageId=jngj141'} | 전남광주통합특별시 서남권 미래발전 제안
+A {'href': '/contentsView.do?pageId=jngj64'} | 전자민원
+A {'href': '/contentsView.do?pageId=jngj64'} | 민원안내
+A {'href': '/contentsView.do?pageId=jngj64'} | 자격증교부
+A {'href': '/contentsView.do?pageId=jngj65'} | 어디서나민원처리제
+A {'href': '/contentsView.do?pageId=jngj66'} | 무인민원발급
+A {'href': '/contentsView.do?pageId=jngj67'} | 민원후견인제
+A {'href': '/boardList.do?boardId=JG_0000000019&pageId=jngj68'} | 민원편람
+A {'href': '/contentsView.do?pageId=jngj115'} | 여권안내
+A {'href': '/contentsView.do?pageId=jngj115'} | 여권 개요
+A {'href': '/contentsView.do?pageId=jngj70'} | 여권 발급&재발급
+A {'href': 'https://www.passport.go.kr/home/kor/contents.do?menuPos=32'} | 여권 사진규정
+A {'href': 'https://www.passport.go.kr/home/kor/applicationForm/index.do?menuPos=42'} | 여권 민원서식
+A {'href': 'https://www.gov.kr/mw/mofa/pssptIsuStatSrch.do?capp_biz_cd=PG4CADM0406&selectedSeq=01&minwonFormSkipYn=Y'} | 여권발급상태조회
+A {'href': '/contentsView.do?pageId=jngj74'} | 국제운전면허증발급
+A {'href': '/contentsView.do?pageId=jngj125'} | 민원신청
+A {'href': '/contentsView.do?pageId=jngj125'} | 365생활민원
+A {'href': '/contentsView.do?pageId=jngj127'} | 시장에게바란다
+A {'href': '/contentsView.do?pageId=jngj87'} | 나의 민원조회
+A {'href': '/contentsView.do?pageId=jngj87'} | 온라인민원
+A {'href': '/contentsView.do?pageId=jngj88'} | 방문민원
+A {'href': '/contentsView.do?pageId=jngj78'} | 민원신고센터
+A {'href': 'https://www.safetyreport.go.kr/#safereport/safereport'} | 안전신고
+A {'href': '/contentsView.do?pageId=jngj78'} | 교통불편신고
+A {'href': 'https://www.foodsafetykorea.go.kr/portal/consumerNotify/customerNotifyStep1.do?menu_no=621&menu_grp=MENU_GRP24&rcptDvs=I'} | 식품안전관리 소비자신고
+A {'href': '/contentsView.do?pageId=jngj80'} | 청소년유해업소신고
+A {'href': '/contentsView.do?pageId=jngj81'} | 예산낭비신고
+A {'href': 'https://www.sinmungo.go.kr/'} | 규제신문고
+A {'href': '/contentsView.do?pageId=jngj83'} | 적극행정 면책신고상담
+A {'href': '/contentsView.do?pageId=jngj84'} | 5.18민주화운동 역사왜곡사례 신고
+A {'href': '/contentsView.do?pageId=jngj130'} | 공익부패부정청탁신고
+A {'href': 'https://water.gwangju.go.kr/boardPage.do?jspPage=/HOM/A/HOMA050&BOARD_ID=04&menuId=300005&ClassNm=null'} | 상수도민원신고
+A {'href': '/contentsView.do?pageId=jngj62'} | 금융복지지원센터
+A {'href': 'https://www.110.go.kr/consult/cam.do'} | 110수화(화상)채팅상담
+A {'href': '/boardList.do?boardId=JG_0000000001&pageId=jngj21'} | 시정소식
+A {'href': '/boardList.do?boardId=JG_0000000001&pageId=jngj21'} | 공지사항
+A {'href': '/boardList.do?boardId=JG_0000000003&pageId=jngj22'} | 보도자료
+A {'href': '/boardList.do?boardId=JG_0000000006&pageId=jngj23'} | 사실은 이렇습니다
+A {'href': '/contentsView.do?pageId=jngj24'} | 고시공고
+A {'href': '/contentsView.do?pageId=jngj26'} | 시험정보
+A {'href': '/contentsView.do?pageId=jngj26'} | 시험일정
+A {'href': '/boardList.do?boardId=JG_0000000007&pageId=jngj27'} | 공무원 공개/경력 경쟁 임용
+A {'href': '/boardList.do?boardId=JG_0000000008&pageId=jngj28'} | 공무원 임기제/개방형
+A {'href': '/boardList.do?boardId=JG_0000000009&pageId=jngj29'} | 공무직
+A {'href': '/boardList.do?boardId=JG_0000000010&pageId=jngj30'} | 청원경찰
+A {'href': 'https://local.gosi.go.kr/klid/main/main.do'} | 합격 및 성적조회
+A {'href': '/boardList.do?boardId=JG_00000104&pageId=jngj133'} | 기타채용
+A {'href': '/boardList.do?boardId=JG_0000000012&pageId=jngj34'} | 인사정보
+A {'href': '/boardList.do?boardId=JG_0000000012&pageId=jngj34'} | 인사발령
+A {'href': 'https://www.gojobs.go.kr/'} | 인사교류
+A {'href': '/boardList.do?boardId=JG_0000000014&pageId=jngj36'} | 통합시장상 후보자 사전공개
+A {'href': '/boardList.do?boardId=JG_0000000015&pageId=jngj37'} | 시보
+A {'href': '/boardList.do?boardId=JG_0000000033&pageId=jngj135'} | 주요업무계획
+A {'href': '/boardList.do?boardId=JG_0000000032&pageId=jngj186'} | 실국소식
+A {'href': '/boardList.do?boardId=JG_0000000034&pageId=jngj188'} | 직속기관·사업소 등 소식
+A {'href': '/boardList.do?boardId=JG_0000000004&pageId=jngj38'} | 카드뉴스
+A {'href': '/boardList.do?boardId=JG_0000000029&pageId=jngj134'} | 팝업게시판
+A {'href': '/contentsView.do?pageId=jngj51'} | 정보공개
+A {'href': '/contentsView.do?pageId=jngj51'} | 행정정보공개
+A {'href': '/contentsView.do?pageId=jngj51'} | 정보공개제도안내
+A {'href': '/contentsView.do?pageId=jngj52'} | 정보공개청구
+A {'href': '/boardList.do?boardId=JG_0000000017&pageId=jngj53'} | 정보공개청구현황
+A {'href': '/contentsView.do?pageId=jngj54'} | 비공개세부기준
+A {'href': '/contentsView.do?pageId=jngj55'} | 불복구제절차
+A {'href': '/contentsView.do?pageId=jngj120'} | 재정운영
+A {'href': '/contentsView.do?pageId=jngj239'} | 정책실명제
+A {'href': '/contentsView.do?pageId=jngj239'} | 정책실명제안내
+A {'href': '/contentsView.do?pageId=jngj238'} | 국민신청실명제
+A {'href': '/contentsView.do?pageId=jngj243'} | 중점관리대상사업
+A {'href': '/contentsView.do?pageId=jngj47'} | 공공데이터 개방안내
+A {'href': '/contentsView.do?pageId=jngj48'} | 원문정보공개
+A {'href': '/contentsView.do?pageId=jngj49'} | 사전정보공표
+A {'href': '/boardList.do?boardId=JG_0000000018&pageId=jngj50'} | 업무추진비
+A {'href': '/boardList.do?boardId=JG_0000000030&pageId=jngj138'} | 주요회의결과
+A {'href': '/boardList.do?boardId=JG_0000000035&pageId=jngj236'} | 업무제휴·협약
+A {'href': '/contentsView.do?pageId=jngj122'} | 전남광주소개
+A {'href': '/contentsView.do?pageId=jngj122'} | 행정통합소개
+A {'href': '/contentsView.do?pageId=jngj122'} | 행정통합Q&A
+A {'href': '/boardList.do?boardId=JG_0000000028&pageId=jngj123'} | 통합자료실
+A {'href': '/contentsView.do?pageId=jngj8'} | 일반현황
+A {'href': '/contentsView.do?pageId=jngj8'} | 위치 및 지형
+A {'href': '/contentsView.do?pageId=jngj9'} | 행정구역
+A {'href': '/contentsView.do?pageId=jngj97'} | 통합시청안내
+A {'href': '/contentsView.do?pageId=jngj97'} | 동부청사
+A {'href': '/contentsView.do?pageId=jngj93'} | 무안청사
+A {'href': '/contentsView.do?pageId=jngj89'} | 광주청사
+A {'href': '/contentsView.do?pageId=jngj13'} | 정원/기구현황
+A {'href': '/contentsView.do?pageId=jngj14'} | 조직도
+A {'href': '/contentsView.do?pageId=jngj15'} | 행정전화
+A {'href': '/contentsView.do?pageId=jngj16'} | 시의상징
+A {'href': '/contentsView.do?pageId=jngj16'} | 시조/시화/시목
+A {'href': '/contentsView.do?pageId=jngj17'} | 상징물
+A {'href': '/contentsView.do?pageId=jngj18'} | 역사
+A {'href': '/contentsView.do?pageId=jngj18'} | 연혁 및 유래
+A {'href': 'https://www.jeonnam-gwangju.go.kr'} | 홈으로
+A {'href': '/subLogin.do?pageId=jngj114'} | 로그인
+A {'href': 'https://search.jeonnam-gwangju.go.kr/search/front/Search.jsp'} | 통합검색
+A {'href': 'https://www.jeonnam-gwangju.go.kr'} | 
+A {'href': '/boardList.do?boardId=JG_0000000016&pageId=jngj40'} | 소통참여
+A {'href': '/boardList.do?boardId=JG_0000000016&pageId=jngj40'} | 시민의소리
+A {'href': '/contentsView.do?pageId=jngj41'} | 제안(국민신문고)
+A {'href': 'https://sotong.jeonnam-gwangju.go.kr/intro/intro.html'} | 전남광주소통온(ON)
+A {'href': '/boardList.do?boardId=JG_0000000038&pageId=jngj245'} | 통합지원금 정책제안
+A {'href': '/boardList.do?boardId=JG_0000000031&pageId=jngj141'} | 전남광주통합특별시 서남권 미래발전 제안
+A {'href': '/contentsView.do?pageId=jngj64'} | 전자민원
+A {'href': '/contentsView.do?pageId=jngj64'} | 민원안내
+A {'href': '/contentsView.do?pageId=jngj115'} | 여권안내
+A {'href': '/contentsView.do?pageId=jngj125'} | 민원신청
+A {'href': '/contentsView.do?pageId=jngj87'} | 나의 민원조회
+A {'href': '/contentsView.do?pageId=jngj78'} | 민원신고센터
+A {'href': '/contentsView.do?pageId=jngj62'} | 금융복지지원센터
+A {'href': 'https://www.110.go.kr/consult/cam.do'} | 110수화(화상)채팅상담
+A {'href': '/boardList.do?boardId=JG_0000000001&pageId=jngj21'} | 시정소식
+A {'href': '/boardList.do?boardId=JG_0000000001&pageId=jngj21'} | 공지사항
+A {'href': '/boardList.do?boardId=JG_0000000003&pageId=jngj22'} | 보도자료
+A {'href': '/boardList.do?boardId=JG_0000000006&pageId=jngj23'} | 사실은 이렇습니다
+A {'href': '/contentsView.do?pageId=jngj24'} | 고시공고
+A {'href': '/contentsView.do?pageId=jngj26'} | 시험정보
+A {'href': '/boardList.do?boardId=JG_0000000012&pageId=jngj34'} | 인사정보
+A {'href': '/boardList.do?boardId=JG_0000000015&pageId=jngj37'} | 시보
+A {'href': '/boardList.do?boardId=JG_0000000033&pageId=jngj135'} | 주요업무계획
+A {'href': '/boardList.do?boardId=JG_0000000032&pageId=jngj186'} | 실국소식
+A {'href': '/boardList.do?boardId=JG_0000000034&pageId=jngj188'} | 직속기관·사업소 등 소식
+A {'href': '/boardList.do?boardId=JG_0000000004&pageId=jngj38'} | 카드뉴스
+A {'href': '/boardList.do?boardId=JG_0000000029&pageId=jngj134'} | 팝업게시판
+A {'href': '/contentsView.do?pageId=jngj51'} | 정보공개
+A {'href': '/contentsView.do?pageId=jngj51'} | 행정정보공개
+A {'href': '/contentsView.do?pageId=jngj120'} | 재정운영
+A {'href': '/contentsView.do?pageId=jngj239'} | 정책실명제
+A {'href': '/contentsView.do?pageId=jngj47'} | 공공데이터 개방안내
+A {'href': '/contentsView.do?pageId=jngj48'} | 원문정보공개
+A {'href': '/contentsView.do?pageId=jngj49'} | 사전정보공표

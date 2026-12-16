@@ -1,2 +1,2 @@
 https://www.ulsan.go.kr/u/rep/main.ulsan
-HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Max retries exceeded with url: /u/rep/main.ulsan (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))
+www.ulsan.go.kr 접속 불가(이번 실행에서 이미 실패)
