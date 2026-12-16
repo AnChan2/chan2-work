@@ -1,0 +1,10 @@
+URL: http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=37329&gosiGbn=A
+STATUS: 200  LEN: 10867
+TITLE: 고시/공고 조회
+
+FORM action=None method=post fields=['appCode', 'rescCode', 'TOKEN_SAB', 'sno', 'flag', 'gosiGbn', 'apvStep', 'removeList', 'removePk', 'conIfmStdt', 'conIfmEnddt', 'conTitle', 'conGosiGbn', 'conDeptCode', 'conDeptNm', 'conAnnounceNo', 'currPageNo', 'gubunWindow', 'tblNm', 'apvDocVlu']
+
+A {'href': 'javascript:goList()'} | 목록
+A {'href': '/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23a08aad97e9e16f207cd95711a2555ed49f400354a38b7d61c683955a233363a6&index=0&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba'} | 서귀포하수처리장(5개소)수질관리및수처리공정컨설팅용역_사업수행능력_세부평가기준 및 평가서작성지침(안)_PQ평가기준.hwp
+A {'href': '/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23a08aad97e9e16f207cd95711a2555ed49f400354a38b7d61c683955a233363a6&index=1&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba'} | 의견제출서식.hwp
+A {'href': 'javascript:goList()'} | 목록

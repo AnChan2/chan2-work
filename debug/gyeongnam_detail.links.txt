@@ -1,0 +1,10 @@
+URL: https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A
+STATUS: 200  LEN: 11874
+TITLE: 고시/공고 조회
+
+FORM action=None method=post fields=['appCode', 'rescCode', 'TOKEN_SAB', 'sno', 'flag', 'gosiGbn', 'apvStep', 'removeList', 'removePk', 'conIfmStdt', 'conIfmEnddt', 'conTitle', 'conGosiGbn', 'conDeptCode', 'conDeptNm', 'conAnnounceNo', 'currPageNo', 'gubunWindow', 'tblNm', 'apvDocVlu']
+
+A {'href': 'javascript:goList()'} | 목록
+A {'href': '/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%236a182b62c99d5e0d6d1c6b4eec280d437cda23ba1ea2f65bfc193c351f19d7bd&index=0&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba'} | (신구조문대비표)경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정.hwp
+A {'href': '/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%236a182b62c99d5e0d6d1c6b4eec280d437cda23ba1ea2f65bfc193c351f19d7bd&index=1&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba'} | (전문) 경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정(5.9.).hwp
+A {'href': 'javascript:goList()'} | 목록

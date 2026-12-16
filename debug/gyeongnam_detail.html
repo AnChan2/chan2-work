@@ -1,0 +1,305 @@
+
+
+
+
+
+
+
+
+
+
+<script>
+window.status = "검색이 완료되었습니다.";
+</script>
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="ko">
+<head>
+<title>고시/공고 조회</title>
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr">
+
+<link href="/citynet/common/css/main_gray.css" rel="stylesheet" type="text/css">
+
+
+<style> 
+.board_top {	HEIGHT: 1px;	BACKGROUND-COLOR: #B1B1B1; }
+.board_line{	BACKGROUND: #d6d6d6;	WIDTH: 1px  }
+</style>
+
+<!-- 공통자바스크립트  -->
+<script language="javascript" src="/citynet/common//js/common.js" ></script>
+</head>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+		//-------------------------------------------------------------------
+		// 함수명 : 목록 이동
+		//-------------------------------------------------------------------   
+		function goList(){
+			var frm = document.myform;
+				frm.action =  "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=";
+				frm.target = "_self";
+        		frm.submit();
+		}
+</script>
+
+<body leftmargin="0" topmargin="0" >
+
+<FORM name="myform"  method="post"  >
+
+	<!-- ★ synchronized token hidden ★ -->
+	<input type="hidden" name="appCode" value="">
+	<input type="hidden" name="rescCode" value="">
+	<input type="hidden" name="TOKEN_SAB" value="2162d8b53f3e20cb045dc08e7e5340fc">
+
+	<input type='hidden' name='sno' 					value='45933'>			<!-- 일련번호 pk -->	
+	<input type='hidden' name='flag' 					value='gosiGL'> 			<!-- 계획 구분자 --> 
+	<input type='hidden' name='gosiGbn' 			value='A'>	<!-- 계획구분 pk --> 
+	<input type='hidden' name='apvStep' 			value='030'>	<!-- 결재단계 --> 
+	<input type='hidden' name='removeList'>													<!-- 삭제될 목록 pk -->
+	
+	<!-- 검색조건 -->
+	<input type="hidden" name="removePk" 	value="('A','45933')" >	<!-- 삭제 정보 pk (복합키) -->
+	<input type="hidden" name="conIfmStdt" 	value="" >	<!-- 홍보시작일_검색조건 -->
+	<input type="hidden" name="conIfmEnddt" value="">	<!-- 홍보종료일_검색조건 -->
+	<input type="hidden" name="conTitle" 	value="" >	<!-- 제목_검색조건 -->
+	<input type="hidden" name="conGosiGbn" 	value="" >
+	<input type='hidden' name='conDeptCode' value="">	<!-- 부서코드_검색조건 -->
+	<input type='hidden' name='conDeptNm' 	value="" >	<!-- 부서명_검색조건 -->
+	<input type='hidden' name='conAnnounceNo'value="" > <!-- 고시공고_검색조건 20150420 -->
+
+	<input type="hidden" name="currPageNo" 		value="1">	<!-- 현재 페이지 index -->
+	<input type="hidden" name="gubunWindow" 	value="modify">				<!-- 상세조회에서 수정화면으로 이동할때 구분값 -->
+	<input type="hidden" name="tblNm" 				value="SAPANPUBGOSI">
+  <input type="hidden" name="apvDocVlu" 		value="A45933">  <!--고시공고구분+일련번호-->
+  
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+
+  <!-------상단여백 H10 S --------->
+  <tr>
+    <td colspan="3" height="10"></td>
+  </tr>
+  <!-------상단여백 H10 E--------->
+
+  <tr>
+    <!-------왼쪽여백 W10 S --------->
+    <td width="10">&nbsp;</td>
+    <!-------왼쪽여백 W10 E --------->
+     
+    <!-----------------------------------본문 S ---------------------------------------------->
+    <td>
+
+      <!------------------------------본문 Table S ------------------------------------------->
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+
+        <!-------타이틀 S --------->
+        <tr>
+          <td>
+
+            <!-------타이틀 Table S --------->
+            <table border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td><img src="/citynet/common/images/tit_icon.gif" width="16" height="16"></td>
+                <td width="3"></td>
+                <td class="title">고시/공고 조회</td>
+              </tr>
+            </table>
+            <!-------타이틀 Table E --------->
+
+          </td>
+        </tr>
+        <!-------타이틀 E --------->
+
+		    <!-------기능버튼 S --------->
+		    <tr>
+		      <td height="11">
+		      <!-------기능버튼 Table S --------->
+	        <table border="0" align="right" cellpadding="0" cellspacing="0">
+	          <tr>
+	            <td>
+	              <!-------버튼 Table S --------->
+	              <table border="0" align="right" cellpadding="0" cellspacing="0">
+	                <tr>
+	                  <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20"></td>
+	                  <td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap>
+	                  	<a href="javascript:goList()">목록</a></td>
+	                  <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20"></td>
+	                </tr>
+	              </table>
+	              <!-------버튼 Table E --------->                    
+	            </td>
+		        </tr>
+		      </table>
+		      <!-------기능버튼 Table E --------->
+				</td>
+	    </tr>
+	    <!-------기능버튼 E --------->
+		  <!-------여백 H5 S --------->
+		  <tr>
+		    <td height="5"></td>
+		  </tr>
+		  <!-------여백 H5 E --------->
+		  <!-------신청(신고)인 정보 S --------->
+		  <tr>
+		    <td>
+		    
+	      <!-------신청(신고)인 정보 Table S --------->
+	      <table width="100%" border="0" cellpadding="0" cellspacing="1" >
+	        <tr><td colspan="4" class="board_top"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center" width="18%"><nobr>고시/공고 번호</nobr></th>
+	          <td class="tb_left">2024-856</td>
+	          <th class="tb_tit_center" width="18%"><nobr>구분</nobr></th>
+	          <td class="tb_left">공고 </td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+
+	        <tr>
+	          <th class="tb_tit_center"><nobr>담당자</nobr></th>
+	          <td class="tb_left">
+				
+   				 	신재훈
+   				
+              </td>
+	          <th class="tb_tit_center"><nobr>전화번호</nobr></th>
+	          <td class="tb_left" width="32%">055-211-2933</td>	          
+	        </tr>
+	        
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>담당부서</nobr></th>
+	          <td class="tb_left" colspan="3">
+	          	
+					교통건설국 건설지원과
+				
+              </td>
+	        </tr>
+	        
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>제목</nobr></th>
+	          <td class="tb_left" colspan="3">경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center" colspan="4"><nobr> 내 용</nobr></th>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <td colspan="4" class="tb_left" style="word-break:break-all;padding-left:20px;" wrap="VIRTUAL">경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준(경상남도 공고 제2022-1881호, 2022.11.17.)을 다음과 같이 일부개정하고 같은 기준 제5조(세부평가기준 작성 절차) 제1항제3호의 규정에 따라 공고합니다. <br><br>1. 공고번호: 경상남도 공고 제2024-856호(2024.5.9.)<br>2. 공고제목: 경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정<br>3. 게재방법: 공고(도 홈페이지 누리집 고시공고란)<br>4. 근    거: 「건설기술 진흥법 시행령」제52조 및 같은 법 시행규칙 제28조<br><br>○ 주요내용: 경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 <br> 가. 국토교통부 개정내용[고시 제2023-821호(2023. 12. 28.)] 반영 <br>  - 분야별 책임기술인의 실적 만점기준 완화(10건-7건) <br>  - 사업수행능력 평가서류 제출 간소화 및 표준양식 신설 <br>  - 전차건설엔지니어링의 정의를 법령에 따른 건설공사의 시행 과정 절차상 전단계로 명확화 <br>  - 「건설기술 진흥법」 용어 개정사항(용역, 용역업자 등을 건설엔지니어링, 건설엔지니어링사업자 등으로 변경) <br> 나. 경상남도 공고 제2022-1881호의 경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준의 일부개정 <br>  - 전차건설엔지니어링 인정률(%) 산식화 및 수의계약 건의 전차건설엔지니어링 불인정 <br>  - 전차건설엔지니어링이 없을 경우 평가배점 조정(사업자실적을 기술능력 및 관리능력 평가로 조정) <br>  - 책임 및 분야별 참여기술인의 분야 확대로 전문성 강화 <br>  - 건설사업관리 공동도급 지분율 인원배치 기준 완화(예시)<br>  - 건설사업관리 업부중첩도 규정을 국토교통부 개정사항 반영(실격기준)으로 완화 <br>  - 건설사업관리 사업수행능력평가에 항만분야 추가 <br>  - 시공단계 참여기술인 중 안전관리담당자 지정할 자의 교육훈련 「건설기술 진흥법 시행령」 [별표 3]의 개정 사항 반영 <br>  - 오탈자 수정, 용어 통일, 띄어쓰기 등 수정 <br> 다. 시행일: 2024년 6월 1일 <br><br>붙임: 1. (신구조문대비표)경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 1부.  <br>      2. (전문) 경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정(5.9.)1부. 끝.</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>게재 일자</nobr></th>
+	          <td class="tb_left" colspan="3">2024-05-09</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+			
+  			<tr>
+	          <th class="tb_tit_center"><nobr>첨부파일</nobr></th>
+	          <td colspan="5" class="tb_left">
+	            <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%236a182b62c99d5e0d6d1c6b4eec280d437cda23ba1ea2f65bfc193c351f19d7bd&index=0&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">(신구조문대비표)경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정.hwp</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%236a182b62c99d5e0d6d1c6b4eec280d437cda23ba1ea2f65bfc193c351f19d7bd&index=1&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">(전문) 경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정(5.9.).hwp</a>
+						</td>
+					</tr>
+					
+			    </table>
+	          </td>
+	        </tr>
+	        	        
+	        <tr><td colspan="4" class="board_top"></td></tr>
+        </table>
+      </td>
+    </tr>
+    <!--------- 신청(신고)인 정보 E ---------->
+    <!-------여백 H5 S --------->
+    <tr>
+      <td height="5"></td>
+    </tr>
+    <!-------여백 H5 E --------->
+    <!-------기능버튼 S --------->
+    <tr>
+      <td>
+      <!-------기능버튼 S --------->
+        <tr>
+          <td>
+          <!-------기능버튼 Table S --------->
+            <table border="0" align="right" cellpadding="0" cellspacing="0">
+              <tr>
+                <td>
+                  <!-------버튼 Table S --------->
+                  <table border="0" align="right" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20"></td>
+                      <td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap>
+                      	<a href="javascript:goList()">목록</a></td>
+                      <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20"></td>
+                    </tr>
+                  </table>
+                  <!-------버튼 Table E --------->                    
+                </td>
+              </tr>
+            </table>
+            <!-------기능버튼 Table E --------->
+		      </td>
+		    </tr>
+		    <!-------여백 H5 S --------->
+		    <tr>
+		      <td height="5"></td>
+		    </tr>
+		    <!-------여백 H5 E --------->
+		    <tr>
+		      <td>
+		      	<!--------- 신청(신고)인 정보 Table E ---------->
+		        <table width="100%" border="0" cellpadding="0" cellspacing="1" >
+			        <tr><td colspan="4" class="board_top"></td></tr>
+			       	<tr>
+			          <th width="18%" class="tb_tit_center"><nobr>담당부서</nobr></th>
+			          <td width="32%" class="tb_left">
+			          	
+							교통건설국 건설지원과
+						
+		              </td>
+
+			          <th width="18%" class="tb_tit_center"><nobr>담당자(전화번호)</nobr></th>
+			          <td class="tb_left">
+						
+		   				 	신재훈(055-211-2933)
+		   				
+		              </td>
+		              
+			        </tr>
+			        <tr><td colspan="4" class="board_top"></td></tr>
+			    </table>
+		      </td>
+		    </tr>
+		    <!-------기능버튼 E --------->
+		  </table>
+		  <!-------------------------------------본문 Table E ----------------------------------->
+		  </td>
+		  <!--------------------------------------본문 E ---------------------------------------->
+		  <!-------오른쪽여백 W10 S --------->
+		 
+		<td width="10">&nbsp;</td>
+		<!-------오른쪽여백 W10 E --------->
+  </tr>
+  <IFRAME name="downLoadFrame" width="0" height="0"></IFRAME>
+</FORM>
+</table>
+</body>
+</html>

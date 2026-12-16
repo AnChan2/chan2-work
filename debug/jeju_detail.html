@@ -1,0 +1,305 @@
+
+
+
+
+
+
+
+
+
+
+<script>
+window.status = "검색이 완료되었습니다.";
+</script>
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="ko">
+<head>
+<title>고시/공고 조회</title>
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr">
+
+<link href="/citynet/common/css/main_gray.css" rel="stylesheet" type="text/css">
+
+
+<style> 
+.board_top {	HEIGHT: 1px;	BACKGROUND-COLOR: #B1B1B1; }
+.board_line{	BACKGROUND: #d6d6d6;	WIDTH: 1px  }
+</style>
+
+<!-- 공통자바스크립트  -->
+<script language="javascript" src="/citynet/common//js/common.js" ></script>
+</head>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+		//-------------------------------------------------------------------
+		// 함수명 : 목록 이동
+		//-------------------------------------------------------------------   
+		function goList(){
+			var frm = document.myform;
+				frm.action =  "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=";
+				frm.target = "_self";
+        		frm.submit();
+		}
+</script>
+
+<body leftmargin="0" topmargin="0" >
+
+<FORM name="myform"  method="post"  >
+
+	<!-- ★ synchronized token hidden ★ -->
+	<input type="hidden" name="appCode" value="">
+	<input type="hidden" name="rescCode" value="">
+	<input type="hidden" name="TOKEN_SAB" value="30afd7c7e139649c7b5598b951ded95c">
+
+	<input type='hidden' name='sno' 					value='37329'>			<!-- 일련번호 pk -->	
+	<input type='hidden' name='flag' 					value='gosiGL'> 			<!-- 계획 구분자 --> 
+	<input type='hidden' name='gosiGbn' 			value='A'>	<!-- 계획구분 pk --> 
+	<input type='hidden' name='apvStep' 			value='030'>	<!-- 결재단계 --> 
+	<input type='hidden' name='removeList'>													<!-- 삭제될 목록 pk -->
+	
+	<!-- 검색조건 -->
+	<input type="hidden" name="removePk" 	value="('A','37329')" >	<!-- 삭제 정보 pk (복합키) -->
+	<input type="hidden" name="conIfmStdt" 	value="" >	<!-- 홍보시작일_검색조건 -->
+	<input type="hidden" name="conIfmEnddt" value="">	<!-- 홍보종료일_검색조건 -->
+	<input type="hidden" name="conTitle" 	value="" >	<!-- 제목_검색조건 -->
+	<input type="hidden" name="conGosiGbn" 	value="" >
+	<input type='hidden' name='conDeptCode' value="">	<!-- 부서코드_검색조건 -->
+	<input type='hidden' name='conDeptNm' 	value="" >	<!-- 부서명_검색조건 -->
+	<input type='hidden' name='conAnnounceNo'value="" > <!-- 고시공고_검색조건 20150420 -->
+
+	<input type="hidden" name="currPageNo" 		value="1">	<!-- 현재 페이지 index -->
+	<input type="hidden" name="gubunWindow" 	value="modify">				<!-- 상세조회에서 수정화면으로 이동할때 구분값 -->
+	<input type="hidden" name="tblNm" 				value="SAPANPUBGOSI">
+  <input type="hidden" name="apvDocVlu" 		value="A37329">  <!--고시공고구분+일련번호-->
+  
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+
+  <!-------상단여백 H10 S --------->
+  <tr>
+    <td colspan="3" height="10"></td>
+  </tr>
+  <!-------상단여백 H10 E--------->
+
+  <tr>
+    <!-------왼쪽여백 W10 S --------->
+    <td width="10">&nbsp;</td>
+    <!-------왼쪽여백 W10 E --------->
+     
+    <!-----------------------------------본문 S ---------------------------------------------->
+    <td>
+
+      <!------------------------------본문 Table S ------------------------------------------->
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+
+        <!-------타이틀 S --------->
+        <tr>
+          <td>
+
+            <!-------타이틀 Table S --------->
+            <table border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td><img src="/citynet/common/images/tit_icon.gif" width="16" height="16"></td>
+                <td width="3"></td>
+                <td class="title">고시/공고 조회</td>
+              </tr>
+            </table>
+            <!-------타이틀 Table E --------->
+
+          </td>
+        </tr>
+        <!-------타이틀 E --------->
+
+		    <!-------기능버튼 S --------->
+		    <tr>
+		      <td height="11">
+		      <!-------기능버튼 Table S --------->
+	        <table border="0" align="right" cellpadding="0" cellspacing="0">
+	          <tr>
+	            <td>
+	              <!-------버튼 Table S --------->
+	              <table border="0" align="right" cellpadding="0" cellspacing="0">
+	                <tr>
+	                  <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20"></td>
+	                  <td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap>
+	                  	<a href="javascript:goList()">목록</a></td>
+	                  <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20"></td>
+	                </tr>
+	              </table>
+	              <!-------버튼 Table E --------->                    
+	            </td>
+		        </tr>
+		      </table>
+		      <!-------기능버튼 Table E --------->
+				</td>
+	    </tr>
+	    <!-------기능버튼 E --------->
+		  <!-------여백 H5 S --------->
+		  <tr>
+		    <td height="5"></td>
+		  </tr>
+		  <!-------여백 H5 E --------->
+		  <!-------신청(신고)인 정보 S --------->
+		  <tr>
+		    <td>
+		    
+	      <!-------신청(신고)인 정보 Table S --------->
+	      <table width="100%" border="0" cellpadding="0" cellspacing="1" >
+	        <tr><td colspan="4" class="board_top"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center" width="18%"><nobr>고시/공고 번호</nobr></th>
+	          <td class="tb_left">2019-3079</td>
+	          <th class="tb_tit_center" width="18%"><nobr>구분</nobr></th>
+	          <td class="tb_left">공고 </td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+
+	        <tr>
+	          <th class="tb_tit_center"><nobr>담당자</nobr></th>
+	          <td class="tb_left">
+				
+   				 	강경완
+   				
+              </td>
+	          <th class="tb_tit_center"><nobr>전화번호</nobr></th>
+	          <td class="tb_left" width="32%">064-750-7611</td>	          
+	        </tr>
+	        
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>담당부서</nobr></th>
+	          <td class="tb_left" colspan="3">
+	          	
+					상하수도본부 하수도부
+				
+              </td>
+	        </tr>
+	        
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>제목</nobr></th>
+	          <td class="tb_left" colspan="3">「서귀포하수처리장(5개소) 수질관리 및 수처리공정 컨설팅 용역」사업수행능력 세부평가기준(안) 공개</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center" colspan="4"><nobr> 내 용</nobr></th>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <td colspan="4" class="tb_left" style="word-break:break-all;padding-left:20px;" wrap="VIRTUAL">서귀포하수처리장(5개소) 수질관리 및 수처리공정 컨설티용역 사업수행능력 세부평가기준(안) 공개 <br><br>- 용 역 명 : 서귀포하수처리장(5개소) 수질관리 및 수처리공정 컨설팅 용역 <br><br>- 관련규정 : 건실기술용역업자 사업수행능력 세부평가기준(국토교통부 고시 제2017-867호) <br><br>- 공개기간 : 2019. 12. 4. ~ 12. 11.(7일간) </td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>게재 일자</nobr></th>
+	          <td class="tb_left" colspan="3">2019-12-04</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+			
+  			<tr>
+	          <th class="tb_tit_center"><nobr>첨부파일</nobr></th>
+	          <td colspan="5" class="tb_left">
+	            <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23a08aad97e9e16f207cd95711a2555ed49f400354a38b7d61c683955a233363a6&index=0&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">서귀포하수처리장(5개소)수질관리및수처리공정컨설팅용역_사업수행능력_세부평가기준 및 평가서작성지침(안)_PQ평가기준.hwp</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23a08aad97e9e16f207cd95711a2555ed49f400354a38b7d61c683955a233363a6&index=1&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">의견제출서식.hwp</a>
+						</td>
+					</tr>
+					
+			    </table>
+	          </td>
+	        </tr>
+	        	        
+	        <tr><td colspan="4" class="board_top"></td></tr>
+        </table>
+      </td>
+    </tr>
+    <!--------- 신청(신고)인 정보 E ---------->
+    <!-------여백 H5 S --------->
+    <tr>
+      <td height="5"></td>
+    </tr>
+    <!-------여백 H5 E --------->
+    <!-------기능버튼 S --------->
+    <tr>
+      <td>
+      <!-------기능버튼 S --------->
+        <tr>
+          <td>
+          <!-------기능버튼 Table S --------->
+            <table border="0" align="right" cellpadding="0" cellspacing="0">
+              <tr>
+                <td>
+                  <!-------버튼 Table S --------->
+                  <table border="0" align="right" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20"></td>
+                      <td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap>
+                      	<a href="javascript:goList()">목록</a></td>
+                      <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20"></td>
+                    </tr>
+                  </table>
+                  <!-------버튼 Table E --------->                    
+                </td>
+              </tr>
+            </table>
+            <!-------기능버튼 Table E --------->
+		      </td>
+		    </tr>
+		    <!-------여백 H5 S --------->
+		    <tr>
+		      <td height="5"></td>
+		    </tr>
+		    <!-------여백 H5 E --------->
+		    <tr>
+		      <td>
+		      	<!--------- 신청(신고)인 정보 Table E ---------->
+		        <table width="100%" border="0" cellpadding="0" cellspacing="1" >
+			        <tr><td colspan="4" class="board_top"></td></tr>
+			       	<tr>
+			          <th width="18%" class="tb_tit_center"><nobr>담당부서</nobr></th>
+			          <td width="32%" class="tb_left">
+			          	
+							상하수도본부 하수도부
+						
+		              </td>
+
+			          <th width="18%" class="tb_tit_center"><nobr>담당자(전화번호)</nobr></th>
+			          <td class="tb_left">
+						
+		   				 	강경완(064-750-7611)
+		   				
+		              </td>
+		              
+			        </tr>
+			        <tr><td colspan="4" class="board_top"></td></tr>
+			    </table>
+		      </td>
+		    </tr>
+		    <!-------기능버튼 E --------->
+		  </table>
+		  <!-------------------------------------본문 Table E ----------------------------------->
+		  </td>
+		  <!--------------------------------------본문 E ---------------------------------------->
+		  <!-------오른쪽여백 W10 S --------->
+		 
+		<td width="10">&nbsp;</td>
+		<!-------오른쪽여백 W10 E --------->
+  </tr>
+  <IFRAME name="downLoadFrame" width="0" height="0"></IFRAME>
+</FORM>
+</table>
+</body>
+</html>

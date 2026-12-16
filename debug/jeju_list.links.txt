@@ -1,0 +1,18 @@
+URL: http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A
+STATUS: 200  LEN: 21305
+TITLE: 고시/공고 조회
+
+FORM action= method=post fields=['appCode', 'rescCode', 'TOKEN_SAB', 'sno', 'flag', 'gosiGbn', 'currPageNo', 'conDeptCode', 'conIfmStdt', 'conIfmStdt_Date', 'conIfmEnddt', 'conIfmEnddt_Date', 'conAnnounceNo', 'conGosiGbn', 'conDeptNm', 'conTitle']
+
+A {'href': 'javascript:searchList()'} | 검색
+A {'href': "javascript:goPage('2')"} | 2
+A {'href': "javascript:goPage('3')"} | 3
+A {'href': "javascript:goPage('4')"} | 4
+A {'href': "javascript:goPage('5')"} | 5
+A {'href': "javascript:goPage('6')"} | 6
+A {'href': "javascript:goPage('7')"} | 7
+A {'href': "javascript:goPage('8')"} | 8
+A {'href': "javascript:goPage('9')"} | 9
+A {'href': "javascript:goPage('10')"} | 10
+A {'href': "javascript:goPage('11')"} | 
+A {'href': "javascript:goPage('321')"} | 

@@ -1,0 +1,521 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title>고시/공고 조회</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<script>
+window.status = "";
+</script>
+
+
+
+<link href="/citynet/common/css/main_gray.css" rel="stylesheet" type="text/css">
+<style type="text/css">	
+	.toolBoardList {width:100%; border-top:2px solid #CBCBCB; border-bottom:1px solid #CBCBCB; font-size:0.917em;}
+	.toolBoardList thead th {color:#333333; line-height:1.3em; padding:3px; background:#f7f7f7; border-bottom:1px solid #CBCBCB;}
+	.toolBoardList tbody td {border-bottom:1px solid #CBCBCB; padding:3px; line-height:1.3em;}
+	.label{display:none;}
+</style>
+
+
+	
+<style type="text/css">	
+	.skipnavigation a {position:absolute;top:-30px;left:0;height:30px;}
+	.skipnavigation a:focus{display:block;left:0;top:0;z-index:10000000000;width:100%;height:30px;line-height:30px;background:#039;color:#efff;text-align:center;}
+</style>
+
+<!-- 공통자바스크립트  -->
+<script language="javascript" type="text/javascript" src="/citynet/common//js/common.js" ></script>
+
+<!-- 달력스크립트 관련 시작  -->
+<script language="javascript" type="text/javascript" src='/citynet/common/js/calendar_other.js.jsp'></script>
+<script type="text/javascript">
+<!--
+	function setCalendar(id, view) {
+		set_cal2(id,view,document.all.conIfmStdt_Date,document.all.conIfmStdt,document.all.conIfmEnddt_Date,document.all.conIfmEnddt);//접수일자 자동기간체크
+		set_cal(id,view); 
+	}
+	
+	function autoHyphen(obj){
+		obj.value = cmm_str_trim(obj.value);
+		
+		if(obj.value.indexOf("-") == -1 && obj.value != ""){
+			obj.value = obj.value.substring(0, 4) + "-" + obj.value.substring(4);
+		}
+	}  	
+//-->
+</script>  
+<!-- 달력스크립트 관련 끝  -->
+
+<SCRIPT LANGUAGE="JavaScript" type="text/javascript">
+//-------------------------------------------------------------------
+// 대표이벤트 : 엔터 치면 검색 실행 
+//-------------------------------------------------------------------
+//document.onkeydown = Go_searchList;
+function Go_searchList(){
+	if (event.keyCode==13)	{
+		searchList();
+	} 
+}
+
+//* ★ 부서 정보 setting 함수 ★*/
+function dept_info_setting(dept_info){
+	var frm = document.all(dept_info.form_name);
+
+	frm.conDeptNm.value = dept_info.dept_name;
+	frm.conDeptCode.value = dept_info.dept_id;
+	
+	if(dept_info.dept_gbn.substring(5, 6) == "1"){
+		frm.conReqOrgGbn.selectedIndex = 1;
+	}else{
+		frm.conReqOrgGbn.selectedIndex = 2;
+	}
+}
+
+
+function clean_item(){
+	var frm = document.myform;
+
+	frm.conDeptNm.value = "";
+	frm.conDeptCode.value = "";
+	frm.conReqOrgGbn.selectedIndex = 0;
+}
+
+//-------------------------------------------------------------------
+// 함수명 : 검색
+//-------------------------------------------------------------------   
+function searchList(){
+	var frm = document.myform;
+
+	if (frm.conDeptNm.value != "")
+	{
+		frm.conDeptCode.value = "";
+	}
+
+	frm.currPageNo.value = "1"; //검색 이벤트 발생시 현재 페이지번호 초기화
+  	frm.action =  "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=";
+  	frm.target = "_self";
+	document.charset = "euc-kr";
+    frm.submit() ;
+}
+
+//----------------------------------------------------------------------------------------------
+// 함수명: 기간날짜 직접 입력시 최종 씽크맞추기(엔터키 이벤트로 바로 검색시)
+// 설  명:	
+//   검색조건중 기간날짜에 대해서 직접입력시 onblur 이벤트에서만 보이는 날짜, 히든날짜 씽크를 맞춘다
+//   사용자가 기간날짜에 대해서 직접입력하고 (onblur를 발생시키지 않고) 바로 엔터키로 검색 실행시
+//   보이는 날짜와 히든 날짜의 씽크를 맞추기 위해 synch_day()를 호출한다
+//----------------------------------------------------------------------------------------------
+
+function synch_day(){
+	cmm_couple_day2(document.all.conIfmStdt, document.all.conIfmStdt_Date, document.all.conIfmEnddt, document.all.conIfmEnddt_Date)
+}
+
+
+//-------------------------------------------------------------------
+// 함수명 : 페이지 이동
+//-------------------------------------------------------------------
+		function goPage( pageNo )
+		{
+    		var frm = document.myform;
+    		
+    		frm.currPageNo.value = pageNo;
+    		frm.action = "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=";
+    		frm.target = "_self";
+	document.charset = "euc-kr";
+    		frm.submit();
+		}
+        
+//-------------------------------------------------------------------
+// 함수명 : 상세 조회하는 함수
+//-------------------------------------------------------------------
+    function viewData(sno,gosiGbn)
+    {
+    		var frm = document.myform ;
+    
+        frm.sno.value = sno;
+        frm.gosiGbn.value = gosiGbn;  
+        frm.action = "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=" + sno + "&gosiGbn=" + gosiGbn ;	// 20140605 광주 서비스요청
+        frm.target = "_self";
+        frm.submit() ;
+    }
+
+
+</SCRIPT>
+</head>
+<body>
+
+<iframe id="calendar" name="calendar" src="/citynet/common/calendar_other.html.jsp" frameborder="0" scrolling="no" style="position:absolute;display:none;width:180;height:180;" title="calendar"></iframe>
+
+<FORM name='myform' method='post' action="" accept-charset="euc-kr">
+	<!-- ★ synchronized token hidden ★ -->
+	<input type="hidden" name="appCode" 	value="">
+	<input type="hidden" name="rescCode" value="">
+	<input type="hidden" name="TOKEN_SAB" value="3dbff03647e4adc5ca0dc097d9663cdc">
+	<input type='hidden' name='sno'					value=''>			<!-- 상세조회&수정 목록 pk -->
+  	<input type='hidden' name='flag' 				value='gosiGL'>				<!-- 계획구분 pk -->
+  	<input type='hidden' name='gosiGbn'			value=''>	<!-- 계획구분 pk -->
+    <!-- 현 페이지 번호 Hidden값 -->
+	<input type='hidden' name='currPageNo' value='1'>
+	<!-- 페이징  E -->   
+
+  <input type='hidden' name='conDeptCode' value=''> <!-- 부서코드_검색조건 -->
+  
+<!-- 컨텐츠 Table S  -->
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+
+  <!-- 상단여백 H13 S  -->
+  <tr>
+    <td colspan="3" height="10"></td>
+  </tr>
+  <!-- 상단여백 H13E  -->
+
+  <tr>
+
+    <!--  왼쪽여백 w10  S  -->
+    <td width="10"></td>
+    <!--  왼쪽여백 w10  E  -->
+
+    <td>
+
+      <!-- 본문 Table S  -->
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+		    <!-- 여백 H10 S -->
+        <tr>
+          <td height="10"></td>
+        </tr>
+        <!-- 여백 H10 E  -->
+
+        <!-- 상세검색 S  -->
+        <tr>
+          <td>
+
+            <!-- 라인 S  -->
+            <table width="100%" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td height="1" class="tb_bg_bgr"></td>
+              </tr>
+            </table>
+            <!-- 라인 E  -->
+
+            <!-- 상세검색 Table S -->
+            <table width="100%" border="0" cellpadding="0" cellspacing="0" class="table_bg" id="srchCondition">
+			<caption style="display:none">고시/공고</caption>
+              <tr>
+                <th class="tb_tit_center" width="15%">게재일자</th>
+                <td class="tb_left" width="36%" colspan="3">
+                  <table border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                	  <!--게재일자 시작일 S-->
+                	  <td align="left"><label for="conIfmStdt" class="label" title="게재시작일자" >게재시작일자</label><input name="conIfmStdt" id="conIfmStdt" type="text" class="td_input"  value="2025-01-01" size="12" onfocus='this.select();' onblur='cmm_couple_day2(document.all.conIfmStdt, document.all.conIfmStdt_Date, document.all.conIfmEnddt, document.all.conIfmEnddt_Date)'><img border="0" src="/citynet/common/images/trans.gif" width="3" height="1" alt="게재일자 시작일 버튼 앞 공백"><img src="/citynet/common/images/bu_icon_carlendar.gif" border=0 onclick="javascript:show_cal(document.all.conIfmStdt_Date,document.all.conIfmStdt,'YYYY-MM-DD',1);" style="cursor:hand;" align="middle" alt="게재일자 시작일 버튼"><input type="hidden" name="conIfmStdt_Date" value="20250101"></td>
+                      <!--게재일자 시작일 E-->
+                      <td class="d_tb_center" width="25">~</td>
+                      <!--게재일자 종료일 S-->
+  					  <td align="left"><label for="conIfmEnddt" class="label" title="게재종료일자">게재종료일자</label><input name="conIfmEnddt" id="conIfmEnddt" type="text" class="td_input"  size="12" value="2026-12-31" onfocus='this.select();' onblur='cmm_couple_day2(document.all.conIfmStdt, document.all.conIfmStdt_Date, document.all.conIfmEnddt, document.all.conIfmEnddt_Date)'><img border="0" src="/citynet/common/images/trans.gif" width="3" height="1" alt="게재일자 종료일 버튼 앞 공백"><img src="/citynet/common/images/bu_icon_carlendar.gif" border=0 onclick="javascript:show_cal(document.all.conIfmEnddt_Date,document.all.conIfmEnddt,'YYYY-MM-DD',1);" style="cursor:hand;" align="middle" alt="게재일자 종료일 버튼"><input type="hidden" name="conIfmEnddt_Date" value="20261231"></td>
+                      <!--게재일자 종료일 E-->
+                    </tr>
+                  </table>
+		        </td>
+				<td rowspan="4" class="tb_tit_center" width="8%">
+          	      <!-- 검색버튼 S -->
+          	      <table border="0" cellpadding="0" cellspacing="0" align="center">
+          	          <tr>
+          	            <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20" alt="검색버튼"></td>
+          	            <!--  td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap -->
+          	            <td style="background-image:url('/citynet/common/images/bu2_bg.gif')" class="text_left" nowrap>
+          	                <a href="javascript:searchList()">검색</a></td>
+          	            <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20" alt="검색버튼"></td>
+          	          </tr>
+          	        </table>
+          	        <!-- 검색버튼 E -->                
+          	      </td>
+                </tr>
+	            <tr>
+          	      <th class="tb_tit_center">고시/공고 번호</th>
+          	      <td class="tb_left"><label for="conAnnounceNo" class="label" title="고시공고 번호">고시/공고 번호</label><input type="text" id="conAnnounceNo" name="conAnnounceNo" class="td_input" size="15" style="width:100%" value="" maxlength="20" onblur="javascript:autoHyphen(this);" onfocus="this.select()">          	    	
+                  <th width="20%" class="tb_tit_center">고시/공고 구분</th>
+          	      <td class="tb_left" width="20%">
+          	    	<table border="0" cellspacing="0" cellpadding="0">
+                		<tr> 
+		  			 		<td class="d_tb_center" ><label for="conGosiGbn" class="label" title="고시/공고 구분">고시/공고 구분</label>
+							<select name="conGosiGbn" class="d_tb_center" title="고시/공고 구분">
+		  			 		  <option value="" selected>** 전체 **</option>
+		  			 	  	  <option value="N" >&nbsp;&nbsp;&nbsp;&nbsp;고시</option>
+		  			 	  	  <option value="A" >&nbsp;&nbsp;&nbsp;&nbsp;공고</option>
+		  			 	  	  <option value="P" >&nbsp;&nbsp;&nbsp;&nbsp;입법예고</option>
+		  			 	  	  <option value="E" >&nbsp;&nbsp;&nbsp;&nbsp;기타</option>
+		  			 	  	</select>
+		  			 	  </td>
+          	    		</tr>
+          	    	</table>
+                </td>
+	            </tr>
+	            <tr>
+                    <th class="tb_tit_center">의뢰부서</th>
+          	    	<td class="tb_left" colspan="3"><label for="conDeptNm" class="label" title="의뢰부서">의뢰부서</label><input name="conDeptNm" id="conDeptNm" type="text" class="td_input" size="40" style="width:100%" value="" onkeydown="Go_searchList()"></td>
+          	    </tr>
+	            <tr>
+          	    	<th class="tb_tit_center">제목</th>
+          	    	<td class="tb_left" colspan="3"><label for="conTitle" class="label" title="제목">제목</label><input name="conTitle" id="conTitle" type="text" class="td_input" size="4" style="width:100%" value="" onkeydown="Go_searchList()"></td>
+	            </tr>	            
+            	</table>
+            	<!-- 상세검색 Table E  -->
+              
+            <!-- 라인 S -->
+            <table width="100%" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td height="1" class="tb_bg_bgr"></td>
+              </tr>
+            </table>
+            <!-- 라인 E -->
+              
+          </td>
+        </tr> 
+        <!-- 상세검색 E -->
+              
+        <!-- 여백13 S  -->
+        <tr>  
+          <td height="13" colspan="3"></td>
+        </tr> 
+        <!-- 여백13 E  -->
+              
+        <!--  검색결과정보 S  -->
+        <tr>
+          <td class="text_right">1/409 (총 4087건)</td>
+        </tr>
+        <!--  검색결과정보 E  -->
+
+        <!--  리스트 S  -->
+        <tr> 
+          <td colspan="3">
+
+            <!--  리스트 Table S -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0"  style="border-collapse:collapse" class="toolBoardList" summary="고시/공고 번호, 제목, 의뢰부서, 게재일자, 조회수가 있는 테이블입니다.">
+            <caption style="display:none">고시/공고</caption>
+              <thead>
+              <!-- 열 시작-->
+              <tr>
+               <th width="12%" class="d_tit_b_center"> 고시/공고<br>번호</th>
+               <th class="d_tit_b_center">제목</th>
+               <th width="25%" class="d_tit_b_center">의뢰부서</th>
+               <th width="10%" class="d_tit_b_center">게재일자</th>
+               <th width="6%" class="d_tit_b_center">조회수</th>
+              </tr>
+              </thead>
+              <!-- 열 끝-->
+              <tbody>
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56404','A')" >
+                <td class="d_tb_center">2026-1974</td>
+                <td class="d_tb_left">2027년 업무대행건축사 공개모집 공고</td>
+                <td class="d_tb_left">
+                						도시주택국 건축과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">2</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56403','A')" >
+                <td class="d_tb_center">2026-1973</td>
+                <td class="d_tb_left">2027년 허가권자 지정 공사감리자 모집 공고</td>
+                <td class="d_tb_left">
+                						도시주택국 건축과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">2</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56384','A')" >
+                <td class="d_tb_center">2026-1962</td>
+                <td class="d_tb_left">사료제조업 등록사항 직권말소 예정 공고</td>
+                <td class="d_tb_left">
+                						농정국 축산과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">1</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56407','N')" >
+                <td class="d_tb_center">2026-593</td>
+                <td class="d_tb_left">2026년 채소류 주산지 지정 고시</td>
+                <td class="d_tb_left">
+                						농정국 스마트농업과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">3</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56398','A')" >
+                <td class="d_tb_center">2026-40</td>
+                <td class="d_tb_left">2027년 농작업안전관리자(기간제근로자) 선발 모집 공고</td>
+                <td class="d_tb_left">
+                						농업기술원 기술지원국 농촌활력과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">1</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56426','A')" >
+                <td class="d_tb_center">2026-39</td>
+                <td class="d_tb_left">2027년 기술지도선(가라산호)연간 유류구입 단가계약 공고</td>
+                <td class="d_tb_left">
+                						수산안전기술원 거제지원
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">1</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56410','A')" >
+                <td class="d_tb_center">2026-16</td>
+                <td class="d_tb_left">2027년 소방인재개발원 기간제노동자 채용시험 최종합격자 공고</td>
+                <td class="d_tb_left">
+                						소방인재개발원 교육행정과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-16</td>
+                <td class="d_tb_center">0</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56422','A')" >
+                <td class="d_tb_center">2026-1979</td>
+                <td class="d_tb_left">용역 입찰 공고[2027년 민간위탁 사이버교육 운영 용역]</td>
+                <td class="d_tb_left">
+                						행정국 회계과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-15</td>
+                <td class="d_tb_center">3</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56419','A')" >
+                <td class="d_tb_center">2026-1978</td>
+                <td class="d_tb_left">종합공사를 시공하는 건설업 폐업신고에 따른 등록말소 공고</td>
+                <td class="d_tb_left">
+                						균형발전단
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-15</td>
+                <td class="d_tb_center">4</td>
+              </tr>
+              <!-- 열 끝-->
+
+              
+              <!-- 열시작-->
+              <tr OnMouseOver="this.className='list_over'" OnMouseOut="this.className='list_out'"  style=cursor:pointer onclick="viewData('56400','A')" >
+                <td class="d_tb_center">2026-1970</td>
+                <td class="d_tb_left">「제1회 경상남도 드론 영상·사진 공모전」  수상작 공고</td>
+                <td class="d_tb_left">
+                						도시주택국 토지정보과
+                					 
+                </td>
+                <td class="d_tb_center">2026-12-15</td>
+                <td class="d_tb_center">7</td>
+              </tr>
+              <!-- 열 끝-->
+
+			</tbody>
+            </table>
+            <!--  리스트 Table E  -->
+
+          </td>
+        </tr>
+        <!--  리스트 E  -->
+
+        <!-- 여백15 S  -->
+        <tr>
+          <td height="15" colspan="3"></td>
+        </tr>
+        <!-- 여백15 E  -->
+
+        <!--  페이지이동정보 S  -->
+        <tr> 
+			<td colspan="3"> 
+			<table border="0" cellpadding="0" cellspacing="0" align="center">
+			  <tr>
+			  
+<td width=3> <img src='/citynet/common/images/icon_prevend.gif' TITLE='첫페이지' ALT='첫페이지' border=0> </td>
+<td width=3></td><td> <img src='/citynet/common/images/icon_prev.gif' TITLE='이전' ALT='이전' border=0> </td>
+<td class=text_center nowrap>|<b> 1</b> </td><td width=3></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('2')"> 2 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('3')"> 3 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('4')"> 4 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('5')"> 5 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('6')"> 6 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('7')"> 7 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('8')"> 8 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('9')"> 9 </A></td>
+<td class=text_center nowrap>|<A HREF="javascript:goPage('10')"> 10 </A></td>
+<td class=text_center nowrap>|</td>
+<td width=3></td><td height=16> <A HREF="javascript:goPage('11')"><img src='/citynet/common/images/icon_next.gif' TITLE='다음' ALT='다음' border=0></A></td>
+<td width=3></td><td><A HREF="javascript:goPage('409')"><img src='/citynet/common/images/icon_nextend.gif' TITLE='끝페이지' ALT='끝페이지'  border=0></A></td>
+
+			  </tr>
+			</table>
+			</td> 
+		</tr>
+		
+				
+        <!-- 여백5 S -->
+        <tr>
+          <td height="5"></td>
+        </tr>
+        <!-- 여백5 E -->
+
+      </table>
+      <!-- 본문 Table E  --> 
+    </td>
+
+    <!--  오른쪽여백 w10  S  --> 
+    <td width="10"></td>
+    <!--  오른쪽여백 w10  E --> 
+  </tr>
+</table>
+<!-- 컨텐츠 Table S  --> 
+</form>
+</body>
+</html>

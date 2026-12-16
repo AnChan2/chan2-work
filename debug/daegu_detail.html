@@ -1,0 +1,389 @@
+
+
+
+
+
+
+
+
+
+
+<script>
+window.status = "검색이 완료되었습니다.";
+</script>
+
+
+
+
+
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="ko">
+<head>
+<title>고시/공고 조회</title>
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr">
+
+<link href="/citynet/common/css/main_gray.css" rel="stylesheet" type="text/css">
+
+
+<style> 
+.board_top {	HEIGHT: 1px;	BACKGROUND-COLOR: #B1B1B1; }
+.board_line{	BACKGROUND: #d6d6d6;	WIDTH: 1px  }
+</style>
+
+<!-- 공통자바스크립트  -->
+<script language="javascript" src="/citynet/common//js/common.js" ></script>
+</head>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+		//-------------------------------------------------------------------
+		// 함수명 : 목록 이동
+		//-------------------------------------------------------------------   
+		function goList(){
+			var frm = document.myform;
+				frm.action =  "/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=";
+				frm.target = "_self";
+        		frm.submit();
+		}
+</script>
+
+<body leftmargin="0" topmargin="0" >
+
+<FORM name="myform"  method="post"  >
+
+	<!-- ★ synchronized token hidden ★ -->
+	<input type="hidden" name="appCode" value="">
+	<input type="hidden" name="rescCode" value="">
+	<input type="hidden" name="TOKEN_SAB" value="6f5e996acd690355beed5dccfdc1d5bd">
+
+	<input type='hidden' name='sno' 					value='24408'>			<!-- 일련번호 pk -->	
+	<input type='hidden' name='flag' 					value='gosiGL'> 			<!-- 계획 구분자 --> 
+	<input type='hidden' name='gosiGbn' 			value='A'>	<!-- 계획구분 pk --> 
+	<input type='hidden' name='apvStep' 			value='030'>	<!-- 결재단계 --> 
+	<input type='hidden' name='removeList'>													<!-- 삭제될 목록 pk -->
+	
+	<!-- 검색조건 -->
+	<input type="hidden" name="removePk" 	value="('A','24408')" >	<!-- 삭제 정보 pk (복합키) -->
+	<input type="hidden" name="conIfmStdt" 	value="" >	<!-- 홍보시작일_검색조건 -->
+	<input type="hidden" name="conIfmEnddt" value="">	<!-- 홍보종료일_검색조건 -->
+	<input type="hidden" name="conTitle" 	value="" >	<!-- 제목_검색조건 -->
+	<input type="hidden" name="conGosiGbn" 	value="" >
+	<input type='hidden' name='conDeptCode' value="">	<!-- 부서코드_검색조건 -->
+	<input type='hidden' name='conDeptNm' 	value="" >	<!-- 부서명_검색조건 -->
+	<input type='hidden' name='conAnnounceNo'value="" > <!-- 고시공고_검색조건 20150420 -->
+
+	<input type="hidden" name="currPageNo" 		value="1">	<!-- 현재 페이지 index -->
+	<input type="hidden" name="gubunWindow" 	value="modify">				<!-- 상세조회에서 수정화면으로 이동할때 구분값 -->
+	<input type="hidden" name="tblNm" 				value="SAPANPUBGOSI">
+  <input type="hidden" name="apvDocVlu" 		value="A24408">  <!--고시공고구분+일련번호-->
+  
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+
+  <!-------상단여백 H10 S --------->
+  <tr>
+    <td colspan="3" height="10"></td>
+  </tr>
+  <!-------상단여백 H10 E--------->
+
+  <tr>
+    <!-------왼쪽여백 W10 S --------->
+    <td width="10">&nbsp;</td>
+    <!-------왼쪽여백 W10 E --------->
+     
+    <!-----------------------------------본문 S ---------------------------------------------->
+    <td>
+
+      <!------------------------------본문 Table S ------------------------------------------->
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+
+        <!-------타이틀 S --------->
+        <tr>
+          <td>
+
+            <!-------타이틀 Table S --------->
+            <table border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td><img src="/citynet/common/images/tit_icon.gif" width="16" height="16"></td>
+                <td width="3"></td>
+                <td class="title">고시/공고 조회</td>
+              </tr>
+            </table>
+            <!-------타이틀 Table E --------->
+
+          </td>
+        </tr>
+        <!-------타이틀 E --------->
+
+		    <!-------기능버튼 S --------->
+		    <tr>
+		      <td height="11">
+		      <!-------기능버튼 Table S --------->
+	        <table border="0" align="right" cellpadding="0" cellspacing="0">
+	          <tr>
+	            <td>
+	              <!-------버튼 Table S --------->
+	              <table border="0" align="right" cellpadding="0" cellspacing="0">
+	                <tr>
+	                  <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20"></td>
+	                  <td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap>
+	                  	<a href="javascript:goList()">목록</a></td>
+	                  <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20"></td>
+	                </tr>
+	              </table>
+	              <!-------버튼 Table E --------->                    
+	            </td>
+		        </tr>
+		      </table>
+		      <!-------기능버튼 Table E --------->
+				</td>
+	    </tr>
+	    <!-------기능버튼 E --------->
+		  <!-------여백 H5 S --------->
+		  <tr>
+		    <td height="5"></td>
+		  </tr>
+		  <!-------여백 H5 E --------->
+		  <!-------신청(신고)인 정보 S --------->
+		  <tr>
+		    <td>
+		    
+	      <!-------신청(신고)인 정보 Table S --------->
+	      <table width="100%" border="0" cellpadding="0" cellspacing="1" >
+	        <tr><td colspan="4" class="board_top"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center" width="18%"><nobr>고시/공고 번호</nobr></th>
+	          <td class="tb_left">2018-621</td>
+	          <th class="tb_tit_center" width="18%"><nobr>구분</nobr></th>
+	          <td class="tb_left">공고 </td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+
+	        <tr>
+	          <th class="tb_tit_center"><nobr>담당자</nobr></th>
+	          <td class="tb_left">
+				
+   				 	오관석
+   				
+              </td>
+	          <th class="tb_tit_center"><nobr>전화번호</nobr></th>
+	          <td class="tb_left" width="32%">053-803-6815</td>	          
+	        </tr>
+	        
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>담당부서</nobr></th>
+	          <td class="tb_left" colspan="3">
+	          	
+					도시기반혁신본부 산단재생과
+				
+              </td>
+	        </tr>
+	        
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>제목</nobr></th>
+	          <td class="tb_left" colspan="3">성서산단 재생시행계획 환경영향평가용역 사업수행능력평가(업무여유도) 자료공개</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center" colspan="4"><nobr> 내 용</nobr></th>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <td colspan="4" class="tb_left" style="word-break:break-all;padding-left:20px;" wrap="VIRTUAL">우리시에서 추진중인 &quot;성서산단 재생시행계획 환경영향평가용역&quot;에 대하여 「환경영향평가업자의 사업수행능력 세부평가기준(환경부 고시)」 제6조에 따라 사업수행능력평가 업무여유도 평가자료를 붙임과 같이 공개하고 평가자료의 오류나 누락사항에 대한 의견을 수렴하고자 합니다. <br>  ㅇ 용 역 명 : 성서산단 재생시행계획 환경영향평가용역 <br>  ㅇ 공개내용 : 참여기술자 업무여유도 <br>  ㅇ 공개 및 의견제출기간 : 2018. 5. 11.(금) ~ 2018. 5. 18.(금) <br>  ㅇ 제출장소 : 대구광역시 산단재생과(☎ 053-803-6815 / e-mail : oks0818@korea.kr) <br>  ㅇ 제출방법 : 붙임 의견서를 작성하여 방문 또는 e-mail 제출(e-mail 제출시 수신여부 유선 확인)<br><br>붙임  1. 참여기술자 업무중복도 의견서 1부.<br>        2. 참여기술자 업무중복도 15부. 끝.</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+	        <tr>
+	          <th class="tb_tit_center"><nobr>게재 일자</nobr></th>
+	          <td class="tb_left" colspan="3">2018-05-11</td>
+	        </tr>
+	        <tr><td colspan="4" class="board_line"></td></tr>
+			
+  			<tr>
+	          <th class="tb_tit_center"><nobr>첨부파일</nobr></th>
+	          <td colspan="5" class="tb_left">
+	            <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=0&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">사업수행능력평가서(업무여유도) 의견서.hwp</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=1&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)건일, (주)천일, (주)동해.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=2&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)경호엔지니어링, (주)아라기술, (주)동아기술공사.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=3&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)도화엔지니어링, (주)다산컨설턴트, (주)퍼스트엔지니어링.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=4&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)동명기술공단종합건축사사무소, (주)세원이엔이, (주)유일.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=5&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)동성엔지니어링, (주)선진엔지니어링종합건축사사무소, (주)예평이앤씨.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=6&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)삼안, (주)디에스이앤씨.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=7&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)서영엔지니어링, (주)새길이엔시.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=8&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)수성엔지니어링, (주)동진이엔시.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=9&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)신성엔지니어링, (주)하눌, (주)선진환경.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=10&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)유신, (주)한백엔지니어링, (주)삼보기술단.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=11&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)이산, (주)해동기술개발공사.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=12&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)평화엔지니어링, (주)중앙방재엔지니어링.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=13&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)한국종합기술, (주)한도엔지니어링종합건축사사무소, 한국환경기술개발(주).pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=14&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-(주)한맥기술, (주)강동건설엔지니어링, (주)태성종합기술.pdf</a>
+						</td>
+					</tr>
+					
+					<tr>
+						<td class="tb_left">
+							<a href="/citynet/jsp/cmm/attach/download.jsp?mode=download&fid=%23147d39ed2ac183721e1dfbe3f026a4e758066675c5662ef3c16a90b9427fbbdc&index=15&other=%23f4b42464d48b2be3d3a8f834d583531e21092d324a7e3e74c661d416cb8d8bed28e5269c4dc51117bd75fa5ff8a1f5ba" target="downLoadFrame">업무여유도-KG엔지니어링, (주)건화, (주)다올.pdf</a>
+						</td>
+					</tr>
+					
+			    </table>
+	          </td>
+	        </tr>
+	        	        
+	        <tr><td colspan="4" class="board_top"></td></tr>
+        </table>
+      </td>
+    </tr>
+    <!--------- 신청(신고)인 정보 E ---------->
+    <!-------여백 H5 S --------->
+    <tr>
+      <td height="5"></td>
+    </tr>
+    <!-------여백 H5 E --------->
+    <!-------기능버튼 S --------->
+    <tr>
+      <td>
+      <!-------기능버튼 S --------->
+        <tr>
+          <td>
+          <!-------기능버튼 Table S --------->
+            <table border="0" align="right" cellpadding="0" cellspacing="0">
+              <tr>
+                <td>
+                  <!-------버튼 Table S --------->
+                  <table border="0" align="right" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td><img src="/citynet/common/images/bu2_left.gif" width="8" height="20"></td>
+                      <td background="/citynet/common/images/bu2_bg.gif" class="text_left" nowrap>
+                      	<a href="javascript:goList()">목록</a></td>
+                      <td><img src="/citynet/common/images/bu2_right.gif" width="8" height="20"></td>
+                    </tr>
+                  </table>
+                  <!-------버튼 Table E --------->                    
+                </td>
+              </tr>
+            </table>
+            <!-------기능버튼 Table E --------->
+		      </td>
+		    </tr>
+		    <!-------여백 H5 S --------->
+		    <tr>
+		      <td height="5"></td>
+		    </tr>
+		    <!-------여백 H5 E --------->
+		    <tr>
+		      <td>
+		      	<!--------- 신청(신고)인 정보 Table E ---------->
+		        <table width="100%" border="0" cellpadding="0" cellspacing="1" >
+			        <tr><td colspan="4" class="board_top"></td></tr>
+			       	<tr>
+			          <th width="18%" class="tb_tit_center"><nobr>담당부서</nobr></th>
+			          <td width="32%" class="tb_left">
+			          	
+							도시기반혁신본부 산단재생과
+						
+		              </td>
+
+			          <th width="18%" class="tb_tit_center"><nobr>담당자(전화번호)</nobr></th>
+			          <td class="tb_left">
+						
+		   				 	오관석(053-803-6815)
+		   				
+		              </td>
+		              
+			        </tr>
+			        <tr><td colspan="4" class="board_top"></td></tr>
+			    </table>
+		      </td>
+		    </tr>
+		    <!-------기능버튼 E --------->
+		  </table>
+		  <!-------------------------------------본문 Table E ----------------------------------->
+		  </td>
+		  <!--------------------------------------본문 E ---------------------------------------->
+		  <!-------오른쪽여백 W10 S --------->
+		 
+		<td width="10">&nbsp;</td>
+		<!-------오른쪽여백 W10 E --------->
+  </tr>
+  <IFRAME name="downLoadFrame" width="0" height="0"></IFRAME>
+</FORM>
+</table>
+</body>
+</html>

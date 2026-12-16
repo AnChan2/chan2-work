@@ -1,0 +1,6 @@
+URL: https://sso.sejong.go.kr/svc/tk/Auth.do?id=www.sejong.go.kr&ac=N&RelayState=%2Findex.jsp&ifa=N&
+STATUS: 200  LEN: 383
+TITLE: 
+
+FORM action=https://www.sejong.go.kr/sso/sso/sso_identify.jsp method=post fields=['status', 'failureCause', 'RelayState']
+
