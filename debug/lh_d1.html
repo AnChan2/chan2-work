@@ -1,0 +1,218 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>한국토지주택공사 전자조달 시스템 >> 입찰집행자료조회</title>
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<link href="/common/css/global/import.css"	rel="stylesheet" type="text/css"/>
+<link href="/common/css/behavior.css"        rel="stylesheet" type="text/css"/>
+
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/base.css" rel="stylesheet" type="text/css"/>
+<!-- KICA WebNPKI, V-Keyboard CSS -->
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/wn.css" rel="stylesheet" type="text/css"/>
+<!-- VirtureKeyPad Scripts -->
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/keyboard-basic.css" rel="stylesheet" type="text/css"/>
+
+<script type="text/javascript" src="/common/app/markany/markany_webdrm/jquery-1.11.3.min.js"></script>
+<script type="text/javascript" src="/TouchEn/nxKey/js/TouchEnNx.js"></script>
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/html5/jquery.keyboard.min2.js"></script>
+<script type="text/javascript">
+jQuery.noConflict();
+var jqvar = jQuery;
+</script>
+
+
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/config/nx_config.js"></script>
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/config/LoadSecukitnx.js"></script>
+<!--// WebNPKI API Scripts //-->
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/html5/wn/html5Api.js"></script>
+
+
+<!--  지문보안토큰 정보 추출 결과 Script -->
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/util/BioHSM/BioHSM.js"></script>
+
+
+<script type="text/javascript" src="/common/js/appl/ebid_sg_common3.js"></script>
+
+<script type="text/javascript" src="/common/js/global/prototype.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_base.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_webvalidator.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_effect.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_hhmenu.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_slidemenu.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_tab.js"></script>
+<script type="text/javascript" src="/common/js/global/common.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_strUtil.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_document3.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_message.js"></script>
+
+<script type="text/javascript" src="/common/js/xsync.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_common.js"></script>
+
+<link href="/common/css/calendar/theme.css" rel="stylesheet" type="text/css" title="Aqua"/>
+<script type="text/javascript" src="/common/js/calendar/calendar.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-comm.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-setup.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-lang.js"></script>
+
+<script type="text/javascript">
+// <![CDATA[
+/*******************************************************************************
+* FUNCTION 명 : ECMOM00430.jsp_OnLoadCompleted (화면 로딩 시 작업)
+*******************************************************************************/
+function fn_Init() {
+
+}
+
+/*
+ * -.파일다운로드
+ */
+function fn_attach_dnload(AttachfileNm,AttachFilePath) {
+	//var bidAttachfileNm = "";
+	//var svrBidFilePath	= "";
+	//cn_downLoadFile('customer', AttachfileNm, AttachFilePath);20110704 송지혜과장 요청으로 인해 저장경로 변경 customer->reference
+	cn_downLoadFile('reference', AttachfileNm, AttachFilePath);
+}
+// ]]>
+</script>
+
+
+					
+
+
+<style type="text/css">
+/* Page Style을 별도로 정의 할 경우 해당 Area에 정의 합니다. */
+.PopWidth {
+	width:450px;
+}
+</style>
+</head>
+
+
+<body onload="cn_page_onLoad('popup');fn_Init();">
+<div id="LblockSkipLink">
+  <p><a href="#LblockMain">콘텐츠 바로가기</a></p>
+</div>
+<hr />
+<div id="LblockWrapper">
+<div id="LblockMainPop" class="PopWidth">
+<div id="LblockPageTitle">
+	<div id="LblockButtonTitle">
+	 	<a href="#" onclick="window.close()" onKeypress="window.close()"><input type="button" value="닫기" /></a>
+	</div>				
+	<h1>입찰 및 심사기준(집행) 자료조회</h1>
+</div>
+
+
+<div id="LblockMainPopBody">
+	<div id="LblockDetail0" class="LblockDetail">
+		<table summary="목록정보">
+			<caption>목록정보</caption>
+			<thead>
+				<tr>
+					<th class="Lfirst" style="text-align:left"><label for="기준명">◆ [용역]<br/>&nbsp;&nbsp;&nbsp;&nbsp;건설엔지니어링(구.건설기술용역) 종합심사낙찰제</label></th>
+				</tr>
+			</thead>
+			<tbody>
+				
+				
+					<tr>
+						<td style="padding:0 0 0 10px;text-align:left">
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설기술용역 종심제 세부심사기준.hwp','건설기술용역 종심제 세부심사기준_20200107123143116.hwp');" onclick="fn_attach_dnload('건설기술용역 종심제 세부심사기준.hwp','건설기술용역 종심제 세부심사기준_20200107123143116.hwp');" >
+						건설기술용역 종심제 세부심사기준(2019/12/03)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설기술용역 종심제 세부심사기준 개정 전문(2차개정)-제2440호.hwp','건설기술용역 종심제 세부심사기준 개정 전문(2차개정)-제2440호_20210106134123472.hwp');" onclick="fn_attach_dnload('건설기술용역 종심제 세부심사기준 개정 전문(2차개정)-제2440호.hwp','건설기술용역 종심제 세부심사기준 개정 전문(2차개정)-제2440호_20210106134123472.hwp');" >
+						건설기술용역 종심제 세부심사기준(개정)(2021/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설기술용역 종심제 세부심사기준-제2658호.hwp','건설기술용역 종심제 세부심사기준-제2658호_20220211105805278.hwp');" onclick="fn_attach_dnload('건설기술용역 종심제 세부심사기준-제2658호.hwp','건설기술용역 종심제 세부심사기준-제2658호_20220211105805278.hwp');" >
+						건설기술용역 종심제 세부심사기준(2022/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준 제8차개정(안).hwp','건설엔지니어링 종합심사낙찰제 세부심사기준 제8차개정(안)_20221108144633494.hwp');" onclick="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준 제8차개정(안).hwp','건설엔지니어링 종합심사낙찰제 세부심사기준 제8차개정(안)_20221108144633494.hwp');" >
+						건설엔지니어링 종합심사낙찰제 세부심사기준(2022/11/07)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('[전문] 건설엔지니어링 종합심사낙찰제 세부심사기준 (제9차 개정안).hwp','[전문] 건설엔지니어링 종합심사낙찰제 세부심사기준 (제9차 개정안)_20231123172038972.hwp');" onclick="fn_attach_dnload('[전문] 건설엔지니어링 종합심사낙찰제 세부심사기준 (제9차 개정안).hwp','[전문] 건설엔지니어링 종합심사낙찰제 세부심사기준 (제9차 개정안)_20231123172038972.hwp');" >
+						건설엔지니어링 종합심사낙찰제 세부심사기준(2023/11/22)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('(1차심사)기술적이행능력(정량평가) 자기평가표(샘플)-한시적운영방안.xlsx','(1차심사)기술적이행능력(정량평가) 자기평가표(샘플)-한시적운영방안_20231219095759119.xlsx');" onclick="fn_attach_dnload('(1차심사)기술적이행능력(정량평가) 자기평가표(샘플)-한시적운영방안.xlsx','(1차심사)기술적이행능력(정량평가) 자기평가표(샘플)-한시적운영방안_20231219095759119.xlsx');" >
+						건설엔지니어링 종합심사낙찰제 한시적 운영 방안 자기평가표(엑셀)-1차심사(2023/12/19)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('(2차심사)종합기술제안서(정량평가) 자기평가표(샘플)-한시적운영방안.xlsx','(2차심사)종합기술제안서(정량평가) 자기평가표(샘플)-한시적운영방안_20240613150819780.xlsx');" onclick="fn_attach_dnload('(2차심사)종합기술제안서(정량평가) 자기평가표(샘플)-한시적운영방안.xlsx','(2차심사)종합기술제안서(정량평가) 자기평가표(샘플)-한시적운영방안_20240613150819780.xlsx');" >
+						건설엔지니어링 종합심사낙찰제 한시적 운영 방안 자기평가표(엑셀)-2차심사(2024/06/13)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준 개정안(제10차 개정안) 등재.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준 개정안(제10차 개정안) 등재_20250317085846973.hwp');" onclick="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준 개정안(제10차 개정안) 등재.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준 개정안(제10차 개정안) 등재_20250317085846973.hwp');" >
+						건설엔지니어링 종합심사낙찰제 세부심사기준(2025/03/17)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(제11차 개정안) 등재.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준(제11차 개정안) 등재_20251113172902056.hwp');" onclick="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(제11차 개정안) 등재.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준(제11차 개정안) 등재_20251113172902056.hwp');" >
+						건설엔지니어링 종합심사낙찰제 세부심사기준(2025/11/13)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(제11차) 자기평가 샘플TOOL.zip','건설엔지니어링 종합심사낙찰제 세부심사기준(제11차) 자기평가 샘플TOOL_20251203095624549.zip');" onclick="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(제11차) 자기평가 샘플TOOL.zip','건설엔지니어링 종합심사낙찰제 세부심사기준(제11차) 자기평가 샘플TOOL_20251203095624549.zip');" >
+						건설엔지니어링 종합심사낙찰제 세부심사기준 자기평가표 샘플TOOL(2025/11/13)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제12차 개정안) 전문.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제12차 개정안) 전문_20260224155510870.hwp');" onclick="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제12차 개정안) 전문.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제12차 개정안) 전문_20260224155510870.hwp');" >
+						제12차 개정(지침명 변경 등)(2026/02/25)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('(LH)건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제13차)(2026.05.19.).hwp','(LH)건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제13차)(2026.05.19.)_20260519115324721.hwp');" onclick="fn_attach_dnload('(LH)건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제13차)(2026.05.19.).hwp','(LH)건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제13차)(2026.05.19.)_20260519115324721.hwp');" >
+						설계종심제 제13차 개정(2026/05/19)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제14차 개정) 전문.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제14차 개정) 전문_20261027153545502.hwp');" onclick="fn_attach_dnload('건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제14차 개정) 전문.hwp','건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제14차 개정) 전문_20261027153545502.hwp');" >
+						건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제14차 개정)(2026/09/30)
+					</a><br/>
+					
+						</td>
+					</tr>
+					
+			</tbody>
+		</table>
+	</div><!-- end LblockListTable1 -->
+</div><!-- end LblockMainBody -->
+</div><!-- end LblockMain -->
+</div><!-- end LblockWrapper -->
+</body>
+
+</html>

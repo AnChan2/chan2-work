@@ -1,0 +1,333 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+
+
+ 
+ 
+ 
+ 
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>한국토지주택공사 전자조달 시스템 >> 입찰집행자료조회</title>
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<link href="/common/css/global/import.css"	rel="stylesheet" type="text/css"/>
+<link href="/common/css/behavior.css"        rel="stylesheet" type="text/css"/>
+
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/base.css" rel="stylesheet" type="text/css"/>
+<!-- KICA WebNPKI, V-Keyboard CSS -->
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/wn.css" rel="stylesheet" type="text/css"/>
+<!-- VirtureKeyPad Scripts -->
+<link href="/common/app/SecuKitNXS-HTML5/SecuKitNXS/WebUI/css/keyboard-basic.css" rel="stylesheet" type="text/css"/>
+
+<script type="text/javascript" src="/common/app/markany/markany_webdrm/jquery-1.11.3.min.js"></script>
+<script type="text/javascript" src="/TouchEn/nxKey/js/TouchEnNx.js"></script>
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/html5/jquery.keyboard.min2.js"></script>
+<script type="text/javascript">
+jQuery.noConflict();
+var jqvar = jQuery;
+</script>
+
+
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/config/nx_config.js"></script>
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/config/LoadSecukitnx.js"></script>
+<!--// WebNPKI API Scripts //-->
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/html5/wn/html5Api.js"></script>
+
+
+<!--  지문보안토큰 정보 추출 결과 Script -->
+<script type="text/javascript" src="/common/app/SecuKitNXS-HTML5/SecuKitNXS/KICA/util/BioHSM/BioHSM.js"></script>
+
+
+<script type="text/javascript" src="/common/js/appl/ebid_sg_common3.js"></script>
+
+<script type="text/javascript" src="/common/js/global/prototype.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_base.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_webvalidator.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_effect.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_hhmenu.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_slidemenu.js"></script>
+<script type="text/javascript" src="/common/js/global/dui_tab.js"></script>
+<script type="text/javascript" src="/common/js/global/common.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_strUtil.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_document3.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_message.js"></script>
+
+<script type="text/javascript" src="/common/js/xsync.js"></script>
+<script type="text/javascript" src="/common/js/appl/ebid_common.js"></script>
+
+<link href="/common/css/calendar/theme.css" rel="stylesheet" type="text/css" title="Aqua"/>
+<script type="text/javascript" src="/common/js/calendar/calendar.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-comm.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-setup.js"></script>
+<script type="text/javascript" src="/common/js/calendar/calendar-lang.js"></script>
+
+<script type="text/javascript">
+// <![CDATA[
+/*******************************************************************************
+* FUNCTION 명 : ECMOM00430.jsp_OnLoadCompleted (화면 로딩 시 작업)
+*******************************************************************************/
+function fn_Init() {
+
+}
+
+/*
+ * -.파일다운로드
+ */
+function fn_attach_dnload(AttachfileNm,AttachFilePath) {
+	//var bidAttachfileNm = "";
+	//var svrBidFilePath	= "";
+	//cn_downLoadFile('customer', AttachfileNm, AttachFilePath);20110704 송지혜과장 요청으로 인해 저장경로 변경 customer->reference
+	cn_downLoadFile('reference', AttachfileNm, AttachFilePath);
+}
+// ]]>
+</script>
+
+
+					
+
+
+<style type="text/css">
+/* Page Style을 별도로 정의 할 경우 해당 Area에 정의 합니다. */
+.PopWidth {
+	width:450px;
+}
+</style>
+</head>
+
+
+<body onload="cn_page_onLoad('popup');fn_Init();">
+<div id="LblockSkipLink">
+  <p><a href="#LblockMain">콘텐츠 바로가기</a></p>
+</div>
+<hr />
+<div id="LblockWrapper">
+<div id="LblockMainPop" class="PopWidth">
+<div id="LblockPageTitle">
+	<div id="LblockButtonTitle">
+	 	<a href="#" onclick="window.close()" onKeypress="window.close()"><input type="button" value="닫기" /></a>
+	</div>				
+	<h1>입찰 및 심사기준(집행) 자료조회</h1>
+</div>
+
+
+<div id="LblockMainPopBody">
+	<div id="LblockDetail0" class="LblockDetail">
+		<table summary="목록정보">
+			<caption>목록정보</caption>
+			<thead>
+				<tr>
+					<th class="Lfirst" style="text-align:left"><label for="기준명">◆ [용역 사업수행능력평가지침]<br/>&nbsp;&nbsp;&nbsp;&nbsp;건설엔지니어링사업자 사업수행능력평가 지침(설계)(단지조성 등 설계용역 사업수행능력평가지침)</label></th>
+				</tr>
+			</thead>
+			<tbody>
+				
+				
+					<tr>
+						<td style="padding:0 0 0 10px;text-align:left">
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('20091123_단지조성등PQ평가지침.zip','20091123_단지조성등PQ평가지침_20100318135824093.zip');" onclick="fn_attach_dnload('20091123_단지조성등PQ평가지침.zip','20091123_단지조성등PQ평가지침_20100318135824093.zip');" >
+						단지조성등설계용역 사업수행능력평가지침(2009/11/24)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('20091123_안내문_단지조성PQ.hwp','20091123_안내문_단지조성PQ_20100319104429212.hwp');" onclick="fn_attach_dnload('20091123_안내문_단지조성PQ.hwp','20091123_안내문_단지조성PQ_20100319104429212.hwp');" >
+						단지조성등설계용역 PQ 안내문(2009/11/24)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('20100101_단지조성등PQ평가지침(개정).zip','20100101_단지조성등PQ평가지침(개정)_20100318135824095.zip');" onclick="fn_attach_dnload('20100101_단지조성등PQ평가지침(개정).zip','20100101_단지조성등PQ평가지침(개정)_20100318135824095.zip');" >
+						단지조성등설계용역 사업수행능력평가지침(2010/01/04)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('20100101_안내문_단지조성PQ.hwp','20100101_안내문_단지조성PQ_20100319104418405.hwp');" onclick="fn_attach_dnload('20100101_안내문_단지조성PQ.hwp','20100101_안내문_단지조성PQ_20100319104418405.hwp');" >
+						단지조성등설계용역 PQ 안내문(2010/01/04)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('100405_단지조성분야PQ평가지침개정(안).hwp','100405_단지조성분야PQ평가지침개정(안)_20100423164703598.hwp');" onclick="fn_attach_dnload('100405_단지조성분야PQ평가지침개정(안).hwp','100405_단지조성분야PQ평가지침개정(안)_20100423164703598.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2010/04/22)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('1108_PQ평가 통합지침평가표(단지조성).xls','1108_PQ평가 통합지침평가표(단지조성)_20120716133524876.xls');" onclick="fn_attach_dnload('1108_PQ평가 통합지침평가표(단지조성).xls','1108_PQ평가 통합지침평가표(단지조성)_20120716133524876.xls');" >
+						단지조성등설계용역 사업수행능력평가 엑셀작성양식(단지조성)(2011/08/02)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('1108_PQ평가 통합지침평가표(조경).xls','1108_PQ평가 통합지침평가표(조경)_20120716133553919.xls');" onclick="fn_attach_dnload('1108_PQ평가 통합지침평가표(조경).xls','1108_PQ평가 통합지침평가표(조경)_20120716133553919.xls');" >
+						단지조성등설계용역 사업수행능력평가 엑셀작성양식(조경)(2011/08/02)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('1108_단지조성PQ평가지침.zip','1108_단지조성PQ평가지침_20120119153831448.zip');" onclick="fn_attach_dnload('1108_단지조성PQ평가지침.zip','1108_단지조성PQ평가지침_20120119153831448.zip');" >
+						단지조성등설계용역 사업수행능력평가지침 및 엑셀작성양식(2011/08/02)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('130101_단지조성분야PQ평가지침.hwp','130101_단지조성분야PQ평가지침_20121231142050165.hwp');" onclick="fn_attach_dnload('130101_단지조성분야PQ평가지침.hwp','130101_단지조성분야PQ평가지침_20121231142050165.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2013/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('130401_단지조성분야PQ평가지침_엑셀양식.zip','130401_단지조성분야PQ평가지침_엑셀양식_20130705170604307.zip');" onclick="fn_attach_dnload('130401_단지조성분야PQ평가지침_엑셀양식.zip','130401_단지조성분야PQ평가지침_엑셀양식_20130705170604307.zip');" >
+						단지조성등설계용역 사업수행능력평가지침(2013/04/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-6차개정[1].hwp','단지조성_등_설계용역_사업수행능력평가_지침-6차개정[1]_20140623140657510.hwp');" onclick="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-6차개정[1].hwp','단지조성_등_설계용역_사업수행능력평가_지침-6차개정[1]_20140623140657510.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2014/06/22)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-7차_개정.hwp','단지조성_등_설계용역_사업수행능력평가_지침-7차_개정_20151016093237865.hwp');" onclick="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-7차_개정.hwp','단지조성_등_설계용역_사업수행능력평가_지침-7차_개정_20151016093237865.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2015/10/08)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 개정지침 관련 excel파일.xlsx','단지조성 등 설계용역 개정지침 관련 excel파일_20151016093312514.xlsx');" onclick="fn_attach_dnload('단지조성 등 설계용역 개정지침 관련 excel파일.xlsx','단지조성 등 설계용역 개정지침 관련 excel파일_20151016093312514.xlsx');" >
+						단지조성등설계용역 사업수행능력평가 excel파일(2015/10/08)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-개정(안)(최종)-8차개정.hwp','단지조성_등_설계용역_사업수행능력평가_지침-개정(안)(최종)-8차개정_20160412102454909.hwp');" onclick="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-개정(안)(최종)-8차개정.hwp','단지조성_등_설계용역_사업수행능력평가_지침-개정(안)(최종)-8차개정_20160412102454909.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2016/04/11)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('제1509호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-9차개정.hwp','제1509호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-9차개정_20161216144415120.hwp');" onclick="fn_attach_dnload('제1509호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-9차개정.hwp','제1509호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-9차개정_20161216144415120.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2016/12/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정.xlsx','(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정_20161216145841791.xlsx');" onclick="fn_attach_dnload('(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정.xlsx','(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정_20161216145841791.xlsx');" >
+						단지조성등설계용역 사업수행능력평가지침(2016/12/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-10차개정.hwp','단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-10차개정_20170627140826343.hwp');" onclick="fn_attach_dnload('단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-10차개정.hwp','단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-10차개정_20170627140826343.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2017/06/21)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정.xlsx','(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정_20170627140859431.xlsx');" onclick="fn_attach_dnload('(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정.xlsx','(EXCEL작성양식)단지조성 등 설계용역 사업수행능력평가 지침 개정_20170627140859431.xlsx');" >
+						단지조성등설계용역 사업수행능력평가지침(2017/06/21)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('제1896호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-11차개정(안).hwp','제1896호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-11차개정(안)_20181031114351430.hwp');" onclick="fn_attach_dnload('제1896호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-11차개정(안).hwp','제1896호_단지조성_등_설계용역_사업수행능력평가_지침-개정(안)-11차개정(안)_20181031114351430.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2018/11/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('제2035호_단지조성_등_설계용역_사업수행능력평가_지침-12차개정[0].hwp','제2035호_단지조성_등_설계용역_사업수행능력평가_지침-12차개정[0]_20190603110242210.hwp');" onclick="fn_attach_dnload('제2035호_단지조성_등_설계용역_사업수행능력평가_지침-12차개정[0].hwp','제2035호_단지조성_등_설계용역_사업수행능력평가_지침-12차개정[0]_20190603110242210.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2019/06/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('[붙임1]_단지조성_등_설계용역_사업수행능력평가_지침-13차_개정.hwp','[붙임1]_단지조성_등_설계용역_사업수행능력평가_지침-13차_개정_20191204091623648.hwp');" onclick="fn_attach_dnload('[붙임1]_단지조성_등_설계용역_사업수행능력평가_지침-13차_개정.hwp','[붙임1]_단지조성_등_설계용역_사업수행능력평가_지침-13차_개정_20191204091623648.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2020/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성등설계용역개정지침관련excel파일.xlsx','단지조성등설계용역개정지침관련excel파일_20191204091623653.xlsx');" onclick="fn_attach_dnload('단지조성등설계용역개정지침관련excel파일.xlsx','단지조성등설계용역개정지침관련excel파일_20191204091623653.xlsx');" >
+						단지조성등설계용역 사업수행능력평가지침(2020/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침.hwp','단지조성 등 설계용역 사업수행능력평가 지침_20200428112358814.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침.hwp','단지조성 등 설계용역 사업수행능력평가 지침_20200428112358814.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2020/04/20)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성등사업수행능력평가(종합평가표excel파일).xlsx','단지조성등사업수행능력평가(종합평가표excel파일)_20200428112358819.xlsx');" onclick="fn_attach_dnload('단지조성등사업수행능력평가(종합평가표excel파일).xlsx','단지조성등사업수행능력평가(종합평가표excel파일)_20200428112358819.xlsx');" >
+						단지조성등설걔용역 사업수행능력평가지침(2020/04/20)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 전문(15차개정_제2441호).hwp','단지조성 등 설계용역 사업수행능력평가 지침 전문(15차개정_제2441호)_20210106133117463.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 전문(15차개정_제2441호).hwp','단지조성 등 설계용역 사업수행능력평가 지침 전문(15차개정_제2441호)_20210106133117463.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(20210101)(2021/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가지침-제2662호.hwp','단지조성 등 설계용역 사업수행능력평가지침-제2662호_20220211110414729.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가지침-제2662호.hwp','단지조성 등 설계용역 사업수행능력평가지침-제2662호_20220211110414729.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2022/01/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('20220401 단지조성등사업수행능력평가(종합평가표excel파일)-ver3.xlsx','20220401 단지조성등사업수행능력평가(종합평가표excel파일)-ver3_20220418174743458.xlsx');" onclick="fn_attach_dnload('20220401 단지조성등사업수행능력평가(종합평가표excel파일)-ver3.xlsx','20220401 단지조성등사업수행능력평가(종합평가표excel파일)-ver3_20220418174743458.xlsx');" >
+						단지조성등설계용역 사업수행능력평가지침 자기평가 엑셀양식(2022/04/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('20221001단지조성등사업수행능력평가(종합평가표excel파일).xlsx','20221001단지조성등사업수행능력평가(종합평가표excel파일)_20220927151849200.xlsx');" onclick="fn_attach_dnload('20221001단지조성등사업수행능력평가(종합평가표excel파일).xlsx','20221001단지조성등사업수행능력평가(종합평가표excel파일)_20220927151849200.xlsx');" >
+						단지조성등설계용역 사업수행능력평가지침 자기평가 엑셀양식(2022/10/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성등설계용역사업수행능력평가지침(제17차개정).hwp','단지조성등설계용역사업수행능력평가지침(제17차개정)_20221020193833242.hwp');" onclick="fn_attach_dnload('단지조성등설계용역사업수행능력평가지침(제17차개정).hwp','단지조성등설계용역사업수행능력평가지침(제17차개정)_20221020193833242.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2022/10/01)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 (제18차 개정안).hwp','단지조성 등 설계용역 사업수행능력평가 지침 (제18차 개정안)_20230615094918601.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 (제18차 개정안).hwp','단지조성 등 설계용역 사업수행능력평가 지침 (제18차 개정안)_20230615094918601.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2023/06/12)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 (제19차 개정).hwp','단지조성 등 설계용역 사업수행능력평가 지침 (제19차 개정)_20230620093253706.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 (제19차 개정).hwp','단지조성 등 설계용역 사업수행능력평가 지침 (제19차 개정)_20230620093253706.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2023/06/15)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 개정안 (제20차 개정안) 등재.hwp','단지조성 등 설계용역 사업수행능력평가 지침 개정안 (제20차 개정안) 등재_20250317085641066.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침 개정안 (제20차 개정안) 등재.hwp','단지조성 등 설계용역 사업수행능력평가 지침 개정안 (제20차 개정안) 등재_20250317085641066.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2025/03/17)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침(제21차 개정안) 등재.hwp','단지조성 등 설계용역 사업수행능력평가 지침(제21차 개정안) 등재_20251113173400187.hwp');" onclick="fn_attach_dnload('단지조성 등 설계용역 사업수행능력평가 지침(제21차 개정안) 등재.hwp','단지조성 등 설계용역 사업수행능력평가 지침(제21차 개정안) 등재_20251113173400187.hwp');" >
+						단지조성등설계용역 사업수행능력평가지침(2025/11/13)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('단지조성등용역수행능력평가 자기평가표(제21차 샘플)TOOL.xlsx','단지조성등용역수행능력평가 자기평가표(제21차 샘플)TOOL_20251203095754478.xlsx');" onclick="fn_attach_dnload('단지조성등용역수행능력평가 자기평가표(제21차 샘플)TOOL.xlsx','단지조성등용역수행능력평가 자기평가표(제21차 샘플)TOOL_20251203095754478.xlsx');" >
+						단지조성등설계용역 사업수행능력평가지침 자기평가표 샘플TOOL(2025/11/13)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('건설엔지니어링사업자 사업수행능력평가 지침(설계)(제22차 개정안) 전문.hwp','건설엔지니어링사업자 사업수행능력평가 지침(설계)(제22차 개정안) 전문_20260224155351067.hwp');" onclick="fn_attach_dnload('건설엔지니어링사업자 사업수행능력평가 지침(설계)(제22차 개정안) 전문.hwp','건설엔지니어링사업자 사업수행능력평가 지침(설계)(제22차 개정안) 전문_20260224155351067.hwp');" >
+						제22차 개정(지침명 변경 등)(2026/02/25)
+					</a><br/>
+					
+					
+					◎&nbsp;<a href="#" style="border:0;backgroundcolor:white" onkeypress="fn_attach_dnload('(LH)건설엔지니어링사업자 사업수행능력평가 지침(설계)(제23차)(2026.05.19.).hwp','(LH)건설엔지니어링사업자 사업수행능력평가 지침(설계)(제23차)(2026.05.19.)_20260519115441744.hwp');" onclick="fn_attach_dnload('(LH)건설엔지니어링사업자 사업수행능력평가 지침(설계)(제23차)(2026.05.19.).hwp','(LH)건설엔지니어링사업자 사업수행능력평가 지침(설계)(제23차)(2026.05.19.)_20260519115441744.hwp');" >
+						설계PQ 제23차 개정(2026/05/19)
+					</a><br/>
+					
+						</td>
+					</tr>
+					
+			</tbody>
+		</table>
+	</div><!-- end LblockListTable1 -->
+</div><!-- end LblockMainBody -->
+</div><!-- end LblockMain -->
+</div><!-- end LblockWrapper -->
+</body>
+
+</html>
