@@ -1,5 +1,5 @@
 URL: https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A
-STATUS: 200  LEN: 153873
+STATUS: 200  LEN: 153877
 TITLE: 울산광역시 대표누리집 > 시정소식 > 고시공고(입법예고 포함)
 
 FORM action=https://www.ulsan.go.kr/search/front/Search.jsp method=post fields=['qt']
