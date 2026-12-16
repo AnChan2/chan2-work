@@ -243,51 +243,8 @@
       "id": "gwangju",
       "name": "광주광역시",
       "home": "https://www.gwangju.go.kr",
-      "note": "전남광주통합특별시 고시공고(sido.jeonnam.go.kr 공용 시스템) + (구)광주 시스템",
-      "sources": [
-        {
-          "type": "citynet",
-          "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-          "search": "세부평가기준",
-          "pages": 3,
-          "keywords": [
-            "세부평가기준"
-          ],
-          "require": [
-            "세부평가기준"
-          ],
-          "exclude": [
-            "(안)",
-            "의견수렴",
-            "면접",
-            "업무중복도",
-            "결과",
-            "수행실적평가서"
-          ]
-        },
-        {
-          "type": "citynet",
-          "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-          "search": "세부평가기준",
-          "pages": 3,
-          "keywords": [
-            "세부평가기준"
-          ],
-          "require": [
-            "세부평가기준"
-          ],
-          "exclude": [
-            "(안)",
-            "의견수렴",
-            "면접",
-            "업무중복도",
-            "결과",
-            "수행실적평가서",
-            "용역)",
-            "공사)"
-          ]
-        }
-      ],
+      "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
+      "sources": [],
       "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
     },
     {
@@ -332,7 +289,7 @@
           "post": {
             "srchGubun": "",
             "srchType": "srchSj",
-            "srchWord": "세부평가기준"
+            "srchWord": "건설엔지니어링사업자"
           },
           "keywords": [
             "세부평가기준"
@@ -341,14 +298,16 @@
             "세부평가기준"
           ],
           "exclude": [
-            "(안)",
             "의견수렴",
             "면접",
             "업무중복도",
             "결과",
             "수행실적평가서",
             "용역)",
-            "공사)"
+            "공사)",
+            "훈령안",
+            "행정예고",
+            "(안)"
           ],
           "link_regex": "/\\d+\\.ulsan"
         }
@@ -563,28 +522,8 @@
       "id": "jeonnam",
       "name": "전라남도",
       "home": "https://www.jeonnam.go.kr",
-      "note": "건설교통국 게시판 (전남광주통합특별시(구) 표기 확인 필요)",
-      "sources": [
-        {
-          "type": "links",
-          "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
-          "keywords": [
-            "세부평가기준"
-          ],
-          "require": [
-            "세부평가기준"
-          ],
-          "exclude": [
-            "(안)",
-            "의견수렴",
-            "면접",
-            "업무중복도",
-            "결과",
-            "수행실적평가서"
-          ],
-          "link_regex": "boardView\\.do"
-        }
-      ],
+      "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
+      "sources": [],
       "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300"
     },
     {

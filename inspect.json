@@ -1,38 +1,6 @@
 [
   {
-    "name": "gwangju_gosi",
-    "url": "https://www.gwangju.go.kr/contentsView.do?pageId=www791"
-  },
-  {
-    "name": "merged_home",
-    "url": "https://www.jeonnam-gwangju.go.kr"
-  },
-  {
-    "name": "daejeon_list",
-    "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634"
-  },
-  {
-    "name": "ulsan_list",
-    "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A"
-  },
-  {
-    "name": "daejeon_list2",
-    "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?menuSeq=1634"
-  },
-  {
-    "name": "ulsan_home",
-    "url": "https://www.ulsan.go.kr/u/rep/main.ulsan"
-  },
-  {
-    "name": "merged_gosi",
-    "url": "https://www.jeonnam-gwangju.go.kr/contentsView.do?pageId=jngj24"
-  },
-  {
-    "name": "daejeon_home",
-    "url": "https://www.daejeon.go.kr/index.do"
-  },
-  {
-    "name": "daejeon_sitemap",
-    "url": "https://www.daejeon.go.kr/drh/DrhSiteMapView.do?menuSeq=2188"
+    "name": "ulsan_view",
+    "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A"
   }
 ]
