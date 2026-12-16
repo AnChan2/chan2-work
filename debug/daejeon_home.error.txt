@@ -1,2 +1,0 @@
-https://www.daejeon.go.kr/index.do
-www.daejeon.go.kr 접속 불가(이번 실행에서 이미 실패)

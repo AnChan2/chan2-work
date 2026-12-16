@@ -1,0 +1,157 @@
+URL: https://www.daejeon.go.kr/index.do
+STATUS: 200  LEN: 277431
+TITLE: 대전광역시 - 대전이즈유
+
+FORM action=https://search.daejeon.go.kr/RSA/front/Search.jsp method=None fields=['menu', 'qt']
+FORM action=/exa/getResultObjectExaExamView.do method=post fields=['reqExamParam76', 'menuSeq']
+
+A {'href': '#wrap-content'} | 본문 바로가기
+A {'href': 'https://www.weather.go.kr/weather/main.jsp'} | 12.16(수) 비
+A {'href': 'https://www.airkorea.or.kr'} | 미세먼지
+A {'href': 'https://www.airkorea.or.kr'} | 초미세먼지
+A {'href': 'https://www.airkorea.or.kr'} | 오존
+A {'href': 'https://www.daejeon.go.kr/integ/integMemberLogin.do?siteCd=DRH'} | 로그인
+A {'href': '/integ/registerMember/integMemberJoinClause.do'} | 회원가입
+A {'href': 'javascript:;'} | Language
+A {'href': 'https://www.daejeon.go.kr/english/index.do'} | EN
+A {'href': 'https://www.daejeon.go.kr/japanese/index.do'} | JP
+A {'href': 'https://www.daejeon.go.kr/chinese/index.do'} | CH
+A {'href': 'javascript:;'} | SNS
+A {'href': 'https://www.youtube.com/channel/UCzIgmDjE0lFDu2IhEF_ewOA'} | 유튜브
+A {'href': 'https://blog.naver.com/storydaejeon'} | 네이버 블로그
+A {'href': 'https://www.facebook.com/daejeonstory'} | 페이스북
+A {'href': 'https://www.instagram.com/daejeon_official/'} | 인스타그램
+A {'href': 'https://pf.kakao.com/_NkUIK'} | 카카오 채널
+A {'href': 'https://twitter.com/i/flow/login?redirect_after_login=%2Fdreamdaejeon'} | 엑스
+A {'href': 'https://band.us/band/63004733'} | 네이버 밴드
+A {'href': 'https://www.daejeon.go.kr/drh/info/sitemap.do?menuSeq=1506'} | 사이트맵
+A {'href': '/'} | 대전광역시
+A {'href': 'https://www.daejeon.go.kr/integ/integMemberLogin.do?siteCd=DRH'} | 로그인
+A {'href': '/integ/registerMember/integMemberJoinClause.do'} | 회원가입
+A {'href': 'https://www.daejeon.go.kr/drh/info/sitemap.do?menuSeq=1506'} | 사이트맵
+A {'href': 'javascript:;'} | Language
+A {'href': 'https://www.daejeon.go.kr/english/index.do'} | EN
+A {'href': 'https://www.daejeon.go.kr/japanese/index.do'} | JP
+A {'href': 'https://www.daejeon.go.kr/chinese/index.do'} | CH
+A {'href': 'https://www.youtube.com/channel/UCzIgmDjE0lFDu2IhEF_ewOA'} | 유튜브
+A {'href': 'https://blog.naver.com/storydaejeon'} | 네이버 블로그
+A {'href': 'https://www.facebook.com/daejeonstory'} | 페이스북
+A {'href': 'https://www.instagram.com/daejeon_official/'} | 인스타그램
+A {'href': 'https://pf.kakao.com/_NkUIK'} | 카카오 채널
+A {'href': 'https://twitter.com/i/flow/login?redirect_after_login=%2Fdreamdaejeon'} | 엑스
+A {'href': 'https://band.us/band/63004733'} | 네이버 밴드
+A {'href': '/drh/open/index.do?menuSeq=1438'} | 정보공개
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1519'} | 정보공개제도안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1519'} | 정보공개 및 처리제도
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1448'} | 정보공개청구
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6615'} | 비공개 대상정보 세부기준
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1522'} | 수수료
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1523'} | 불복절차
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1524'} | 관련법령 및 서식
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1520'} | 정보공개편람
+A {'href': '/drh/open/drhDataOpen/drhDataOpenBoardList.do?menuSeq=3134'} | 사전정보공표
+A {'href': '/drh/open/drhDataOpen/drhDataOpenBoardList.do?menuSeq=3134'} | 사전정보공표
+A {'href': '/drh/open/drhDataOpen/drhDataOpenBoardList.do?menuSeq=4804&searchCondition2=C08&searchCondition3=D0806'} | 업무추진비
+A {'href': '/drh/open/drhDataOpen/drhDataOpenBoardView.do?boardSeq=640&menuSeq=5788'} | 주간행사계획
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=2656'} | 사전정보공표(2014년 1월 이전자료)
+A {'href': '/drh/information/openDocInfoList.do?menuSeq=6876'} | 원문정보・정보목록공개
+A {'href': '/drh/information/openDocInfoList.do?menuSeq=6876'} | 원문정보공개
+A {'href': '/drh/information/informationList.do?menuSeq=1540'} | 정보목록검색
+A {'href': '/drh/acm/drhAcmBoardList.do?menuSeq=6412'} | 위원회 운영정보
+A {'href': '/drh/acm/drhAcmBoardList.do?menuSeq=6412'} | 위원회 현황
+A {'href': '/drh/acm/drhAcmResultBoardList.do?menuSeq=6423'} | 회의결과
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7190'} | 공공데이터개방
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7190'} | 이용안내
+A {'href': '/bud/financeinfo/main.do?menuSeq=5163'} | 재정정보공개
+A {'href': 'https://www.daejeon.go.kr/bud/financeinfo/main.do?menuSeq=5163'} | 총괄현황
+A {'href': 'https://www.daejeon.go.kr/bud/financeinfo/budgetOperationStatus.do?menuSeq=5164'} | 자금운용현황
+A {'href': 'https://www.daejeon.go.kr/bud/financeinfo/annualRevenuesStatus.do?menuSeq=5165'} | 세입현황
+A {'href': 'https://www.daejeon.go.kr/bud/financeinfo/budgetExecutionStatus.do?menuSeq=5166'} | 세출현황
+A {'href': 'https://www.daejeon.go.kr/bud/financeinfo/budgetRealmStatus.do?menuSeq=5167'} | 예산분야현황
+A {'href': '/gyeyak/index.do'} | 계약정보공개
+A {'href': '/gyeyak/order/orderList.do?menuFg=A1&cntrtFlag=&upmuGubun=3&menuSeq=5885'} | 발주계획
+A {'href': '/gyeyak/bid/bidInList.do?menuFg=B1&cntrtFlag=&upmuGubun=3&menuSeq=5890'} | 입찰정보
+A {'href': '/gyeyak/cntrt/cstnCntrtList.do?menuFg=C1&cntrtFlag=1&menuSeq=5899'} | 계약정보
+A {'href': '/gyeyak/openMain.do?menuFg=K1&cntrtFlag=1&upmuGubun=&menuSeq=5203'} | 신기술특허OPEN창구
+A {'href': '/gyeyak/order/orderList.do?menuFg=A1&cntrtFlag=&upmuGubun=3&menuSeq=5916'} | 대금지급
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4620'} | 조직정보공개
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4620'} | 대전시 공무원 정원
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6146'} | 대전시 공무원 현원
+A {'href': '/drh/board/boardNormalList.do?boardId=normal_0201&menuSeq=1482'} | 정책실명제
+A {'href': '/drh/depart/board/boardNormalList.do?boardId=ins_0002&menuSeq=1042'} | 감사결과공개
+A {'href': '/drh/citizen/index.do?menuSeq=1439'} | 참여마당
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7417'} | 시정참여
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6373'} | 시장에게 바란다
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6374'} | 대전시소(정책제안 플랫폼)
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6375'} | 대전주민참여예산
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6860'} | 숙의제도
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7417'} | 고향사랑기부제
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6854'} | 일반참여
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6854'} | 공모·설문
+A {'href': '/drh/part/board/boardNormalList.do?boardId=normal_0168&menuSeq=1548'} | 칭찬합시다
+A {'href': '/drh/part/board/boardNormalList.do?boardId=normal_0167&menuSeq=1547'} | 자유게시판
+A {'href': '/drh/board/boardNormalList.do?boardId=normal_0169&menuSeq=1549'} | 시민단체
+A {'href': '/drh/board/boardNormalList.do?boardId=normal_0169&menuSeq=1549'} | 알려드립니다
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1768'} | 단체등록안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1552'} | 기부문화
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1552'} | 기부금대상민간단체 안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5048'} | 기부금품모집안내
+A {'href': '/drh/board/boardNormalList.do?boardId=normal_0173&menuSeq=1553'} | 기부금품모집자료실
+A {'href': '/drh/board/boardNormalList.do?boardId=normal_0174&menuSeq=1554'} | 기부금품모집등록현황
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4184'} | 기부참여안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4858'} | 문자 안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4858'} | 대기오염경보 문자 안내
+A {'href': '/drh/civil_apeal/index.do?menuSeq=1440'} | 전자민원
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4769'} | 대전시에 바란다
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4769'} | 대전시에 바란다(국민신문고)
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4784'} | 나의민원
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1563'} | 민원안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1565'} | 무인민원발급기
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1566'} | 분야별민원안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1567'} | 시청 민원실 안내도
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1563'} | 민원소개·법령
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1771'} | 민원편의시책
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=3453'} | 자격증 재발급
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1464'} | 민원신청/조회
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1571'} | 여권안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1571'} | 여권개요
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1575'} | 여권교부/보관및반납
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6655'} | 원스톱(통합) 민원안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6655'} | 원스톱민원안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4026'} | 2021년3월31일이전내용보기
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5079'} | 민원신고센터
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5079'} | 교통민원
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5067'} | 화물운송불법/불공정
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5252'} | 인권침해 구제신청
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=8055'} | 바가지요금 신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4775'} | 환경신문고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4778'} | 부동산실거래가위반
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4783'} | 중개업소위법부당행위
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1799'} | 예산낭비신고센터
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5756'} | 공무원 비리익명제보
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6638'} | 공직자 비리신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5461'} | 민원부조리 신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4628'} | 자동차관리법 위반행위 신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=4741'} | 안전신문고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6578'} | 불법하도급신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7129'} | 부패공익신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7129'} | 부패·공익신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=3323'} | 복지·보조금 부정신고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1891'} | 규제개혁
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1891'} | 규제개혁이란?
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5089'} | 국무조정실 규제신문고
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=5180'} | 규제정보포털
+A {'href': '/minwon/rgltRptList.do?menuSeq=7987'} | 지방규제신고센터
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6571'} | 규제입증요청
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=1897'} | 등록규제 현황
+A {'href': '/drh/board/boardNormalList.do?boardId=normal_0097&menuSeq=6927'} | 규제혁신 알림/소식
+A {'href': '/drh/administration/board/boardGalleryList.do?boardId=gallery_0020&menuSeq=6928'} | 규제혁신 카드뉴스
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7235'} | 적극행정
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7235'} | 제도소개
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=6444'} | 적극행정 국민추천
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7237'} | 소극행정 신고센터
+A {'href': '/drh/minwonFormList.do?boardId=normal_0200&menuSeq=1466'} | 민원사무편람/서식
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7195'} | 버스전용차로 민원
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7195'} | 버스전용차로 위반 안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7198'} | 의견진술 및 이의신청 안내
+A {'href': '/drh/DrhContentsHtmlView.do?menuSeq=7197'} | 과태료 납부 안내

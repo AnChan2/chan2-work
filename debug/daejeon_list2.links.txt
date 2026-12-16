@@ -1,5 +1,5 @@
 URL: https://www.daejeon.go.kr/drh/drhGosiList.do?menuSeq=1634
-STATUS: 200  LEN: 135099
+STATUS: 200  LEN: 135104
 TITLE: 입찰정보 | 대전광역시청
 
 FORM action=https://search.daejeon.go.kr/RSA/front/Search.jsp method=None fields=['menu', 'qt']
