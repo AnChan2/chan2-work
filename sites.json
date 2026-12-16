@@ -221,7 +221,7 @@
       "id": "gwangju",
       "name": "광주광역시",
       "home": "https://www.gwangju.go.kr",
-      "note": "게시판을 찾지 못함 - 주소 확인 필요",
+      "note": "고시공고 시스템(sido.gwangju.go.kr) 추정 - 전남광주통합특별시 개편 여부 확인 필요",
       "sources": []
     },
     {
@@ -256,77 +256,324 @@
       "id": "ulsan",
       "name": "울산광역시",
       "home": "https://www.ulsan.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "시정소식 > 고시공고 (목록 주소 추정, 기준 글은 아직 확인 못 함)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "/notice/\\d+\\.ulsan"
+        }
+      ],
+      "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A"
     },
     {
       "id": "sejong",
       "name": "세종특별자치시",
       "home": "https://www.sejong.go.kr",
-      "note": "게시판 주소 확인 필요",
+      "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
       "sources": []
     },
     {
       "id": "gyeonggi",
       "name": "경기도",
       "home": "https://www.gg.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "고시·공고 게시판",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "boardView\\.do"
+        }
+      ],
+      "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
+      "seed": [
+        {
+          "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5734호)",
+          "link": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547",
+          "date": "2025-07-04"
+        },
+        {
+          "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5474호)",
+          "link": "https://www.gg.go.kr/bbs/boardView.do?bIdx=167450882&bsIdx=469&menuId=1547",
+          "date": "2025-04-23"
+        },
+        {
+          "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2023-5497호)",
+          "link": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=469&bIdx=76073982&menuId=1547&bcIdx=599",
+          "date": "2023-05-04"
+        }
+      ]
     },
     {
       "id": "gangwon",
       "name": "강원특별자치도",
       "home": "https://www.provin.gangwon.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "도정마당 > 공고/고시 (주소 추정)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://state.gwd.go.kr/portal/bulletin/notification",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "articleSeq=\\d+"
+        }
+      ],
+      "url": "https://state.gwd.go.kr/portal/bulletin/notification",
+      "seed": [
+        {
+          "title": "강원특별자치도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2025-722호)",
+          "link": "https://state.gwd.go.kr/road/announce?articleSeq=263343",
+          "date": "2025-04-25"
+        },
+        {
+          "title": "강원특별자치도 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 고시(제2024-119호)",
+          "link": "https://state.gwd.go.kr/forest/announce?articleSeq=255687",
+          "date": "2024-03-15"
+        }
+      ]
     },
     {
       "id": "chungbuk",
       "name": "충청북도",
       "home": "https://www.chungbuk.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "고시/공고 (분야별 기준이 따로 올라옴)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "selectGosiPblancView\\.do"
+        }
+      ],
+      "url": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422",
+      "seed": [
+        {
+          "id": "cb-2025-573",
+          "title": "도시공원분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준(변경) 공고",
+          "link": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422",
+          "date": "2025-04-09"
+        },
+        {
+          "id": "cb-2025-571",
+          "title": "도시계획 및 도시개발분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준(변경) 공고",
+          "link": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422",
+          "date": "2025-04-09"
+        }
+      ]
     },
     {
       "id": "chungnam",
       "name": "충청남도",
       "home": "https://www.chungnam.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "도 및 산하기관 공고 (목록 주소 추정)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "province/view\\.do"
+        }
+      ],
+      "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
+      "seed": [
+        {
+          "title": "충청남도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(상하수도분야)",
+          "link": "https://www.chungnam.go.kr/cnportal/province/province/view.do?nttId=2143170&menuNo=500487",
+          "date": "2024-09-11"
+        }
+      ]
     },
     {
       "id": "jeonbuk",
       "name": "전북특별자치도",
       "home": "https://www.jeonbuk.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "전북소식 > 공고/고시",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.jeonbuk.go.kr/board/list.jeonbuk?boardId=BBS_0000129&menuCd=DOM_000000102002005000",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "board/view\\.jeonbuk"
+        }
+      ],
+      "url": "https://www.jeonbuk.go.kr/board/list.jeonbuk?boardId=BBS_0000129&menuCd=DOM_000000102002005000",
+      "seed": [
+        {
+          "title": "전북특별자치도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2025-555호)",
+          "link": "https://www.jeonbuk.go.kr/board/view.jeonbuk?boardId=BBS_0000129&menuCd=DOM_000000102002005000&dataSid=603793",
+          "date": "2025-03-19"
+        }
+      ]
     },
     {
       "id": "jeonnam",
       "name": "전라남도",
       "home": "https://www.jeonnam.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "건설교통국 게시판 (전남광주통합특별시(구) 표기 확인 필요)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "boardView\\.do"
+        }
+      ],
+      "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
+      "seed": [
+        {
+          "id": "jn-2025-10-17",
+          "title": "전라남도 건설엔지니어링사업자 사업수행능력 세부평가기준(변경) 공고",
+          "link": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
+          "date": "2025-10-17"
+        }
+      ]
     },
     {
       "id": "gyeongbuk",
       "name": "경상북도",
       "home": "https://www.gb.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "알림마당 > 공고 (목록 주소 추정)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "cmd=2"
+        }
+      ],
+      "url": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1",
+      "seed": [
+        {
+          "title": "경상북도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2024-640호)",
+          "link": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=2&B_NUM=394878801&B_STEP=394878800",
+          "date": "2024-03-21"
+        }
+      ]
     },
     {
       "id": "gyeongnam",
       "name": "경상남도",
       "home": "https://www.gyeongnam.go.kr",
-      "note": "게시판 주소 확인 필요",
-      "sources": []
+      "note": "고시공고 시스템(minwon.gyeongnam.go.kr) - 수집 방법 검토 필요 (2024-05-09 개정 공고 확인)",
+      "sources": [],
+      "seed": [
+        {
+          "title": "경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2024-856호)",
+          "link": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A",
+          "date": "2024-05-09"
+        }
+      ]
     },
     {
       "id": "jeju",
       "name": "제주특별자치도",
       "home": "https://www.jeju.go.kr",
-      "note": "게시판 주소 확인 필요",
+      "note": "고시공고 시스템(sido.jeju.go.kr) - 기준 글 아직 확인 못 함",
       "sources": []
     }
   ]

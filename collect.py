@@ -13,7 +13,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 import feedparser
 import requests
@@ -28,6 +28,21 @@ MAX_ITEMS = 200
 
 def today():
     return datetime.now(KST).strftime("%Y-%m-%d")
+
+
+DROP_PARAMS = {
+    "curpage", "listpage", "page", "pageindex", "pageunit", "startpage", "paging",
+    "orderby", "srchbegindt", "srchenddt", "srchkey", "srchtext", "searchcnd",
+    "searchkrwd", "searchtype", "keyword", "start", "page_no", "currpageno",
+}
+
+
+def clean_link(link):
+    """글을 구분하는 번호는 남기고, 페이지 이동/검색용 파라미터만 지운다."""
+    p = urlsplit(link)
+    q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=False)
+         if k.lower() not in DROP_PARAMS]
+    return urlunsplit((p.scheme, p.netloc, p.path, urlencode(q), ""))
 
 
 def passes(title, src):
@@ -107,7 +122,7 @@ def from_links(src):
     keywords = src.get("keywords", [])
     link_rx = re.compile(src["link_regex"]) if src.get("link_regex") else None
     skip_titles = set(src.get("skip_titles", []))
-    base = url.split("#")[0]
+    base = clean_link(url)
 
     items, seen, js_links, real_links = [], set(), 0, 0
     for a in root.find_all("a", href=True):
@@ -123,7 +138,7 @@ def from_links(src):
             continue
         if not passes(title, src):
             continue
-        link = urljoin(url, href).split("#")[0].split("?")[0]
+        link = clean_link(urljoin(url, href))
         if link_rx and not link_rx.search(link):
             continue
         if link == base or link in seen:
@@ -204,6 +219,14 @@ def run_site(site, prev):
                 "first_seen": today(),
                 # 첫 수집분은 기준본이라 '새 항목'으로 표시하지 않는다.
                 "baseline": not had_prev,
+            }
+
+    for sd in site.get("seed", []):
+        sid = sd.get("id") or sd["link"]
+        if sid not in merged:
+            merged[sid] = {
+                "id": sid, "title": sd["title"], "link": sd["link"],
+                "date": sd.get("date"), "first_seen": today(), "baseline": True,
             }
 
     items = sorted(
