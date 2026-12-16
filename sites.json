@@ -304,7 +304,12 @@
       "sources": [
         {
           "type": "links",
-          "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
+          "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000",
+          "post": {
+            "srchGubun": "",
+            "srchType": "srchSj",
+            "srchWord": "세부평가기준"
+          },
           "keywords": [
             "세부평가기준"
           ],
@@ -317,9 +322,11 @@
             "면접",
             "업무중복도",
             "결과",
-            "수행실적평가서"
+            "수행실적평가서",
+            "용역)",
+            "공사)"
           ],
-          "link_regex": "/notice/\\d+\\.ulsan"
+          "link_regex": "/\\d+\\.ulsan"
         }
       ],
       "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A"

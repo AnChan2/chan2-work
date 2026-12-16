@@ -93,6 +93,26 @@ def get(url, verify=True, tries=3):
     raise last
 
 
+def post(url, data, verify=True, tries=2):
+    """검색 양식을 POST로 보내야 하는 사이트용."""
+    check_host(url)
+    last = None
+    for n in range(tries):
+        try:
+            r = requests.post(url, data=data, headers=HEADERS, timeout=(8, TIMEOUT), verify=verify)
+            r.raise_for_status()
+            if not r.encoding or r.encoding.lower() == "iso-8859-1":
+                r.encoding = r.apparent_encoding
+            return r
+        except requests.RequestException as ex:
+            last = ex
+            mark_if_unreachable(url, ex)
+            if urlsplit(url).netloc in BAD_HOSTS:
+                break
+            time.sleep(2 * (n + 1))
+    raise last
+
+
 def from_feed(src):
     items, errors = [], []
     for url in src["urls"]:
@@ -134,7 +154,10 @@ def row_date(a):
 
 def from_links(src):
     url = src["url"]
-    r = get(url, src.get("verify", True))
+    if src.get("post"):
+        r = post(url, src["post"], src.get("verify", True))
+    else:
+        r = get(url, src.get("verify", True))
     soup = BeautifulSoup(r.text, "html.parser")
     root = soup.select_one(src["container"]) if src.get("container") else None
     root = root or soup

@@ -16,27 +16,23 @@
     "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A"
   },
   {
-    "name": "gg_board",
-    "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547"
-  },
-  {
-    "name": "gg_s1",
-    "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547&searchKey=title&searchVal=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80"
-  },
-  {
-    "name": "gg_s2",
-    "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547&searchKey=1&searchWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80"
-  },
-  {
-    "name": "gg_s3",
-    "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547&searchCondition=title&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80"
-  },
-  {
     "name": "daejeon_list2",
     "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?menuSeq=1634"
   },
   {
     "name": "ulsan_home",
     "url": "https://www.ulsan.go.kr/u/rep/main.ulsan"
+  },
+  {
+    "name": "merged_gosi",
+    "url": "https://www.jeonnam-gwangju.go.kr/contentsView.do?pageId=jngj24"
+  },
+  {
+    "name": "daejeon_home",
+    "url": "https://www.daejeon.go.kr/index.do"
+  },
+  {
+    "name": "daejeon_sitemap",
+    "url": "https://www.daejeon.go.kr/drh/DrhSiteMapView.do?menuSeq=2188"
   }
 ]
