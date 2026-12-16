@@ -1,5 +1,5 @@
 URL: https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A
-STATUS: 200  LEN: 153875
+STATUS: 200  LEN: 153885
 TITLE: 울산광역시 대표누리집 > 시정소식 > 고시공고(입법예고 포함)
 
 FORM action=https://www.ulsan.go.kr/search/front/Search.jsp method=post fields=['qt']
@@ -22,7 +22,7 @@ A {'href': '/u/japanese/'} | Japanese
 A {'href': '/u/chinese/'} | Chinese
 A {'href': '/u/rep/'} | 울산광역시
 A {'href': 'https://www.ulsan.go.kr/iChat', 'onclick': "window.open(this.href,'_blank','width=500,height=800,resizable=0,scrollbars=1');return false;"} | 
-A {'href': 'http://www.weather.go.kr/weather/main.jsp'} | 9.2 ℃ 울산시 미세먼지( 좋음 ) 초미세먼지( 좋음 ) 방사능수치( 111( nSv/h) )
+A {'href': 'http://www.weather.go.kr/weather/main.jsp'} | 9.1 ℃ 울산시 미세먼지( 좋음 ) 초미세먼지( 좋음 ) 방사능수치( 111( nSv/h) )
 A {'href': '/u/rep/contents.ulsan?mId=001005008009000000'} | 사이트맵
 A {'href': '#menuOpen'} | 메뉴보기
 A {'href': '#'} | 민 원

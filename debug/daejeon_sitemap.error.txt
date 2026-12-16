@@ -1,2 +1,2 @@
 https://www.daejeon.go.kr/drh/DrhSiteMapView.do?menuSeq=2188
-('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+404 Client Error: Not Found for url: https://www.daejeon.go.kr/drh/DrhSiteMapView.do?menuSeq=2188
