@@ -264,6 +264,40 @@ def run_site(site, prev):
     }
 
 
+def inspect_pages():
+    """inspect.json 에 적힌 주소의 화면 구조를 debug/ 폴더에 저장한다(수집 방법을 찾을 때만 사용)."""
+    path = ROOT / "inspect.json"
+    if not path.exists():
+        return
+    out_dir = ROOT / "debug"
+    out_dir.mkdir(exist_ok=True)
+    for item in json.loads(path.read_text(encoding="utf-8")):
+        name, url = item["name"], item["url"]
+        for old in out_dir.glob(f"{name}.*"):
+            old.unlink()
+        try:
+            r = get(url, item.get("verify", True), tries=2)
+        except Exception as ex:
+            (out_dir / f"{name}.error.txt").write_text(f"{url}\n{ex}\n", encoding="utf-8")
+            print(f"[inspect] {name} 실패: {ex}")
+            continue
+        html = r.text
+        (out_dir / f"{name}.html").write_text(html[:400_000], encoding="utf-8")
+        soup = BeautifulSoup(html, "html.parser")
+        lines = [f"URL: {r.url}", f"STATUS: {r.status_code}  LEN: {len(html)}",
+                 f"TITLE: {soup.title.get_text(strip=True) if soup.title else ''}", ""]
+        for f in soup.find_all("form")[:6]:
+            names = [i.get("name") for i in f.find_all(["input", "select"]) if i.get("name")]
+            lines.append(f"FORM action={f.get('action')} method={f.get('method')} fields={names}")
+        lines.append("")
+        for a in soup.find_all("a")[:150]:
+            txt = " ".join(a.get_text(" ", strip=True).split())[:80]
+            attrs = {k: v for k, v in a.attrs.items() if k in ("href", "onclick", "data-id", "data-sno")}
+            lines.append(f"A {attrs} | {txt}")
+        (out_dir / f"{name}.links.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"[inspect] {name} 저장 ({len(html)}자)")
+
+
 def main():
     config = json.loads((ROOT / "sites.json").read_text(encoding="utf-8"))
     data_path = ROOT / "data.json"
@@ -298,6 +332,8 @@ def main():
     data_path.write_text(
         json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    (ROOT / "debug").mkdir(exist_ok=True)
+    inspect_pages()
     return 0
 
 

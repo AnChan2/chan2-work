@@ -1,0 +1,42 @@
+[
+  {
+    "name": "daegu_detail",
+    "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=24408&gosiGbn=A"
+  },
+  {
+    "name": "daegu_list",
+    "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+  },
+  {
+    "name": "gwangju_detail",
+    "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=34613&gosiGbn=A"
+  },
+  {
+    "name": "gwangju_list",
+    "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+  },
+  {
+    "name": "gyeongnam_detail",
+    "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A"
+  },
+  {
+    "name": "gyeongnam_list",
+    "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+  },
+  {
+    "name": "jeju_detail",
+    "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=37329&gosiGbn=A"
+  },
+  {
+    "name": "jeju_list",
+    "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+  },
+  {
+    "name": "gwangju_home",
+    "url": "https://www.gwangju.go.kr"
+  },
+  {
+    "name": "sejong_home",
+    "url": "https://www.sejong.go.kr"
+  }
+]
