@@ -76,6 +76,15 @@
   ul.items time { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
   ul.items a { color: var(--ink); text-decoration: none; }
   ul.items a:hover { color: var(--accent); text-decoration: underline; }
+  .kids { margin: 12px 0 0; padding-top: 10px; border-top: 1px dashed var(--line); }
+  .kids h4 { margin: 0 0 6px; font-size: .88rem; color: var(--muted); font-weight: 600; }
+  .kids .grid { display: flex; flex-wrap: wrap; gap: 6px; }
+  .kid { border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; font-size: .85rem; background: #fff; }
+  .kid.has { border-color: var(--ok); }
+  .kid details > summary { cursor: pointer; list-style: none; }
+  .kid details > summary::-webkit-details-marker { display: none; }
+  .kid ul.items { margin-top: 6px; min-width: 18em; }
+  .kid.pend { color: var(--idle); }
   .errs { margin: 10px 0 0; padding: 8px 10px; background: #fef3f2; color: var(--err); font-size: .8rem; border-radius: 4px; word-break: break-all; }
   .empty-msg, .load-err { color: var(--muted); padding: 24px 0; }
   @media (max-width: 600px) {
@@ -121,7 +130,7 @@ let DATA = null;
 function render() {
   const onlyNew = $("#onlyNew").checked;
   const hidePending = $("#hidePending").checked;
-  let sites = DATA.sites.map(s => ({ ...s, newItems: s.items.filter(isNew) }));
+  let sites = DATA.sites.map(s => ({ ...s, newItems: [...s.items, ...(s.children || []).flatMap(k => k.items || [])].filter(isNew) }));
 
   const totalNew = sites.reduce((n, s) => n + s.newItems.length, 0);
   const active = sites.filter(s => s.status !== "pending").length;
@@ -150,6 +159,18 @@ function render() {
         <time>${esc(i.date || i.first_seen || "")}</time>
         <span>${isNew(i) ? '<span class="chip new">새</span> ' : ""}<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></span>
       </li>`).join("");
+    const kids = s.children || [];
+    const kidsHtml = kids.length ? `
+      <div class="kids">
+        <h4>시·군·구 ${kids.length}곳 · 수집 중 ${kids.filter(k => k.status !== "pending").length}곳</h4>
+        <div class="grid">${kids.map(k => {
+          if (k.status === "pending" || !k.items.length) {
+            return `<span class="kid pend" title="${esc(STATUS[k.status] || k.status)}">${esc(k.name)}</span>`;
+          }
+          return `<span class="kid has"><details><summary>${esc(k.name)} · ${k.items.length}건</summary><ul class="items">${k.items.map(i => `
+            <li><time>${esc(i.date || "")}</time><span>${isNew(i) ? '<span class="chip new">새</span> ' : ""}<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></span></li>`).join("")}</ul></details></span>`;
+        }).join("")}</div>
+      </div>` : "";
     const errs = s.errors.length
       ? `<div class="errs">${s.errors.map(esc).join("<br>")}</div>` : "";
     return `
@@ -163,6 +184,7 @@ function render() {
           <p class="meta">확인 ${esc(fmt(s.checked_at))} · <a href="${esc(s.url)}" target="_blank" rel="noopener">원본 페이지</a> · 항목 ${s.items.length}개</p>
           ${rows ? `<ul class="items">${rows}</ul>` : ""}
           ${errs}
+          ${kidsHtml}
         </div>
       </details>`;
   }).join("");

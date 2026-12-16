@@ -437,6 +437,24 @@ def inspect_pages():
         print(f"[inspect] {name} 저장 ({len(html)}자)")
 
 
+def run_children(site, prev):
+    """시·군·구. 수집 주소(sources)가 있는 곳만 수집하고, 나머지는 '수집 준비 중'으로 둔다."""
+    prev_kids = {k["id"]: k for k in (prev or {}).get("children", [])}
+    out = []
+    for n, kid in enumerate(site.get("children", [])):
+        name = kid["name"]
+        cid = kid.get("id") or f"{site['id']}-{n + 1:02d}"
+        if kid.get("sources"):
+            conf = {"home": "", "url": kid["sources"][0]["url"], **kid, "id": cid, "name": f"{site['name']} {name}"}
+            r = run_site(conf, prev_kids.get(cid))
+            r["name"] = name
+        else:
+            r = {"id": cid, "name": name, "status": "pending", "items": [], "errors": [],
+                 "note": kid.get("note", ""), "url": kid.get("url", "")}
+        out.append(r)
+    return out
+
+
 def main():
     config = json.loads((ROOT / "sites.json").read_text(encoding="utf-8"))
     data_path = ROOT / "data.json"
@@ -459,6 +477,7 @@ def main():
     sites = []
     for site in config["sites"]:
         result = run_site(site, prev_by_id.get(site["id"]))
+        result["children"] = run_children(site, prev_by_id.get(site["id"]))
         sites.append(result)
         print(f"[{result['status']:>7}] {result['name']} 항목 {len(result['items'])}개")
         for err in result["errors"]:
