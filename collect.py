@@ -33,7 +33,7 @@ def today():
 DROP_PARAMS = {
     "curpage", "listpage", "page", "pageindex", "pageunit", "startpage", "paging",
     "orderby", "srchbegindt", "srchenddt", "srchkey", "srchtext", "searchcnd",
-    "searchkrwd", "searchtype", "keyword", "title", "conifmstdt", "conifmenddt", "start", "page_no", "currpageno",
+    "searchkrwd", "searchtype", "keyword", "article.offset", "articlelimit", "title", "conifmstdt", "conifmenddt", "start", "page_no", "currpageno",
 }
 
 
@@ -413,7 +413,7 @@ def inspect_pages():
     for item in json.loads(path.read_text(encoding="utf-8")):
         name, url = item["name"], item["url"]
         try:
-            r = get(url, item.get("verify", True), tries=2)
+            r = post(url, item["post"], item.get("verify", True)) if item.get("post") else get(url, item.get("verify", True), tries=2)
         except Exception as ex:
             (out_dir / f"{name}.error.txt").write_text(f"{url}\n{ex}\n", encoding="utf-8")
             print(f"[inspect] {name} 실패: {ex}")

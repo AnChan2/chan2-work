@@ -1381,8 +1381,31 @@
    "group": "공사·공기업",
    "home": "https://www.gh.or.kr",
    "url": "https://www.gh.or.kr/gh/notice.do",
-   "note": "공지사항 게시판 (확인 중)",
-   "sources": []
+   "note": "공지사항 게시판 제목 검색",
+   "sources": [
+    {
+     "type": "links",
+     "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5",
+     "keywords": [
+      "평가기준",
+      "평가지침",
+      "세부기준"
+     ],
+     "require": [
+      "사업수행능력"
+     ],
+     "exclude": [
+      "(안)",
+      "의견수렴",
+      "면접",
+      "업무중복도",
+      "결과",
+      "평가위원",
+      "수행실적평가서"
+     ],
+     "link_regex": "mode=view"
+    }
+   ]
   },
   {
    "id": "org-sh",
