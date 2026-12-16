@@ -1,2 +1,0 @@
-https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634
-HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Max retries exceeded with url: /drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.daejeon.go.kr', port=443) at 0x7b2f7447ce60>, 'Connection to www.daejeon.go.kr timed out. (connect timeout=25)'))

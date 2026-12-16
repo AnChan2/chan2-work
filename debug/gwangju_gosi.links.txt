@@ -1,0 +1,158 @@
+URL: https://www.gwangju.go.kr/contentsView.do?pageId=www791
+STATUS: 200  LEN: 105185
+TITLE: (구)고시공고 | 전남광주통합특별시(구)광주광역시
+
+FORM action=https://search.gwangju.go.kr/search/front/Search.jsp method=post fields=['qt']
+FORM action=https://search.gwangju.go.kr/search/front/Search.jsp method=post fields=['qt']
+FORM action=None method=None fields=['stsfdgPageId', 'evlScore', 'evlScore', 'evlScore', 'evlScore', 'evlScore', 'stsfdgCn', 'stsfdgSubmit']
+
+A {'href': '#content_wrap'} | 본문 바로가기
+A {'href': 'http://120.jeonnam-gwangju.go.kr/'} | 
+A {'href': 'https://council.jeonnam-gwangju.go.kr/'} | 
+A {'href': 'javascript:void(0)'} | 패밀리사이트
+A {'href': 'https://www.jeonnam-gwangju.go.kr/mayor/'} | 열린시장실
+A {'href': 'https://tour.gwangju.go.kr/'} | 문화관광
+A {'href': '/child/'} | 어린이시청
+A {'href': 'https://news.jeonnam-gwangju.go.kr/'} | 모두의전남광주
+A {'href': 'https://welfare.jeonnam-gwangju.go.kr/'} | 전남광주 복지플랫폼
+A {'href': '#'} | 
+A {'href': '#none'} | 전체삭제
+A {'href': '#none'} | 전체삭제
+A {'href': '#none'} | 
+A {'href': '/login.do?pageId=www824'} | 로그인
+A {'href': '/join.do?pageId=www816'} | 회원가입
+A {'href': 'javascript:void(0)'} | Language
+A {'href': '/eng/'} | ENGLISH
+A {'href': '/chn/'} | 中國語
+A {'href': '/jpn/'} | 日本語
+A {'href': '/main.do'} | 
+A {'href': '#'} | 모바일메뉴 열기
+A {'href': '/login.do?pageId=www824'} | 로그인
+A {'href': '/join.do?pageId=www816'} | 회원가입
+A {'href': '#'} | Language
+A {'href': '/eng/'} | ENGLISH
+A {'href': '/chn/'} | 中國語
+A {'href': '/jpn/'} | 日本語
+A {'href': '#'} | 구글번역
+A {'href': '/contentsView.do?pageId=www1073'} | 소통ㆍ참여
+A {'href': '/contentsView.do?pageId=www1073'} | 광주·전남 행정통합 의견수렴
+A {'href': '/contentsView.do?pageId=www1073'} | 행정통합 Q&A
+A {'href': '/boardList.do?boardId=BD_0000000267&pageId=www1071'} | 통합자료실
+A {'href': '/boardList.do?boardId=BD_0000000266&pageId=www1072'} | 질의답변
+A {'href': '/boardList.do?boardId=BD_0000000269&pageId=www1074'} | 일일 브리핑
+A {'href': '/boardList.do?boardId=BD_0000000006&pageId=www10'} | 참여광장
+A {'href': '/boardList.do?boardId=BD_0000000006&pageId=www10'} | 시민의 소리
+A {'href': 'https://gwangjuon.gwangju.go.kr/boardList.do?boardId=BO_0002&pageId=gwangjuon87'} | 칭찬합니다(광주온)
+A {'href': 'http://gwangju.work.go.kr/'} | 구인구직참여
+A {'href': '/contentsView.do?pageId=www828'} | 적극행정
+A {'href': '/boardList.do?boardId=BD_0000001958&pageId=www957'} | 주민자치
+A {'href': '/contentsView.do?pageId=www1045'} | 고향사랑기부제
+A {'href': 'https://baroeungdap.gwangju.go.kr/contentsView.do?menuId=baroeungda0301010000'} | 시민제안정책포럼
+A {'href': 'https://gwangjuon.gwangju.go.kr/'} | 광주온(ON)
+A {'href': '/contentsView.do?pageId=www847'} | 온라인예약신청
+A {'href': '/reserve/'} | 바로예약
+A {'href': '/contentsView.do?pageId=www847'} | 공용차량신청
+A {'href': '/boardList.do?boardId=BD_0000000010&pageId=www843'} | 민간단체정보
+A {'href': '/boardList.do?boardId=BD_0000000010&pageId=www843'} | 공지사항
+A {'href': '/boardList.do?boardId=BD_0000000664&pageId=www845'} | 비영리법인등록현황
+A {'href': '/boardList.do?boardId=BD_0000000665&pageId=www844'} | 비영리민간단체등록및지원
+A {'href': '/boardList.do?boardId=BD_0000000017&pageId=www846'} | 시민사회단체편람
+A {'href': 'https://www.gwangju.go.kr/child/'} | 어린이시청
+A {'href': '/boardList.do?boardId=BD_0000000022&pageId=www788'} | 시정소식
+A {'href': '/boardList.do?boardId=BD_0000000022&pageId=www788'} | 공지사항
+A {'href': '/boardList.do?boardId=BD_0000000027&pageId=www789'} | 보도자료
+A {'href': '/boardList.do?boardId=BD_0000000029&pageId=www790'} | 언론보도_사실은 이렇습니다
+A {'href': '/contentsView.do?pageId=www791'} | (구)고시공고
+A {'href': '/boardList.do?boardId=BD_0000000025&pageId=www806'} | 시험인사정보
+A {'href': '/boardList.do?boardId=BD_0000000025&pageId=www806'} | 우리시공무원
+A {'href': '/boardList.do?boardId=BD_0000000089&pageId=www807'} | 우리시공무직
+A {'href': '/boardList.do?boardId=BD_0000000125&pageId=www1031'} | 우리시청원경찰
+A {'href': '/boardList.do?boardId=BD_0000000090&pageId=www808'} | 우리시산하기관
+A {'href': 'https://baroeungdap.gwangju.go.kr/contentsView.do?menuId=baroeungda0210101000'} | 시험관련문의
+A {'href': '/boardList.do?boardId=BD_0000000474&pageId=www810'} | 기타시험
+A {'href': '/boardList.do?boardId=BD_0000000096&pageId=www814'} | 인사정보
+A {'href': 'http://gyeyak.gwangju.go.kr/'} | 입찰소식
+A {'href': '/boardList.do?boardId=GR_0302000000&pageId=www802'} | 기타소식
+A {'href': '/boardList.do?boardId=GR_0302000000&pageId=www802'} | 카드뉴스
+A {'href': 'https://news.jeonnam-gwangju.go.kr/gallery.es?mid=a50503000000&bid=0003'} | (구)전자공보
+A {'href': '/contentsView.do?pageId=www1075'} | 열린게양대
+A {'href': '/boardList.do?boardId=BD_0000000087&pageId=www868&searchCtgry=2'} | 주요업무계획
+A {'href': '/boardList.do?boardId=BD_0000000446&pageId=www888&searchCtgry=3'} | 실국소식
+A {'href': '/boardList.do?boardId=BD_0305190100&pageId=www931&searchCtgry=1'} | 직속기관/사업소소식
+A {'href': '/contentsView.do?pageId=www1018'} | 광주 시민대상·명예의 전당
+A {'href': '/contentsView.do?pageId=www1018'} | 광주광역시 시민대상 시상
+A {'href': '/boardList.do?boardId=BD_0000000447&pageId=www1019'} | 역대 수상자 현황
+A {'href': '/boardList.do?boardId=BD_0000000071&pageId=www1061&searchCtgry=41'} | 시민대상 수상자
+A {'href': '/contentsView.do?pageId=www1062'} | 명예의 전당 헌액대상자
+A {'href': '/boardList.do?boardId=BD_OPEN01&pageId=www105'} | 정보공개
+A {'href': '/boardList.do?boardId=BD_OPEN01&pageId=www105'} | 행정정보공개
+A {'href': '/boardList.do?boardId=BD_OPEN01&pageId=www105'} | 정보공개청구현황
+A {'href': '/finance/'} | 예산·재정정보
+A {'href': '/openList.do?pageId=www94'} | 사전정보공표목록
+A {'href': '/openList.do?pageId=www111'} | 사전정보공표목록
+A {'href': '/openHotlist.do?pageId=www112'} | 즐겨찾는사전정보
+A {'href': '/contentsView.do?pageId=www113'} | 원문정보공개
+A {'href': '/contentsView.do?pageId=www113'} | 원문정보공개안내
+A {'href': '/contentsView.do?pageId=www115'} | 원문정보목록
+A {'href': '/contentsView.do?pageId=www117'} | 정책이력제
+A {'href': '/contentsView.do?pageId=www117'} | 정책이력제안내
+A {'href': '/contentsView.do?pageId=www1051'} | 국민신청실명제
+A {'href': '/contentsView.do?pageId=www1066'} | 중점관리대상사업
+A {'href': '/contentsView.do?pageId=www996'} | 공공데이터개방
+A {'href': '/contentsView.do?pageId=www996'} | 공공데이터 개방안내
+A {'href': '/openData.do?pageId=www997'} | 공공데이터 수요조사
+A {'href': '/contentsView.do?pageId=www1053&qustnrCtgry=DATA'} | 공공데이터 설문조사
+A {'href': '', 'onclick': "NetFunnel_Action({action_id:'act_1'},'/contentsView.do?pageId=www1014');return false"} | 복합쇼핑몰사업계획서 사업자제출
+A {'href': '/contentsView.do?pageId=www1021'} | 전방·일신방직 부지 국제지명 설계공모 결과
+A {'href': '/boardList.do?boardId=BD_0000011258&pageId=www1055'} | 광천터미널 복합화사업계획서 사업자 제출
+A {'href': 'https://bigdata.jeonnam-gwangju.go.kr'} | 빅데이터 통합플랫폼
+A {'href': 'https://gis.jeonnam-gwangju.go.kr/'} | 스마트도시분석포털
+A {'href': '/public/boardList.do?boardId=BD_0000000081&pageId=public145'} | 감사결과공개
+A {'href': 'https://gyeyak.jeonnam-gwangju.go.kr'} | 계약정보공개
+A {'href': '/boardList.do?boardId=BD_0000000252&pageId=www101'} | 업무추진비
+A {'href': '/boardList.do?boardId=BD_0000001253&pageId=www1020'} | 업무제휴 · 협약
+A {'href': '/contentsView.do?pageId=www1000'} | 조직정보
+A {'href': '/contentsView.do?pageId=www1000'} | 공무원 정원
+A {'href': '/contentsView.do?pageId=www1001'} | 과장급 이상 상위직 비율
+A {'href': '/contentsView.do?pageId=www1002'} | 공무원 1인당 주민 수
+A {'href': '/contentsView.do?pageId=www1003'} | 현장공무원 비율
+A {'href': '/contentsView.do?pageId=www1004'} | 재정규모 대비 인건비 운영 비율
+A {'href': '/contentsView.do?pageId=www1059'} | 실국본부 설치 수
+A {'href': '/boardList.do?boardId=BD_0507000000&pageId=www134'} | 광주소개
+A {'href': '/boardList.do?boardId=BD_0507000000&pageId=www134'} | 홍보영상
+A {'href': '/boardList.do?boardId=BD_0801020000&pageId=www180'} | 광주통계
+A {'href': '/boardList.do?boardId=BD_0801020000&pageId=www180'} | 통계연보
+A {'href': '/boardList.do?boardId=BD_0801080100&pageId=www192'} | 인구통계
+A {'href': '/contentsView.do?pageId=www196'} | 경제통계
+A {'href': '/boardList.do?boardId=BD_0000070105&pageId=www186'} | 광주사회조사
+A {'href': '/boardList.do?boardId=BD_0000070107&pageId=www190'} | 지역통계
+A {'href': '/contentsView.do?pageId=www203'} | 통계조사
+A {'href': '/boardList.do?boardId=BD_0000070500&pageId=www207'} | 시정백서
+A {'href': '/boardList.do?boardId=BD_0000070501&pageId=www984'} | 주요수상내역
+A {'href': '/contentsView.do?pageId=www212'} | 광주의역사
+A {'href': '/contentsView.do?pageId=www212'} | 역대시장
+A {'href': '/contentsView.do?pageId=www214'} | 광주의유래와연혁
+A {'href': '/boardList.do?boardId=BD_0505040000&pageId=www215'} | 향토자료
+A {'href': '/contentsView.do?pageId=www235'} | 세계속의광주
+A {'href': '/contentsView.do?pageId=www245'} | 문화수도광주
+A {'href': '/contentsView.do?pageId=www994'} | ebook
+A {'href': 'https://www.gwangju.go.kr/gjarchive/'} | 시청각자료실
+A {'href': '/traffic/'} | 분야별정보
+A {'href': '/traffic/'} | 교통
+A {'href': '/build/'} | 도시·건설
+A {'href': '/economy/'} | 산업·경제
+A {'href': '/welfare/'} | 복지·건강
+A {'href': '/safe/'} | 재난·안전
+A {'href': '/finance/'} | 재정·세정
+A {'href': '/public/'} | 행정·감사·기타
+A {'href': '/envi/'} | 환경
+A {'href': '/agri/'} | 농업·도시농업
+A {'href': '/518/'} | 5·18
+A {'href': '/gjhr/'} | 인권
+A {'href': '/culture/'} | 문화·체육·관광
+A {'href': '/mogef/'} | 여성·가족·교육·청년
+A {'href': '/airforce/'} | 군공항이전사업
+A {'href': '#'} | 나만의 메뉴
+A {'href': '/main.do'} | 
+A {'href': '/contentsView.do?pageId=www1073'} | 소통ㆍ참여
+A {'href': '/contentsView.do?pageId=www1073'} | 광주·전남 행정통합 의견수렴

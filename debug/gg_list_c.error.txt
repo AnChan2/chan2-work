@@ -1,2 +1,2 @@
 https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547&page=1
-HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /bbs/boardList.do?bsIdx=469&menuId=1547&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7b2f73f96750>, 'Connection to www.gg.go.kr timed out. (connect timeout=25)'))
+404 Client Error: 404 for url: https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547&page=1

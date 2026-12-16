@@ -1,2 +1,0 @@
-https://www.jeonnam-gwangju.go.kr
-HTTPSConnectionPool(host='www.jeonnam-gwangju.go.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jeonnam-gwangju.go.kr', port=443) at 0x7b2f73fb4c80>, 'Connection to www.jeonnam-gwangju.go.kr timed out. (connect timeout=25)'))

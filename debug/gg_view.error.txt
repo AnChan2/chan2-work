@@ -1,2 +1,0 @@
-https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547
-HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7b2f7447daf0>, 'Connection to www.gg.go.kr timed out. (connect timeout=25)'))
