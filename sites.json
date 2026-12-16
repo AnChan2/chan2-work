@@ -153,7 +153,8 @@
     {
      "name": "강동구"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "busan",
@@ -231,7 +232,8 @@
     {
      "name": "기장군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "daegu",
@@ -289,7 +291,8 @@
     {
      "name": "군위군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "incheon",
@@ -425,7 +428,8 @@
     {
      "name": "옹진군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "gwangju",
@@ -450,7 +454,8 @@
     {
      "name": "광산구"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "daejeon",
@@ -497,7 +502,8 @@
     {
      "name": "대덕구"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "ulsan",
@@ -551,7 +557,8 @@
     {
      "name": "울주군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "sejong",
@@ -559,7 +566,8 @@
    "home": "https://www.sejong.go.kr",
    "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
    "sources": [],
-   "children": []
+   "children": [],
+   "group": "광역지자체"
   },
   {
    "id": "gyeonggi",
@@ -699,7 +707,8 @@
     {
      "name": "양평군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "gangwon",
@@ -795,7 +804,8 @@
     {
      "name": "양양군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "chungbuk",
@@ -872,7 +882,8 @@
     {
      "name": "단양군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "chungnam",
@@ -954,7 +965,8 @@
     {
      "name": "태안군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "jeonbuk",
@@ -1033,7 +1045,8 @@
     {
      "name": "부안군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "jeonnam",
@@ -1109,7 +1122,8 @@
     {
      "name": "신안군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "gyeongbuk",
@@ -1212,7 +1226,8 @@
     {
      "name": "울릉군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "gyeongnam",
@@ -1307,7 +1322,8 @@
     {
      "name": "합천군"
     }
-   ]
+   ],
+   "group": "광역지자체"
   },
   {
    "id": "jeju",
@@ -1347,7 +1363,143 @@
     {
      "name": "서귀포시"
     }
-   ]
+   ],
+   "group": "광역지자체"
+  },
+  {
+   "id": "org-lh",
+   "name": "한국토지주택공사(LH)",
+   "group": "공사·공기업",
+   "home": "https://www.lh.or.kr",
+   "url": "https://www.lh.or.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-gh",
+   "name": "경기주택도시공사(GH)",
+   "group": "공사·공기업",
+   "home": "https://www.gh.or.kr",
+   "url": "https://www.gh.or.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-sh",
+   "name": "서울주택도시공사(SH)",
+   "group": "공사·공기업",
+   "home": "https://www.i-sh.co.kr",
+   "url": "https://www.i-sh.co.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-ih",
+   "name": "인천도시공사(iH)",
+   "group": "공사·공기업",
+   "home": "https://www.ih.co.kr",
+   "url": "https://www.ih.co.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-bmc",
+   "name": "부산도시공사",
+   "group": "공사·공기업",
+   "home": "",
+   "url": "",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-duco",
+   "name": "대구도시개발공사",
+   "group": "공사·공기업",
+   "home": "",
+   "url": "",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-gjud",
+   "name": "광주도시공사",
+   "group": "공사·공기업",
+   "home": "",
+   "url": "",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-djdsc",
+   "name": "대전도시공사",
+   "group": "공사·공기업",
+   "home": "",
+   "url": "",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-ucorp",
+   "name": "울산도시공사",
+   "group": "공사·공기업",
+   "home": "",
+   "url": "",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-ex",
+   "name": "한국도로공사",
+   "group": "공사·공기업",
+   "home": "https://www.ex.co.kr",
+   "url": "https://www.ex.co.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-kwater",
+   "name": "한국수자원공사",
+   "group": "공사·공기업",
+   "home": "https://www.kwater.or.kr",
+   "url": "https://www.kwater.or.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-kr",
+   "name": "국가철도공단",
+   "group": "공사·공기업",
+   "home": "https://www.kr.or.kr",
+   "url": "https://www.kr.or.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-korail",
+   "name": "한국철도공사",
+   "group": "공사·공기업",
+   "home": "https://www.korail.com",
+   "url": "https://www.korail.com",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-ekr",
+   "name": "한국농어촌공사",
+   "group": "공사·공기업",
+   "home": "https://www.ekr.or.kr",
+   "url": "https://www.ekr.or.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
+  },
+  {
+   "id": "org-keco",
+   "name": "한국환경공단",
+   "group": "공사·공기업",
+   "home": "https://www.keco.or.kr",
+   "url": "https://www.keco.or.kr",
+   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "sources": []
   }
  ]
 }

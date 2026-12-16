@@ -477,6 +477,7 @@ def main():
     sites = []
     for site in config["sites"]:
         result = run_site(site, prev_by_id.get(site["id"]))
+        result["group"] = site.get("group", "광역지자체")
         result["children"] = run_children(site, prev_by_id.get(site["id"]))
         sites.append(result)
         print(f"[{result['status']:>7}] {result['name']} 항목 {len(result['items'])}개")
