@@ -255,7 +255,7 @@
       "sources": [
         {
           "type": "links",
-          "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
           "keywords": [
             "세부평가기준"
           ],
