@@ -60,7 +60,7 @@
     white-space: nowrap;
   }
   .chip.ok { color: var(--ok); }
-  .chip.partial, .chip.empty { color: var(--warn); }
+  .chip.partial, .chip.empty, .chip.stale { color: var(--warn); }
   .chip.error { color: var(--err); }
   .chip.pending { color: var(--idle); }
   .chip.new { color: var(--new); background: var(--new-bg); border-color: var(--new); font-weight: 650; }
@@ -103,7 +103,7 @@
 const NEW_DAYS = 14;
 const STATUS = {
   ok: "정상", partial: "일부 실패", empty: "항목 없음",
-  error: "수집 실패", pending: "수집 준비 중"
+  error: "수집 실패", stale: "접속 실패(이전 결과)", pending: "수집 준비 중"
 };
 
 const $ = (s) => document.querySelector(s);

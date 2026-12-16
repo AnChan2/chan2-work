@@ -57,20 +57,39 @@ def passes(title, src):
     return True
 
 
-def get(url, verify=True, tries=4):
+BAD_HOSTS = set()  # 이번 실행에서 접속이 안 된 사이트(같은 사이트를 계속 두드리지 않는다)
+
+
+def check_host(url):
+    host = urlsplit(url).netloc
+    if host in BAD_HOSTS:
+        raise requests.ConnectionError(f"{host} 접속 불가(이번 실행에서 이미 실패)")
+    return host
+
+
+def mark_if_unreachable(url, ex):
+    if isinstance(ex, (requests.ConnectTimeout, requests.ConnectionError)):
+        BAD_HOSTS.add(urlsplit(url).netloc)
+
+
+def get(url, verify=True, tries=3):
     """접속이 끊기거나 느린 사이트가 있어서 몇 번 다시 시도한다."""
+    check_host(url)
     last = None
     for n in range(tries):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=TIMEOUT, verify=verify)
+            r = requests.get(url, headers=HEADERS, timeout=(8, TIMEOUT), verify=verify)
             r.raise_for_status()
             if not r.encoding or r.encoding.lower() == "iso-8859-1":
                 r.encoding = r.apparent_encoding
             return r
         except requests.RequestException as ex:
             last = ex
+            mark_if_unreachable(url, ex)
+            if urlsplit(url).netloc in BAD_HOSTS:
+                break
             if n < tries - 1:
-                time.sleep(3 * (n + 1))
+                time.sleep(2 * (n + 1))
     raise last
 
 
@@ -184,16 +203,20 @@ def from_citynet(src):
     verify = src.get("verify", True)
 
     def fetch(method, url, **kw):
+        check_host(url)
         last = None
-        for n in range(3):
+        for n in range(2):
             try:
-                r = sess.request(method, url, timeout=TIMEOUT, verify=verify, **kw)
+                r = sess.request(method, url, timeout=(8, TIMEOUT), verify=verify, **kw)
                 r.raise_for_status()
                 r.encoding = r.apparent_encoding or "euc-kr"
                 return r
             except requests.RequestException as ex:
                 last = ex
-                time.sleep(3 * (n + 1))
+                mark_if_unreachable(url, ex)
+                if urlsplit(url).netloc in BAD_HOSTS:
+                    break
+                time.sleep(2 * (n + 1))
         raise last
 
     first = fetch("GET", base)
@@ -331,7 +354,7 @@ def run_site(site, prev):
     if not site.get("sources"):
         status = "pending"
     elif errors and ok_sources == 0:
-        status = "error"
+        status = "stale" if (prev or {}).get("last_success") else "error"
     elif errors:
         status = "partial"
     elif not items:
@@ -366,14 +389,14 @@ def inspect_pages():
     out_dir.mkdir(exist_ok=True)
     for item in json.loads(path.read_text(encoding="utf-8")):
         name, url = item["name"], item["url"]
-        for old in out_dir.glob(f"{name}.*"):
-            old.unlink()
         try:
             r = get(url, item.get("verify", True), tries=2)
         except Exception as ex:
             (out_dir / f"{name}.error.txt").write_text(f"{url}\n{ex}\n", encoding="utf-8")
             print(f"[inspect] {name} 실패: {ex}")
             continue
+        for old in out_dir.glob(f"{name}.*"):
+            old.unlink()
         html = r.text
         (out_dir / f"{name}.html").write_text(html[:400_000], encoding="utf-8")
         soup = BeautifulSoup(html, "html.parser")
