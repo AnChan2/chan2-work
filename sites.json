@@ -243,7 +243,7 @@
       "id": "gwangju",
       "name": "광주광역시",
       "home": "https://www.gwangju.go.kr",
-      "note": "(구)광주 고시/공고 시스템 - 전남광주통합특별시 개편으로 주소 확인 필요",
+      "note": "전남광주통합특별시 고시공고(sido.jeonnam.go.kr 공용 시스템) + (구)광주 시스템",
       "sources": [
         {
           "type": "citynet",
@@ -264,23 +264,15 @@
             "결과",
             "수행실적평가서"
           ]
-        }
-      ],
-      "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
-    },
-    {
-      "id": "daejeon",
-      "name": "대전광역시",
-      "home": "https://www.daejeon.go.kr",
-      "note": "공고 게시판(추정 주소, 확인 필요)",
-      "sources": [
+        },
         {
-          "type": "links",
-          "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634",
+          "type": "citynet",
+          "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
           "keywords": [
             "세부평가기준"
           ],
-          "link_regex": "boardNormalView\\.do",
           "require": [
             "세부평가기준"
           ],
@@ -290,11 +282,43 @@
             "면접",
             "업무중복도",
             "결과",
-            "수행실적평가서"
+            "수행실적평가서",
+            "용역)",
+            "공사)"
           ]
         }
       ],
-      "url": "https://www.daejeon.go.kr/drh/board/boardNormalList.do?boardId=normal_0099&menuSeq=1634"
+      "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+    },
+    {
+      "id": "daejeon",
+      "name": "대전광역시",
+      "home": "https://www.daejeon.go.kr",
+      "note": "고시/공고 게시판 (제목 검색)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "drhGosiView\\.do",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서",
+            "용역)",
+            "공사)"
+          ]
+        }
+      ],
+      "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908"
     },
     {
       "id": "ulsan",

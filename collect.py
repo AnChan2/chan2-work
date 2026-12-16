@@ -33,7 +33,7 @@ def today():
 DROP_PARAMS = {
     "curpage", "listpage", "page", "pageindex", "pageunit", "startpage", "paging",
     "orderby", "srchbegindt", "srchenddt", "srchkey", "srchtext", "searchcnd",
-    "searchkrwd", "searchtype", "keyword", "start", "page_no", "currpageno",
+    "searchkrwd", "searchtype", "keyword", "title", "conifmstdt", "conifmenddt", "start", "page_no", "currpageno",
 }
 
 
