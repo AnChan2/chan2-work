@@ -287,7 +287,7 @@
    "id": "ulsan",
    "name": "울산광역시",
    "home": "https://www.ulsan.go.kr",
-   "note": "시정소식 > 고시공고 (목록 주소 추정, 기준 글은 아직 확인 못 함)",
+   "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
    "sources": [
     {
      "type": "links",
@@ -295,25 +295,13 @@
      "post": {
       "srchGubun": "",
       "srchType": "srchSj",
-      "srchWord": "건설엔지니어링사업자"
+      "srchWord": "사업수행능력 세부평가기준에 관한 규정"
      },
      "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
+      "세부평가기준에 관한 규정"
      ],
      "exclude": [
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서",
-      "용역)",
-      "공사)",
-      "훈령안",
-      "행정예고",
-      "(안)"
+      "행정처분"
      ],
      "link_regex": "/\\d+\\.ulsan"
     }
@@ -739,7 +727,7 @@
    "group": "공사·공기업",
    "home": "https://www.i-sh.co.kr",
    "url": "https://www.i-sh.co.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "note": "자체 기준 게시판 없음",
    "sources": []
   },
   {
@@ -811,7 +799,7 @@
    "group": "공사·공기업",
    "home": "https://www.kwater.or.kr",
    "url": "https://www.kwater.or.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "note": "자체 기준 게시판 없음(입찰 공지만 있음)",
    "sources": []
   },
   {
@@ -854,8 +842,8 @@
    "name": "한국농어촌공사",
    "group": "공사·공기업",
    "home": "https://www.ekr.or.kr",
-   "url": "https://www.ekr.or.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "url": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
+   "note": "자체 기준 없음 — 조달청 건설엔지니어링사업자 사업수행능력 세부평가기준 적용",
    "sources": []
   },
   {
@@ -864,7 +852,7 @@
    "group": "공사·공기업",
    "home": "https://www.keco.or.kr",
    "url": "https://www.keco.or.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "note": "자체 기준 게시판 없음(입찰자료 게시판에 평가기준 없음)",
    "sources": []
   }
  ]
