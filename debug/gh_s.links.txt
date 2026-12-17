@@ -1,0 +1,157 @@
+URL: https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5
+STATUS: 200  LEN: 232915
+TITLE: 공지사항 게시판목록 | GH 경기주택도시공사
+
+FORM action=? method=get fields=['mode', 'srSearchKey', 'srSearchVal']
+FORM action=?article.offset=0&articleLimit=10&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srSearchKey=article_title method=post fields=['mode', 'articles', 'confirmMode']
+
+A {'href': 'https://www.youtube.com/channel/UC4V9wPROpkKjZ8_cSTIvB3g?view_as=subscriber'} | GH 경기주택도시공사 Youtube
+A {'href': 'https://blog.naver.com/ghstory_official'} | GH 경기주택도시공사 Naver blog
+A {'href': 'https://www.instagram.com/gh_official_insta/'} | GH 경기주택도시공사 Instagram
+A {'href': 'https://www.facebook.com/gh.or.kr'} | GH 경기주택도시공사 Facebook
+A {'href': 'https://apply.gh.or.kr/'} | GH 주택청약
+A {'href': 'https://buy.gh.or.kr/'} | GH 토지분양
+A {'href': '/gh/urban-development-project.do'} | 사업정보
+A {'href': '/gh/urban-development-project.do'} | 도시조성사업
+A {'href': '/gh/2nd-new-town-project.do'} | 2기 신도시사업
+A {'href': '/gh/gwanggyo-new-town.do'} | 광교 신도시
+A {'href': '/gh/dongtan-2-new-town.do'} | 동탄2 신도시
+A {'href': '/gh/godeok-international-new-town.do'} | 고덕국제 신도시
+A {'href': '/gh/dasan-new-town-project-team001.do'} | 남양주 다산신도시
+A {'href': '/gh/3rd-new-city-project.do'} | 3기 신도시사업
+A {'href': '/gh/gwacheon-and-incheon.do'} | 과천과천
+A {'href': '/gh/hanam-gyosan.do'} | 하남교산
+A {'href': '/gh/namyangju-wangsuk.do'} | 남양주왕숙
+A {'href': '/gh/namyangju-wangsuk2.do'} | 남양주왕숙2
+A {'href': '/gh/ansanjangsang.do'} | 안산장상
+A {'href': '/gh/goyang-changneung-public-housing-district.do'} | 고양창릉
+A {'href': '/gh/gyeonggi-yongin-platform-city.do'} | 경기용인플랫폼시티
+A {'href': '/gh/gwangmyeong-hakon-public-housing-district.do'} | 광명학온 공공주택지구
+A {'href': '/gh/public-housing-district.do'} | 공공주택지구
+A {'href': '/gh/seongnam-friday-and-saturday-public-housing-district.do'} | 성남금토(제3판교)
+A {'href': '/gh/urban-development-project001.do'} | 도시개발사업
+A {'href': '/gh/goyang-broadcast-video-valley.do'} | 경기고양 방송영상밸리
+A {'href': '/gh/ilsan-techno-valley-in-goyang.do'} | 고양 일산테크노밸리
+A {'href': '/gh/anyang-gwanyang-high-school-urban-development.do'} | 안양 관양고 주변 도시개발사업
+A {'href': '/gh/anyang-indeokwon-urban-development.do'} | 안양 인덕원 도시개발
+A {'href': '/gh/gwangju-station-area-urban-development.do'} | 광주 역세권 도시개발
+A {'href': '/gh/goyang-tourism-culture-park.do'} | 고양관광문화단지
+A {'href': '/gh/urban-regeneration-project.do'} | 도시재생사업
+A {'href': '/gh/residential-environment-improvement-project.do'} | 주거환경개선사업
+A {'href': '/gh/anyang-naengcheonjigu-residential-enviroment-implement-project.do'} | 안양 냉천지구 주거환경개선사업
+A {'href': '/gh/urban-regeneration-new-deal-project.do'} | 도시재생사업 소개
+A {'href': '/gh/hanam-sinjangdong-urban-regeneration-project.do'} | 하남 신장동 도시재생 사업
+A {'href': '/gh/gwangjoo-songjungdong-urban-regeneration-project.do'} | 광주 송정동 도시재생 사업
+A {'href': '/gh/small-scale-housing-maintenance-project.do'} | 가로주택 정비사업
+A {'href': '/gh/street-housing-maintenance-project-at-daelim-apartment-in-korea.do'} | 부천 역곡 대림아파트 가로주택정비사업
+A {'href': '/gh/osan-sujeong-gh-participatory-housing-renewal.do'} | 오산수청주공 GH참여형 가로주택정비사업
+A {'href': '/gh/empty_house_development_project.do'} | 빈집 정비사업
+A {'href': '/gh/public-redevelopment-project.do'} | 공공재개발사업
+A {'href': '/gh/gwangmyeong-7area.do'} | 광명7구역 공공재개발사업
+A {'href': '/gh/goyangwondang-6-7area.do'} | 고양원당6·7구역 공공재개발사업
+A {'href': '/gh/gwangjustation.do'} | 광주역동구역 공공재개발사업
+A {'href': '/gh/gwangmyeonghaan.do'} | 광명하안구역 공공재개발사업
+A {'href': '/gh/public-housing-complex-project.do'} | 도심 공공주택 복합사업
+A {'href': '/gh/SiheungDaeyaPublicLedUrbanInfillHousingandMixedUseRedevelopmentProject.do'} | 시흥대야역 도심 공공주택 복합사업
+A {'href': '/gh/industrial-complex-construction-project.do'} | 산업단지조성사업
+A {'href': '/gh/progressive-industrial-complex.do'} | 진행산업단지
+A {'href': '/gh/pangyo-2nd-techno-valley.do'} | 판교 제2테크노밸리
+A {'href': '/gh/gwangmyeong-siheung-urban-high-tech-industrial-complex.do'} | 광명시흥 도시첨단 산업단지
+A {'href': '/gh/anseong-5th-industrial-park.do'} | 안성제5 일반산업단지
+A {'href': '/gh/yangju-eunnam-industrial-park.do'} | 양주 은남일반산업단지
+A {'href': '/gh/gyeonggi-yangju-techno-valley.do'} | 경기양주 테크노밸리 도시첨단산업단지
+A {'href': '/gh/semi-industrial-complex.do'} | 준공산업단지
+A {'href': '/gh/anseong-wongok-logistics-complex.do'} | 안성원곡물류단지
+A {'href': '/gh/ahn-sung-no-4th.do'} | 안성제4
+A {'href': '/gh/gimpo-yangchon.do'} | 김포양촌
+A {'href': '/gh/dongducheon-2.do'} | 동두천2
+A {'href': '/gh/yangju-nammyeon.do'} | 양주남면
+A {'href': '/gh/yangju-hongjuk.do'} | 양주홍죽
+A {'href': '/gh/yeoncheon-baekhak.do'} | 연천백학
+A {'href': '/gh/osan-gajang.do'} | 오산가장
+A {'href': '/gh/jeongok-haeyang.do'} | 전곡해양
+A {'href': '/gh/paju-lcd.do'} | 파주LCD
+A {'href': '/gh/paju-seonyu.do'} | 파주선유
+A {'href': '/gh/paju-wollong.do'} | 파주월롱
+A {'href': '/gh/godeok-internationalization-planning-district.do'} | 고덕국제화 계획지구
+A {'href': '/gh/pangyo-2nd-techno-valley-gyeonggi-business-growth-center.do'} | 판교 제2테크노밸리 경기기업성장센터
+A {'href': '/gh/pyeongtaek-poseung-bix-in-gyeonggi-free-economic-zone.do'} | 경기경제자유구역 평택 포승(BIX)
+A {'href': '/gh/yeoncheon-bix-euntong-general-industrial-complex.do'} | 연천 BIX(은통일반 산업단지)
+A {'href': '/gh/pangyo-2nd-techno-valley-global-biz-center.do'} | 글로벌비즈센터
+A {'href': '/gh/pangyo-2nd-techno-valley-innovation-lab.do'} | 이노베이션랩
+A {'href': '/gh/foreign-investment-area-and-rental-complex.do'} | 외국인투자지역 및 임대단지
+A {'href': '/gh/pyeongtaek-eoyeon-hansan.do'} | 평택어연한산
+A {'href': '/gh/pyeongtaek-hyeongok.do'} | 평택현곡
+A {'href': '/gh/pyeongtaek-poseung.do'} | 평택포승
+A {'href': '/gh/pyeongtaek-chupal.do'} | 평택추팔
+A {'href': '/gh/pyeongtaek-oseong.do'} | 평택오성
+A {'href': '/gh/hwaseong-jangan-1.do'} | 화성장안1
+A {'href': '/gh/hwaseong-jangan-2.do'} | 화성장안2
+A {'href': '/gh/paju-dangdong.do'} | 파주당동
+A {'href': '/gh/description-of-foreign-investment-areas-and-rental-complexes.do'} | 외국인투자지역 및 임대단지 설명
+A {'href': '/gh/current-status-mapping-of-foreign-investment-complexes-by-industry.do'} | 외투단지 업종별 현황 맵핑
+A {'href': '/gh/public-construction-project.do'} | 공공건축사업
+A {'href': '/gh/public-knowledge-industry-center.do'} | 공공 지식산업센터
+A {'href': '/gh/pangyo-gyeonggi-business-center.do'} | 판교 경기기업성장센터
+A {'href': '/gh/pangyo-innovation-lab.do'} | 판교 이노베이션랩
+A {'href': '/gh/pangyo-global-business-center.do'} | 판교 글로벌비즈센터
+A {'href': '/gh/goyang-business-growth-center.do'} | GH biz&고양
+A {'href': '/gh/gwangju-youth-innovation-town.do'} | GH biz&경기광주역
+A {'href': '/gh/gwanggyo-public-knowledge-industry-center.do'} | GH biz&광교
+A {'href': '/gh/3rd-pangyo-techno-valley-project.do'} | 제3판교 테크노벨리 건립사업
+A {'href': '/gh/gwangmyeong-siheung-public-knowledge-industry-center.do'} | GH biz&광명시흥
+A {'href': '/gh/startup-ecosystem.do'} | 창업 생태계 구축 관리 사업
+A {'href': '/gh/pangyo-tv2-management.do'} | 판교 제2테크노밸리 도시첨단산업단지 관리업무
+A {'href': '/gh/gh-opportunity-plant.do'} | GH 기회발전소
+A {'href': '/gh/gh-basecamp.do'} | GH 베이스캠프
+A {'href': '/gh/public-building.do'} | 공공건축물
+A {'href': '/gh/goyang-public-parking.do'} | 고양 관광문화단지 공영주차장 건립사업
+A {'href': '/gh/smart-mobility-hub.do'} | 스마트 모빌리티 실증허브 조성사업
+A {'href': '/gh/dasan-community-center.do'} | 다산 복합커뮤니티센터 건립사업
+A {'href': '/gh/residential-welfare-project.do'} | 주거복지사업
+A {'href': '/gh/lease-lease-on-existing-houses-business-overview.do'} | 기존주택 전세임대
+A {'href': '/gh/existing-housing-purchase-rental-business-overview.do'} | 기존주택 매입임대
+A {'href': '/gh/purchase-lease-for-reconstructionredevelopment-business-overview.do'} | 재건축/재개발 매입임대
+A {'href': '/gh/support-for-lease-deposit.do'} | 전세보증금 지원
+A {'href': '/gh/purchase-rental-rental-deposit-support-business-overview.do'} | 매입임대 임대보증금 지원
+A {'href': '/gh/housing-renovation-for-the-severely-disabled-promotion-plan001.do'} | 주택개보수
+A {'href': '/gh/sunshine-housing-business-overview.do'} | 햇살하우징
+A {'href': '/gh/g-housing.do'} | G하우징
+A {'href': '/gh/safety-housing-business-overview.do'} | 어르신안전하우징
+A {'href': '/gh/public-housing-project.do'} | 공공주택사업
+A {'href': '/gh/gyeonggi-happy-house-business-overview.do'} | 경기행복주택
+A {'href': '/gh/nationalpermanent-rental-business-overview.do'} | 국민/영구임대
+A {'href': '/gh/public-rental.do'} | 공공임대(분양전환)
+A {'href': '/gh/house-for-sale.do'} | 분양주택
+A {'href': '/gh/integration-public-lease-house-business-overview.do'} | 통합공공임대주택
+A {'href': '/gh/integration-public-lease-house-business-overview.do'} | 사업개요
+A {'href': '/gh/integration-public-lease-house-eligibility-to-move-in.do'} | 입주자격
+A {'href': '/gh/consignment-business-list.do'} | 위수탁사업
+A {'href': '/gh/gyeonggi-provincial-government-office.do'} | 경기도신청사
+A {'href': '/gh/gyeonggi-park.do'} | 경기정원
+A {'href': '/gh/saleslease-plan.do'} | 청약정보
+A {'href': '/gh/saleslease-plan.do'} | 분양/임대 계획
+A {'href': '/gh/calendar.do'} | 캘린더
+A {'href': '/gh/housing-stability-in-gyeonggi-do001.do'} | 주택
+A {'href': '/gh/housing-site.do'} | 택지
+A {'href': '/gh/industrial-complex.do'} | 산업단지
+A {'href': '/gh/announcement-of-salerental001.do'} | 분양/임대 공고
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?'} | 전체
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=12'} | 주택
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=13'} | 택지
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=14'} | 산업단지
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=40'} | 지식산업센터
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=15'} | 주택매입
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=16'} | 상가
+A {'href': 'https://gh.or.kr/gh/announcement-of-salerental001.do?srCategoryId=32'} | 기타
+A {'href': '/gh/cheongyak-center.do'} | 청약센터
+A {'href': 'https://apply.gh.or.kr'} | GH 주택청약센터
+A {'href': 'https://buy.gh.or.kr/'} | GH 토지분양시스템
+A {'href': '/gh/saleslease-notification.do'} | 분양/임대 알리미
+A {'href': '/gh/moving-in-guide.do'} | 입주가이드
+A {'href': '/gh/pre-inspection-before-moving-in.do'} | 입주전 사전점검
+A {'href': '/gh/check-points.do'} | 이사정보
+A {'href': '/gh/occupation-procedure.do'} | 입주절차
+A {'href': '/gh/precautions-for-moving-in.do'} | 입주시 유의사항
+A {'href': '/gh/report-after-moving-in.do'} | 입주 후 신고
+A {'href': '/gh/period-of-responsibility-for-housing.do'} | 주택하자 책임기간
