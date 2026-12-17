@@ -1422,27 +1422,29 @@
    "group": "공사·공기업",
    "home": "https://www.gh.or.kr",
    "url": "https://www.gh.or.kr/gh/notice.do",
-   "note": "공지사항 게시판 제목 검색",
+   "note": "공지사항 제목 검색 (개정안 의견조회 포함)",
    "sources": [
     {
      "type": "links",
      "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5",
      "keywords": [
-      "평가기준",
-      "평가지침",
-      "세부기준"
+      "건설엔지니어링",
+      "설계 등 용역사업자",
+      "설계등 용역사업자",
+      "건설사업관리용역사업자"
      ],
      "require": [
       "사업수행능력"
      ],
      "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
       "결과",
+      "면접",
       "평가위원",
-      "수행실적평가서"
+      "수행실적평가서",
+      "업무중복도",
+      "재해영향평가",
+      "환경영향평가",
+      "측량"
      ],
      "link_regex": "mode=view"
     }
