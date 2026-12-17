@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:14+09:00",
+  "updated_at": "2026-12-17T11:17+09:00",
   "sites": [
     {
       "id": "seoul",
@@ -7,16 +7,10 @@
       "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
       "home": "https://www.seoul.go.kr",
       "note": "",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:12+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed -> HTTPSConnectionPool(host='news.seoul.go.kr', port=443): Max retries exceeded with url: /citybuild/archives/tag/%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5-%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='news.seoul.go.kr', port=443) at 0x79e28a3ccda0>, 'Connection to news.seoul.go.kr timed out. (connect timeout=8)'))",
-        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)",
-        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5/feed -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)",
-        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80 -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)",
-        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80 -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:16+09:00",
+      "last_success": "2026-12-17T11:16+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://news.seoul.go.kr/citybuild/archives/215735",
@@ -27,8 +21,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "busan",
@@ -37,10 +30,10 @@
       "home": "https://www.busan.go.kr",
       "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "status": "stale",
-      "checked_at": "2026-12-17T11:12+09:00",
+      "checked_at": "2026-12-17T11:16+09:00",
       "last_success": "2026-12-16T09:29+09:00",
       "errors": [
-        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x79e289a5a000>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
+        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f442fa89310>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -76,8 +69,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "daegu",
@@ -86,10 +78,10 @@
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "stale",
-      "checked_at": "2026-12-17T11:12+09:00",
+      "checked_at": "2026-12-17T11:16+09:00",
       "last_success": "2026-12-17T08:27+09:00",
       "errors": [
-        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x79e289a5a540>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
+        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7f442f862000>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -141,8 +133,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "incheon",
@@ -150,16 +141,10 @@
       "url": "https://www.incheon.go.kr/build/BU050203",
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:13+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://www.incheon.go.kr/build/BU050203?curPage=1 -> HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /build/BU050203?curPage=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x79e28b13f0b0>, 'Connection to www.incheon.go.kr timed out. (connect timeout=8)'))",
-        "https://www.incheon.go.kr/build/BU050203?curPage=2 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
-        "https://www.incheon.go.kr/build/BU050203?curPage=3 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
-        "https://www.incheon.go.kr/build/BU050203?curPage=4 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
-        "https://www.incheon.go.kr/build/BU050203?curPage=5 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:16+09:00",
+      "last_success": "2026-12-17T11:16+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.incheon.go.kr/build/BU050203/2163403",
@@ -178,8 +163,7 @@
           "baseline": false
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "gwangju",
@@ -188,12 +172,11 @@
       "home": "https://www.gwangju.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-17T11:13+09:00",
+      "checked_at": "2026-12-17T11:16+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "daejeon",
@@ -201,12 +184,10 @@
       "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:13+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Max retries exceeded with url: /drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.daejeon.go.kr', port=443) at 0x79e289a59af0>, 'Connection to www.daejeon.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:16+09:00",
+      "last_success": "2026-12-17T11:16+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=53180&menuSeq=1908",
@@ -281,8 +262,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "ulsan",
@@ -290,15 +270,12 @@
       "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 (목록 주소 추정, 기준 글은 아직 확인 못 함)",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:13+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000 -> HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Read timed out. (read timeout=8)"
-      ],
+      "status": "empty",
+      "checked_at": "2026-12-17T11:16+09:00",
+      "last_success": "2026-12-17T11:16+09:00",
+      "errors": [],
       "items": [],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "sejong",
@@ -307,12 +284,11 @@
       "home": "https://www.sejong.go.kr",
       "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
       "status": "pending",
-      "checked_at": "2026-12-17T11:13+09:00",
+      "checked_at": "2026-12-17T11:16+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "gyeonggi",
@@ -320,12 +296,10 @@
       "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:13+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547 -> HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /bbs/board.do?bsIdx=469&menuId=1547 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x79e289a5baa0>, 'Connection to www.gg.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547",
@@ -352,8 +326,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "gangwon",
@@ -361,12 +334,10 @@
       "url": "https://state.gwd.go.kr/portal/bulletin/notification",
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (주소 추정)",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:13+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://state.gwd.go.kr/portal/bulletin/notification -> HTTPSConnectionPool(host='state.gwd.go.kr', port=443): Max retries exceeded with url: /portal/bulletin/notification (Caused by ConnectTimeoutError(<HTTPSConnection(host='state.gwd.go.kr', port=443) at 0x79e289a5b6e0>, 'Connection to state.gwd.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://state.gwd.go.kr/road/announce?articleSeq=263343",
@@ -385,8 +356,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "chungbuk",
@@ -395,8 +365,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-17T11:13+09:00",
-      "last_success": "2026-12-17T11:13+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
       "errors": [],
       "items": [
         {
@@ -416,8 +386,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "chungnam",
@@ -425,12 +394,10 @@
       "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (목록 주소 추정)",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487 -> HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /cnportal/province/province/list.do?menuNo=500487 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x79e289a5b260>, 'Connection to www.chungnam.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.chungnam.go.kr/cnportal/province/province/view.do?nttId=2143170&menuNo=500487",
@@ -441,8 +408,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "jeonbuk",
@@ -451,8 +417,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시",
       "status": "ok",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
       "errors": [],
       "items": [
         {
@@ -464,8 +430,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "jeonnam",
@@ -474,7 +439,7 @@
       "home": "https://www.jeonnam.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": "2026-12-16T12:40+09:00",
       "errors": [],
       "items": [
@@ -495,8 +460,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "gyeongbuk",
@@ -504,12 +468,10 @@
       "url": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1",
       "home": "https://www.gb.go.kr",
       "note": "알림마당 > 공고 (목록 주소 추정)",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
-      "errors": [
-        "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1 -> ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=2&B_NUM=394878801&B_STEP=394878800",
@@ -520,8 +482,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "gyeongnam",
@@ -529,12 +490,10 @@
       "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.gyeongnam.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "stale",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T10:53+09:00",
-      "errors": [
-        "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x79e2895341a0>, 'Connection to minwon.gyeongnam.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=55506&gosiGbn=A",
@@ -577,8 +536,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "jeju",
@@ -587,8 +545,8 @@
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
       "errors": [],
       "items": [
         {
@@ -616,8 +574,7 @@
           "baseline": true
         }
       ],
-      "group": "광역지자체",
-      "children": []
+      "group": "광역지자체"
     },
     {
       "id": "org-lh",
@@ -626,8 +583,8 @@
       "home": "https://www.lh.or.kr",
       "note": "전자조달 자료실 — 두 지침의 최신 개정분",
       "status": "ok",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
       "errors": [],
       "items": [
         {
@@ -663,8 +620,7 @@
           "baseline": true
         }
       ],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-gh",
@@ -673,8 +629,8 @@
       "home": "https://www.gh.or.kr",
       "note": "공지사항 제목 검색 (개정안 의견조회 포함)",
       "status": "ok",
-      "checked_at": "2026-12-17T11:14+09:00",
-      "last_success": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
+      "last_success": "2026-12-17T11:17+09:00",
       "errors": [],
       "items": [
         {
@@ -734,8 +690,7 @@
           "baseline": true
         }
       ],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-sh",
@@ -744,12 +699,11 @@
       "home": "https://www.i-sh.co.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-ih",
@@ -758,12 +712,11 @@
       "home": "https://www.ih.co.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-bmc",
@@ -772,12 +725,11 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-duco",
@@ -786,12 +738,11 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-gjud",
@@ -800,12 +751,11 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-djdsc",
@@ -814,12 +764,11 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-ucorp",
@@ -828,12 +777,11 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-ex",
@@ -842,12 +790,11 @@
       "home": "https://www.ex.co.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-kwater",
@@ -856,12 +803,11 @@
       "home": "https://www.kwater.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-kr",
@@ -870,12 +816,11 @@
       "home": "https://www.kr.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-korail",
@@ -884,12 +829,11 @@
       "home": "https://www.korail.com",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-ekr",
@@ -898,12 +842,11 @@
       "home": "https://www.ekr.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     },
     {
       "id": "org-keco",
@@ -912,12 +855,11 @@
       "home": "https://www.keco.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T11:14+09:00",
+      "checked_at": "2026-12-17T11:17+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
-      "group": "공사·공기업",
-      "children": []
+      "group": "공사·공기업"
     }
   ]
 }
