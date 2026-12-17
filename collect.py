@@ -289,6 +289,26 @@ def from_citynet(src):
     return items, errors
 
 
+def from_attach_list(src):
+    """LH 자료실 팝업처럼 '문서명(YYYY/MM/DD)' 첨부 목록을 읽어 최신 N건만 남긴다."""
+    r = post(src["url"], src["post"], src.get("verify", True))
+    soup = BeautifulSoup(r.text, "html.parser")
+    found = []
+    for a in soup.find_all("a"):
+        if "fn_attach_dnload" not in (a.get("onclick", "") + a.get("onkeypress", "")):
+            continue
+        title = " ".join(a.get_text(" ", strip=True).split())
+        m = re.search(r"\((\d{4})/(\d{2})/(\d{2})\)\s*$", title)
+        if not m or not passes(title, src):
+            continue
+        date = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+        key = hashlib.md5((src["link"] + title).encode("utf-8")).hexdigest()[:10]
+        found.append({"id": f"{src['link']}#{key}", "title": f"{src.get('label', '')}{title}",
+                      "link": src["link"], "date": date})
+    found.sort(key=lambda x: x["date"], reverse=True)
+    return found[: src.get("latest", 2)], []
+
+
 def from_hash(src):
     url = src["url"]
     r = get(url, src.get("verify", True))
@@ -323,6 +343,8 @@ def run_site(site, prev):
                 its, errs = from_links(src)
             elif kind == "citynet":
                 its, errs = from_citynet(src)
+            elif kind == "attach_list":
+                its, errs = from_attach_list(src)
             elif kind == "hash":
                 its, errs = from_hash(src)
             else:

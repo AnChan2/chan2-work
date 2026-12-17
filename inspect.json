@@ -1,18 +1,10 @@
 [
   {
-    "name": "lh_d1",
-    "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
-    "post": {
-      "classfiCd": "1019",
-      "detailClassfiCd": "0102"
-    }
+    "name": "gh_s",
+    "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5"
   },
   {
-    "name": "lh_d2",
-    "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
-    "post": {
-      "classfiCd": "1023",
-      "detailClassfiCd": "0303"
-    }
+    "name": "gh_s2",
+    "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80"
   }
 ]

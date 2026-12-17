@@ -1372,8 +1372,49 @@
    "group": "공사·공기업",
    "home": "https://www.lh.or.kr",
    "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
-   "note": "전자조달 자료실 (확인 중)",
-   "sources": []
+   "note": "전자조달 자료실 — 두 지침의 최신 개정분",
+   "sources": [
+    {
+     "type": "attach_list",
+     "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
+     "post": {
+      "classfiCd": "1019",
+      "detailClassfiCd": "0102"
+     },
+     "link": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
+     "label": "[종합심사낙찰제] ",
+     "latest": 2,
+     "exclude": [
+      "엑셀",
+      "excel",
+      "자기평가표",
+      "TOOL",
+      "안내문",
+      "Q&A",
+      "(안)"
+     ]
+    },
+    {
+     "type": "attach_list",
+     "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
+     "post": {
+      "classfiCd": "1023",
+      "detailClassfiCd": "0303"
+     },
+     "link": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
+     "label": "[사업수행능력평가 지침(설계)] ",
+     "latest": 2,
+     "exclude": [
+      "엑셀",
+      "excel",
+      "자기평가표",
+      "TOOL",
+      "안내문",
+      "Q&A",
+      "(안)"
+     ]
+    }
+   ]
   },
   {
    "id": "org-gh",
