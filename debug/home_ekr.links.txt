@@ -1,0 +1,156 @@
+URL: https://www.ekr.or.kr/
+STATUS: 200  LEN: 119249
+TITLE: 한국농어촌공사
+
+FORM action=/index.krc method=get fields=['contentUid', 'searchType', 'keyword']
+
+A {'href': 'https://www.ekr.or.kr/planweb/board/list.krc?contentUid=402880317cc0644a017cc0c22f2800f0&boardUid=402880317cc0644a017cc463cec202be&contentUid=402880317cc0644a017cc0c22f2800f0&subPath='} | 
+A {'href': '#'} | 오늘하루 열지않기
+A {'href': '#'} | 닫기
+A {'href': '#content'} | 본문 바로가기
+A {'href': '#gnb'} | 상단메뉴 바로가기
+A {'href': '#footer'} | 하단정보 바로가기
+A {'href': '/index.krc'} | 한국농어촌공사 로고
+A {'href': 'https://fpc.ekr.or.kr/'} | 농지보전부담금
+A {'href': 'https://www.alimi.or.kr/'} | 농어촌알리미
+A {'href': 'https://www.fbo.or.kr/index.do'} | 농지은행·농지연금
+A {'href': 'javascript:zoomIn()'} | 
+A {'href': 'javascript:zoomOut()'} | 
+A {'href': '/english/index.krc'} | English
+A {'href': '/index.krc?contentUid=402880317d0c5551017d264c3f59062a'} | 사이트맵
+A {'href': '#'} | 닫기
+A {'href': 'https://fpc.ekr.or.kr/'} | 농지보전부담금
+A {'href': 'https://www.alimi.or.kr/'} | 농어촌알리미
+A {'href': 'https://www.fbo.or.kr/index.do'} | 농지은행·농지연금
+A {'href': 'javascript:zoomIn()'} | 
+A {'href': 'javascript:zoomOut()'} | 
+A {'href': '/english/index.krc'} | English
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc07be1d7000f'} | 정보공개
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0a886770075'} | 정보공개
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0a965370078'} | 정보공개 안내 및 청구
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22c9ec940558'} | 정보공개 안내
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22ca5b3c055a'} | 자주 청구한 정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0aa2477007c'} | 사전정보공표
+A {'href': '/index.krc?contentUid=402880317d26727b017d2bd0da460631'} | 전체
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc5a7f6a10543'} | 기획·재정
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc5a82cdd0545'} | 인사·총무·회계
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc5a86cdc0547'} | 감사·윤리
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc5a8b5670549'} | 법무·노무
+A {'href': '/index.krc?contentUid=8a8bb35285ba686201870361d90a729b'} | 정보화
+A {'href': '/index.krc?contentUid=8a8bb35285ba6862018703663762737e'} | 홍보·대외·협력
+A {'href': '/index.krc?contentUid=8a8bb35285ba686201870368dc8073bf'} | 주요사업
+A {'href': '/index.krc?contentUid=8a8bb3529b9690c0019ed36d3e5d3c0e'} | 자주찾는 정보
+A {'href': '/index.krc?contentUid=8a8bb3529665d7140197f175bedc1696'} | 사전정보공표 모니터링
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bc1d199080d'} | 정보목록
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bc2cbde085c'} | 생산문서목록
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bc6ad550936'} | 관련법령서식
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bc89857098b'} | 수의계약
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bd25a860bdb'} | 부패공직자 현황공개
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bd326c30bfc'} | 기록관 보유목록
+A {'href': '/index.krc?contentUid=8a8bb3529665d71401980bd6f8400cc1'} | 비공개 대상정보 세부기준
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0aabcd20080'} | 공공데이터 개방
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ab34510084'} | 공공데이터 제공 및 이용안내
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc514887b03fd'} | 공공데이터 제공목록
+A {'href': '/index.krc?contentUid=8a8bb3529b9690c0019d8ab86dd774b2'} | 공공데이터 수요조사
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0aaff8c0082'} | 사업실명제
+A {'href': '/index.krc?contentUid=8a8bb35288b92e81018a1c49e3b94b89'} | 개인정보보호
+A {'href': '/index.krc?contentUid=8a8bb3528a6334d8018a879b290065ff'} | 개인정보처리방침
+A {'href': '/index.krc?contentUid=8a8bb35288b92e81018a1c4bba524c00'} | 고정형·이동형 영상정보처리기기 운영·관리 방침
+A {'href': '/index.krc?contentUid=8a8bb3528ee66fba01910c8ba6425581'} | 고정형 영상정보처리기기 운영·관리 방침
+A {'href': '/index.krc?contentUid=8a8bb3528ee66fba01910c8c53c05594'} | 이동형 영상정보처리기기 운영·관리 방침
+A {'href': '/index.krc?contentUid=8a8bb35288b92e81018a1c5ee59451c3'} | 처리방침 개정내역
+A {'href': '/index.krc?contentUid=8a8bb35288b92e81018a1c5fa41f51eb'} | 개인정보 목적 외 이용 및 제3자 제공 내역
+A {'href': '/index.krc?contentUid=8a8bb35288b92e81018a1c6061f45216'} | 영상정보처리기기 행정예고
+A {'href': '/index.krc?contentUid=8a8bb3528a930630018b7fb0f7cb7f02'} | 개인정보 영향평가 요약본
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc07c18ef0011'} | 고객서비스
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0af41820086'} | 통합고객센터
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b6a83d009f'} | 전자민원창구
+A {'href': '/index.krc?contentUid=402880317cc0644a017cca23e5ae0a09'} | 민원 안내
+A {'href': '/index.krc?contentUid=402880317cc0644a017cca253bd80a0c'} | 민원담당연락처
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b66590009d'} | 고객의 소리
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b71cb800a3'} | 고객제안
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b505fd052c'} | 규제개선 제안
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b7c54c00a5'} | 고객서비스헌장
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b8d09900ab'} | 고객에게 드리는 약속
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b90c9400ad'} | 서비스 이행 표준
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b9443b00af'} | 응대서비스 이행표준
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b9867e00b1'} | 서비스 이행 실적
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0b9c7ab00b3'} | 의견제출 하실 곳
+A {'href': '/index.krc?contentUid=8a8bb3529b9690c0019db96512a87b77'} | 인사증명신청
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b593490534'} | 공공자원 이용 신청
+A {'href': '/index.krc?contentUid=8a8bb3529b9690c0019d2d3205ed3c5a'} | KRC 신고센터
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b54e130530'} | 안전 신고
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b452ab0528'} | 수질오염 신고
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b4b647052a'} | 예산낭비 신고
+A {'href': '/index.krc?contentUid=8a8bb35281cd98ec0183c993ccb65b93'} | 인권침해 신고
+A {'href': '/index.krc?contentUid=8a8bb3529b9690c0019dcd4f5d0f7308'} | 불법하도급 신고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0af6f7b0088'} | 청렴·공익 신고센터
+A {'href': '/index.krc?contentUid=8a8bb35281cd98ec0183c9907c665b87'} | 직장내괴롭힘/갑질피해 신고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ba932200b7'} | 부패 신고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0bacca200b9'} | 공익 신고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0bb4b2100bc'} | 청탁금지법 위반 신고
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22c5307b0548'} | KRC청렴옴부즈만
+A {'href': '/index.krc?contentUid=8a8bb35281cd98ec0183d4e900665ea7'} | KRC안심변호사
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22c6d2b2054e'} | 감사사전제보
+A {'href': '/index.krc?contentUid=8a8bb35288b92e810188f738293b26e6'} | 공공재정 부정수급 신고
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b31c7d0521'} | KRC 기업성장응답센터
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b375f70524'} | 기업성장응답센터 소개
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22b3b7940526'} | 기업 규제애로/민원피해 신고
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22dd02cf05ab'} | 기업민원 보호ㆍ서비스 헌장
+A {'href': '/index.krc?contentUid=8a8bb35285ba68620186b566380e2d78'} | BF인증
+A {'href': '/index.krc?contentUid=8a8bb35285ba68620186b566f3262dbe'} | 인증제도개요
+A {'href': '/index.krc?contentUid=8a8bb35285ba68620186b567fae62e29'} | 인증신청안내
+A {'href': '/index.krc?contentUid=8a8bb35285ba68620186b5683c072e42'} | 인증업무절차
+A {'href': '/index.krc?contentUid=402880317d5554a0017d56569854021f'} | 내민원확인
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc07c611f0013'} | 주요사업
+A {'href': '/index.krc?contentUid=8a8bb3528a930630018d29a8d3864420'} | KRC 주요 서비스
+A {'href': '/index.krc?contentUid=8a8bb3528a930630018d29a96b824425'} | 식량 인프라 조성
+A {'href': '/index.krc?contentUid=8a8bb3528a930630018d29a9d6e1442c'} | 친환경 용수관리
+A {'href': '/index.krc?contentUid=8a8bb3528a930630018d29aa68634434'} | 농지 플랫폼(농지은행)
+A {'href': '/index.krc?contentUid=8a8bb3528a930630018d29aaa8e74436'} | 농어촌 공간개발
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc07d26ce0015'} | 입찰정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c1050900e4'} | 입찰ㆍ계약정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c22f2800f0'} | 공지사항
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c25a0a00f2'} | 수의계약 사전공고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c27f9e00f4'} | 발주계획
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c2abfd00f6'} | 입찰공고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8'} | 입찰자료
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c3243100fa'} | 계약정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc5b704c90573'} | 하도급공사 계약자료
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c11f3b00e6'} | 매각ㆍ임대정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c42a3c0104'} | 매각공고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c463100106'} | 임대절차안내
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c4b43c0108'} | 임대물건정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c5281f010c'} | 임대신청서식
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c1570700e8'} | 사용허가 정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c5741c010e'} | 사용허가 정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c6352f0110'} | 사용허가 담당부서
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c8077d0112'} | 사용허가 입찰정보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c84fac0114'} | 관련법령 및 구비서류
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22d21e2d0590'} | 관계주민 의견청취 공고
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc07d686b0017'} | 사이버 홍보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c8a1be0116'} | 알림마당
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c9da9f0120'} | 공지사항
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ca5eeb0124'} | 보도자료
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ca18f80122'} | 포토뉴스
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ca9bdf0126'} | 사내방송
+A {'href': '/index.krc?contentUid=8a8bb3529665d7140198887224503479'} | 홍보영상
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c92157011a'} | 사진게시판
+A {'href': '/index.krc?contentUid=8a8bb3529665d7140199f108d63233e2'} | 농촌경관 사진·영상 공모전
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cb4319012c'} | 농어촌풍경
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cb700c012e'} | 주요시설물
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c9539d011c'} | KRC웹진
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cba2f60130'} | KRC 브로슈어
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cbd7bc0132'} | KRC 사보
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cc12d40134'} | KRC SNS news
+A {'href': '/index.krc?contentUid=402880317d0c5551017d22d43ac405a0'} | KRC 웹진 바로가기
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0c978a4011e'} | 공사 상징
+A {'href': '/index.krc?contentUid=8a8bb3529665d7140196c76b7f377ebd'} | CI
+A {'href': '/index.krc?contentUid=8a8bb3529665d7140196c81b5ed42362'} | 캐릭터
+A {'href': '/index.krc?contentUid=8a8bb3527e48696d017e50f1cf2951a5'} | 기록전시관
+A {'href': '/index.krc?contentUid=8a8bb3527e48696d017e50f258be51f1'} | 행정박물류
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc07da2360019'} | 공사소개
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cc7b610136'} | CEO
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ce45080148'} | CEO 인사말
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0ce802b014a'} | CEO 약력
+A {'href': '/index.krc?contentUid=402880317cc0644a017cc0cca7290138'} | 일반현황

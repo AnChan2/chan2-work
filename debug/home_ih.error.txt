@@ -1,0 +1,2 @@
+https://www.ih.co.kr
+HTTPSConnectionPool(host='www.ih.co.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ih.co.kr', port=443) at 0x7f8d74d35340>, 'Connection to www.ih.co.kr timed out. (connect timeout=8)'))

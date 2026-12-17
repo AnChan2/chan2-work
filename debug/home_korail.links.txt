@@ -1,0 +1,7 @@
+URL: https://www.korail.com/
+STATUS: 200  LEN: 7811
+TITLE: 코레일 승차권예매
+
+
+A {'href': '/public/info/urlList.html'} | 도메인 목록 확인
+A {'href': 'https://www.korail.com'} | 새로고침

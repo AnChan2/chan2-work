@@ -1,0 +1,2 @@
+https://www.ex.co.kr
+HTTPSConnectionPool(host='www.ex.co.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ex.co.kr', port=443) at 0x7f8d74c7c1a0>, 'Connection to www.ex.co.kr timed out. (connect timeout=8)'))
