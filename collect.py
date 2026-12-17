@@ -309,6 +309,34 @@ def from_attach_list(src):
     return found[: src.get("latest", 2)], []
 
 
+def from_table_rows(src):
+    """링크 없이 표 행만 있는 게시판(국가철도공단 자료실 등). url 의 {page} 를 쪽수로 바꿔 읽는다."""
+    found, errors = [], []
+    for page in range(1, src.get("pages", 3) + 1):
+        url = src["url"].replace("{page}", str(page))
+        try:
+            r = get(url, src.get("verify", True))
+        except Exception as ex:
+            errors.append(f"{url} -> {ex}")
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        rows = [td.parent for td in soup.select(src.get("title_selector", "td.t_left"))]
+        if not rows:
+            break
+        for tr in rows:
+            tds = tr.find_all("td")
+            title = " ".join(tr.select_one(src.get("title_selector", "td.t_left")).get_text(" ", strip=True).split())
+            num = tr.select_one(src.get("id_selector", "td.irNum"))
+            num = num.get_text(strip=True) if num else title
+            kind = tds[1].get_text(" ", strip=True) if len(tds) > 1 and src.get("prefix_kind") else ""
+            m = DATE_RX.search(tds[-1].get_text(" ", strip=True))
+            date = m.group(0).replace(".", "-").replace("/", "-") if m else ""
+            if passes(title, src):
+                found.append({"id": f"{src.get('link', src['url'])}#{num}", "title": (kind + " " + title).strip(),
+                              "link": src.get("link", src["url"]), "date": date})
+    return found, errors
+
+
 def from_hash(src):
     url = src["url"]
     r = get(url, src.get("verify", True))
@@ -343,6 +371,8 @@ def run_site(site, prev):
                 its, errs = from_links(src)
             elif kind == "citynet":
                 its, errs = from_citynet(src)
+            elif kind == "table_rows":
+                its, errs = from_table_rows(src)
             elif kind == "attach_list":
                 its, errs = from_attach_list(src)
             elif kind == "hash":

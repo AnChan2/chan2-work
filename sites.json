@@ -748,7 +748,7 @@
    "group": "공사·공기업",
    "home": "https://www.ih.co.kr",
    "url": "https://www.ih.co.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "note": "자체 기준 게시판 없음(인천시 고시 적용)",
    "sources": []
   },
   {
@@ -819,17 +819,34 @@
    "name": "국가철도공단",
    "group": "공사·공기업",
    "home": "https://www.kr.or.kr",
-   "url": "https://www.kr.or.kr",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
-   "sources": []
+   "url": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000",
+   "note": "KR전자조달 자료실 — 계약기준(사업수행능력 평가기준)",
+   "sources": [
+    {
+     "type": "table_rows",
+     "url": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000&pageIndex={page}",
+     "link": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000",
+     "pages": 4,
+     "prefix_kind": false,
+     "keywords": [
+      "사업수행능력"
+     ],
+     "exclude": [
+      "(안)",
+      "의견",
+      "결과",
+      "면접"
+     ]
+    }
+   ]
   },
   {
    "id": "org-korail",
    "name": "한국철도공사",
    "group": "공사·공기업",
    "home": "https://www.korail.com",
-   "url": "https://www.korail.com",
-   "note": "게시판 주소를 알려주시면 수집을 시작합니다",
+   "url": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+   "note": "코레일 전자조달 > 규정서식(용역·심사기준)에 평가기준 다수 게시. 서버가 자동 수집을 막아 링크만 제공",
    "sources": []
   },
   {
