@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:53+09:00",
+  "updated_at": "2026-12-17T11:14+09:00",
   "sites": [
     {
       "id": "seoul",
@@ -7,10 +7,16 @@
       "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
       "home": "https://www.seoul.go.kr",
       "note": "",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:12+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed -> HTTPSConnectionPool(host='news.seoul.go.kr', port=443): Max retries exceeded with url: /citybuild/archives/tag/%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5-%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='news.seoul.go.kr', port=443) at 0x79e28a3ccda0>, 'Connection to news.seoul.go.kr timed out. (connect timeout=8)'))",
+        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5/feed -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80 -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80 -> news.seoul.go.kr 접속 불가(이번 실행에서 이미 실패)"
+      ],
       "items": [
         {
           "id": "https://news.seoul.go.kr/citybuild/archives/215735",
@@ -22,233 +28,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "seoul-01",
-          "name": "종로구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-02",
-          "name": "중구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-03",
-          "name": "용산구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-04",
-          "name": "성동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-05",
-          "name": "광진구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-06",
-          "name": "동대문구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-07",
-          "name": "중랑구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-08",
-          "name": "성북구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-09",
-          "name": "강북구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-10",
-          "name": "도봉구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-11",
-          "name": "노원구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-12",
-          "name": "은평구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-13",
-          "name": "서대문구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-14",
-          "name": "마포구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-15",
-          "name": "양천구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-16",
-          "name": "강서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-17",
-          "name": "구로구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-18",
-          "name": "금천구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-19",
-          "name": "영등포구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-20",
-          "name": "동작구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-21",
-          "name": "관악구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-22",
-          "name": "서초구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-23",
-          "name": "강남구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-24",
-          "name": "송파구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "seoul-25",
-          "name": "강동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "busan",
@@ -257,10 +37,10 @@
       "home": "https://www.busan.go.kr",
       "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "status": "stale",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:12+09:00",
       "last_success": "2026-12-16T09:29+09:00",
       "errors": [
-        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f8d75075220>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
+        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x79e289a5a000>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -297,152 +77,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "busan-01",
-          "name": "중구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-02",
-          "name": "서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-03",
-          "name": "동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-04",
-          "name": "영도구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-05",
-          "name": "부산진구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-06",
-          "name": "동래구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-07",
-          "name": "남구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-08",
-          "name": "북구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-09",
-          "name": "해운대구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-10",
-          "name": "사하구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-11",
-          "name": "금정구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-12",
-          "name": "강서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-13",
-          "name": "연제구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-14",
-          "name": "수영구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-15",
-          "name": "사상구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "busan-16",
-          "name": "기장군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "daegu",
@@ -451,10 +86,10 @@
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "stale",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:12+09:00",
       "last_success": "2026-12-17T08:27+09:00",
       "errors": [
-        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7f8d7525d580>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
+        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x79e289a5a540>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -507,89 +142,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "daegu-01",
-          "name": "중구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-02",
-          "name": "동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-03",
-          "name": "서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-04",
-          "name": "남구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-05",
-          "name": "북구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-06",
-          "name": "수성구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-07",
-          "name": "달서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-08",
-          "name": "달성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daegu-09",
-          "name": "군위군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "incheon",
@@ -597,10 +150,16 @@
       "url": "https://www.incheon.go.kr/build/BU050203",
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.incheon.go.kr/build/BU050203?curPage=1 -> HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /build/BU050203?curPage=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x79e28b13f0b0>, 'Connection to www.incheon.go.kr timed out. (connect timeout=8)'))",
+        "https://www.incheon.go.kr/build/BU050203?curPage=2 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.incheon.go.kr/build/BU050203?curPage=3 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.incheon.go.kr/build/BU050203?curPage=4 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.incheon.go.kr/build/BU050203?curPage=5 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)"
+      ],
       "items": [
         {
           "id": "https://www.incheon.go.kr/build/BU050203/2163403",
@@ -620,98 +179,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "incheon-01",
-          "name": "중구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-02",
-          "name": "동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-03",
-          "name": "미추홀구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-04",
-          "name": "연수구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-05",
-          "name": "남동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-06",
-          "name": "부평구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-07",
-          "name": "계양구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-08",
-          "name": "서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-09",
-          "name": "강화군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "incheon-10",
-          "name": "옹진군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "gwangju",
@@ -720,58 +188,12 @@
       "home": "https://www.gwangju.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "gwangju-01",
-          "name": "동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gwangju-02",
-          "name": "서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gwangju-03",
-          "name": "남구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gwangju-04",
-          "name": "북구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gwangju-05",
-          "name": "광산구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "daejeon",
@@ -779,10 +201,12 @@
       "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Max retries exceeded with url: /drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.daejeon.go.kr', port=443) at 0x79e289a59af0>, 'Connection to www.daejeon.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=53180&menuSeq=1908",
@@ -858,53 +282,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "daejeon-01",
-          "name": "동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daejeon-02",
-          "name": "중구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daejeon-03",
-          "name": "서구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daejeon-04",
-          "name": "유성구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "daejeon-05",
-          "name": "대덕구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "ulsan",
@@ -912,59 +290,15 @@
       "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 (목록 주소 추정, 기준 글은 아직 확인 못 함)",
-      "status": "empty",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000 -> HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Read timed out. (read timeout=8)"
+      ],
       "items": [],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "ulsan-01",
-          "name": "중구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "ulsan-02",
-          "name": "남구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "ulsan-03",
-          "name": "동구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "ulsan-04",
-          "name": "북구",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "ulsan-05",
-          "name": "울주군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "sejong",
@@ -973,7 +307,7 @@
       "home": "https://www.sejong.go.kr",
       "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
       "status": "pending",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -986,10 +320,12 @@
       "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547 -> HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /bbs/board.do?bsIdx=469&menuId=1547 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x79e289a5baa0>, 'Connection to www.gg.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547",
@@ -1017,287 +353,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "gyeonggi-01",
-          "name": "수원시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-02",
-          "name": "성남시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-03",
-          "name": "의정부시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-04",
-          "name": "안양시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-05",
-          "name": "부천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-06",
-          "name": "광명시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-07",
-          "name": "평택시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-08",
-          "name": "동두천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-09",
-          "name": "안산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-10",
-          "name": "고양시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-11",
-          "name": "과천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-12",
-          "name": "구리시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-13",
-          "name": "남양주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-14",
-          "name": "오산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-15",
-          "name": "시흥시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-16",
-          "name": "군포시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-17",
-          "name": "의왕시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-18",
-          "name": "하남시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-19",
-          "name": "용인시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-20",
-          "name": "파주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-21",
-          "name": "이천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-22",
-          "name": "안성시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-23",
-          "name": "김포시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-24",
-          "name": "화성시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-25",
-          "name": "광주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-26",
-          "name": "양주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-27",
-          "name": "포천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-28",
-          "name": "여주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-29",
-          "name": "연천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-30",
-          "name": "가평군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeonggi-31",
-          "name": "양평군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "gangwon",
@@ -1305,10 +361,12 @@
       "url": "https://state.gwd.go.kr/portal/bulletin/notification",
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (주소 추정)",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:13+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://state.gwd.go.kr/portal/bulletin/notification -> HTTPSConnectionPool(host='state.gwd.go.kr', port=443): Max retries exceeded with url: /portal/bulletin/notification (Caused by ConnectTimeoutError(<HTTPSConnection(host='state.gwd.go.kr', port=443) at 0x79e289a5b6e0>, 'Connection to state.gwd.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://state.gwd.go.kr/road/announce?articleSeq=263343",
@@ -1328,170 +386,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "gangwon-01",
-          "name": "춘천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-02",
-          "name": "원주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-03",
-          "name": "강릉시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-04",
-          "name": "동해시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-05",
-          "name": "태백시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-06",
-          "name": "속초시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-07",
-          "name": "삼척시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-08",
-          "name": "홍천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-09",
-          "name": "횡성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-10",
-          "name": "영월군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-11",
-          "name": "평창군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-12",
-          "name": "정선군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-13",
-          "name": "철원군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-14",
-          "name": "화천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-15",
-          "name": "양구군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-16",
-          "name": "인제군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-17",
-          "name": "고성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gangwon-18",
-          "name": "양양군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "chungbuk",
@@ -1500,8 +395,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:13+09:00",
+      "last_success": "2026-12-17T11:13+09:00",
       "errors": [],
       "items": [
         {
@@ -1522,107 +417,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "chungbuk-01",
-          "name": "청주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-02",
-          "name": "충주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-03",
-          "name": "제천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-04",
-          "name": "보은군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-05",
-          "name": "옥천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-06",
-          "name": "영동군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-07",
-          "name": "증평군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-08",
-          "name": "진천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-09",
-          "name": "괴산군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-10",
-          "name": "음성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungbuk-11",
-          "name": "단양군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "chungnam",
@@ -1630,10 +425,12 @@
       "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (목록 주소 추정)",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487 -> HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /cnportal/province/province/list.do?menuNo=500487 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x79e289a5b260>, 'Connection to www.chungnam.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.chungnam.go.kr/cnportal/province/province/view.do?nttId=2143170&menuNo=500487",
@@ -1645,143 +442,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "chungnam-01",
-          "name": "천안시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-02",
-          "name": "공주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-03",
-          "name": "보령시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-04",
-          "name": "아산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-05",
-          "name": "서산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-06",
-          "name": "논산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-07",
-          "name": "계룡시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-08",
-          "name": "당진시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-09",
-          "name": "금산군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-10",
-          "name": "부여군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-11",
-          "name": "서천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-12",
-          "name": "청양군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-13",
-          "name": "홍성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-14",
-          "name": "예산군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "chungnam-15",
-          "name": "태안군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "jeonbuk",
@@ -1790,8 +451,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시",
       "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
-      "last_success": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
+      "last_success": "2026-12-17T11:14+09:00",
       "errors": [],
       "items": [
         {
@@ -1804,134 +465,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "jeonbuk-01",
-          "name": "전주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-02",
-          "name": "군산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-03",
-          "name": "익산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-04",
-          "name": "정읍시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-05",
-          "name": "남원시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-06",
-          "name": "김제시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-07",
-          "name": "완주군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-08",
-          "name": "진안군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-09",
-          "name": "무주군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-10",
-          "name": "장수군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-11",
-          "name": "임실군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-12",
-          "name": "순창군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-13",
-          "name": "고창군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonbuk-14",
-          "name": "부안군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "jeonnam",
@@ -1940,7 +474,7 @@
       "home": "https://www.jeonnam.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": "2026-12-16T12:40+09:00",
       "errors": [],
       "items": [
@@ -1962,206 +496,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "jeonnam-01",
-          "name": "목포시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-02",
-          "name": "여수시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-03",
-          "name": "순천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-04",
-          "name": "나주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-05",
-          "name": "광양시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-06",
-          "name": "담양군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-07",
-          "name": "곡성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-08",
-          "name": "구례군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-09",
-          "name": "고흥군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-10",
-          "name": "보성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-11",
-          "name": "화순군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-12",
-          "name": "장흥군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-13",
-          "name": "강진군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-14",
-          "name": "해남군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-15",
-          "name": "영암군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-16",
-          "name": "무안군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-17",
-          "name": "함평군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-18",
-          "name": "영광군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-19",
-          "name": "장성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-20",
-          "name": "완도군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-21",
-          "name": "진도군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeonnam-22",
-          "name": "신안군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "gyeongbuk",
@@ -2169,10 +504,12 @@
       "url": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1",
       "home": "https://www.gb.go.kr",
       "note": "알림마당 > 공고 (목록 주소 추정)",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:52+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": "2026-12-17T10:52+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1 -> ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ],
       "items": [
         {
           "id": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=2&B_NUM=394878801&B_STEP=394878800",
@@ -2184,206 +521,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "gyeongbuk-01",
-          "name": "포항시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-02",
-          "name": "경주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-03",
-          "name": "김천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-04",
-          "name": "안동시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-05",
-          "name": "구미시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-06",
-          "name": "영주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-07",
-          "name": "영천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-08",
-          "name": "상주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-09",
-          "name": "문경시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-10",
-          "name": "경산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-11",
-          "name": "의성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-12",
-          "name": "청송군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-13",
-          "name": "영양군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-14",
-          "name": "영덕군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-15",
-          "name": "청도군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-16",
-          "name": "고령군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-17",
-          "name": "성주군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-18",
-          "name": "칠곡군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-19",
-          "name": "예천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-20",
-          "name": "봉화군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-21",
-          "name": "울진군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongbuk-22",
-          "name": "울릉군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "gyeongnam",
@@ -2391,10 +529,12 @@
       "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.gyeongnam.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "ok",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": "2026-12-17T10:53+09:00",
-      "errors": [],
+      "errors": [
+        "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPSConnectionPool(host='minwon.gyeongnam.go.kr', port=443): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPSConnection(host='minwon.gyeongnam.go.kr', port=443) at 0x79e2895341a0>, 'Connection to minwon.gyeongnam.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=55506&gosiGbn=A",
@@ -2438,170 +578,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "gyeongnam-01",
-          "name": "창원시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-02",
-          "name": "진주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-03",
-          "name": "통영시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-04",
-          "name": "사천시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-05",
-          "name": "김해시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-06",
-          "name": "밀양시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-07",
-          "name": "거제시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-08",
-          "name": "양산시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-09",
-          "name": "의령군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-10",
-          "name": "함안군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-11",
-          "name": "창녕군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-12",
-          "name": "고성군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-13",
-          "name": "남해군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-14",
-          "name": "하동군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-15",
-          "name": "산청군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-16",
-          "name": "함양군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-17",
-          "name": "거창군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "gyeongnam-18",
-          "name": "합천군",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "jeju",
@@ -2610,8 +587,8 @@
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-17T10:53+09:00",
-      "last_success": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
+      "last_success": "2026-12-17T11:14+09:00",
       "errors": [],
       "items": [
         {
@@ -2640,26 +617,7 @@
         }
       ],
       "group": "광역지자체",
-      "children": [
-        {
-          "id": "jeju-01",
-          "name": "제주시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        },
-        {
-          "id": "jeju-02",
-          "name": "서귀포시",
-          "status": "pending",
-          "items": [],
-          "errors": [],
-          "note": "",
-          "url": ""
-        }
-      ]
+      "children": []
     },
     {
       "id": "org-lh",
@@ -2668,8 +626,8 @@
       "home": "https://www.lh.or.kr",
       "note": "전자조달 자료실 — 두 지침의 최신 개정분",
       "status": "ok",
-      "checked_at": "2026-12-17T10:53+09:00",
-      "last_success": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
+      "last_success": "2026-12-17T11:14+09:00",
       "errors": [],
       "items": [
         {
@@ -2715,8 +673,8 @@
       "home": "https://www.gh.or.kr",
       "note": "공지사항 제목 검색 (개정안 의견조회 포함)",
       "status": "ok",
-      "checked_at": "2026-12-17T10:53+09:00",
-      "last_success": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
+      "last_success": "2026-12-17T11:14+09:00",
       "errors": [],
       "items": [
         {
@@ -2786,7 +744,7 @@
       "home": "https://www.i-sh.co.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2800,7 +758,7 @@
       "home": "https://www.ih.co.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2814,7 +772,7 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2828,7 +786,7 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2842,7 +800,7 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2856,7 +814,7 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2870,7 +828,7 @@
       "home": "",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2884,7 +842,7 @@
       "home": "https://www.ex.co.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2898,7 +856,7 @@
       "home": "https://www.kwater.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2912,7 +870,7 @@
       "home": "https://www.kr.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2926,7 +884,7 @@
       "home": "https://www.korail.com",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2940,7 +898,7 @@
       "home": "https://www.ekr.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -2954,7 +912,7 @@
       "home": "https://www.keco.or.kr",
       "note": "게시판 주소를 알려주시면 수집을 시작합니다",
       "status": "pending",
-      "checked_at": "2026-12-17T10:53+09:00",
+      "checked_at": "2026-12-17T11:14+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
