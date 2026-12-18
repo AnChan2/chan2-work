@@ -736,7 +736,7 @@
    "group": "공사·공기업",
    "home": "https://www.ih.co.kr",
    "url": "https://www.ih.co.kr",
-   "note": "자체 기준 게시판 없음(인천시 고시 적용)",
+   "note": "용역별 세부평가기준을 입찰공고에 게시(상시 기준은 인천시 고시 적용)",
    "sources": []
   },
   {
@@ -752,36 +752,36 @@
    "id": "org-duco",
    "name": "대구도시개발공사",
    "group": "공사·공기업",
-   "home": "",
-   "url": "",
-   "note": "입찰은 나라장터에서 진행, 자체 평가기준 게시판은 확인 못 함(홈페이지 직접 확인 전)",
+   "home": "https://www.dudc.or.kr",
+   "url": "https://www.dudc.or.kr",
+   "note": "공지사항에 용역별 세부평가기준만 게시(상시 기준 없음, 홈페이지 직접 확인)",
    "sources": []
   },
   {
    "id": "org-gjud",
    "name": "광주도시공사",
    "group": "공사·공기업",
-   "home": "",
-   "url": "",
-   "note": "입찰은 나라장터에서 진행, 자체 평가기준 게시판은 확인 못 함(홈페이지 직접 확인 전)",
+   "home": "http://www.gmcc.co.kr",
+   "url": "http://www.gmcc.co.kr",
+   "note": "용역별 평가기준을 공고와 함께 게시(상시 기준 확인 못 함, 광주·전남 통합 전)",
    "sources": []
   },
   {
    "id": "org-djdsc",
    "name": "대전도시공사",
    "group": "공사·공기업",
-   "home": "",
-   "url": "",
-   "note": "입찰은 나라장터에서 진행, 자체 평가기준 게시판은 확인 못 함(홈페이지 직접 확인 전)",
+   "home": "https://www.dcco.kr",
+   "url": "https://www.dcco.kr",
+   "note": "공지사항에 용역별 평가자료만 확인(상시 기준 확인 못 함)",
    "sources": []
   },
   {
    "id": "org-ucorp",
    "name": "울산도시공사",
    "group": "공사·공기업",
-   "home": "",
-   "url": "",
-   "note": "입찰은 나라장터에서 진행, 자체 평가기준 게시판은 확인 못 함(홈페이지 직접 확인 전)",
+   "home": "https://www.umca.co.kr",
+   "url": "https://www.umca.co.kr",
+   "note": "공지사항에 용역별 세부평가기준(안)만 게시(상시 기준 확인 못 함)",
    "sources": []
   },
   {
