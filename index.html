@@ -178,6 +178,8 @@ function render() {
     if (!e) groups.push(e = { g, list: [] });
     e.list.push(s);
   });
+  const ORDER = ["국토교통부", "광역지자체", "공사·공기업"];  // 그룹 표시 순서 고정(국토부 맨 위)
+  groups.sort((x, y) => (ORDER.indexOf(x.g) + 1 || 99) - (ORDER.indexOf(y.g) + 1 || 99));
   $("#list").innerHTML = groups.map(e =>
     `<h2 class="group">${esc(e.g)} <small>${e.list.length}곳</small></h2>` + e.list.map(card).join("")).join("");
 }

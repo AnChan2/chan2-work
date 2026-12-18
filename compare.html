@@ -100,6 +100,39 @@
   table.cmp tr.grp td { background:#e6eef5; font-weight:650; min-width:0; }
   .pend { margin-top:16px; color:var(--muted); font-size:.9rem; }
   .pend .chip { margin:2px 4px 2px 0; display:inline-block; color:var(--idle); }
+
+  main { max-width: none; }
+  .wrap { max-height: 82vh; }
+  .vbar { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin:6px 0 12px; font-size:.88rem; }
+  .vbar label { display:inline-flex; gap:4px; align-items:center; cursor:pointer; }
+  .vbar .regs { display:flex; flex-wrap:wrap; gap:4px 10px; }
+  body.fit table.cmp { table-layout:fixed; font-size:.72rem; line-height:1.4; }
+  body.fit table.cmp th, body.fit table.cmp td { min-width:0; padding:5px 5px; word-break:keep-all; overflow-wrap:anywhere; }
+  body.fit table.cmp th.rowh { width:7.5em; min-width:0; }
+  body.fit table.cmp td.pts, body.fit table.cmp th.pts { width:3em; min-width:0; }
+  body.fit main { padding:20px 10px 48px; }
+
+  .printbtn { padding:4px 12px; border:1px solid var(--accent); color:var(--accent); background:#fff; border-radius:5px; cursor:pointer; font:inherit; font-size:.88rem; }
+  @page { size: A4 landscape; margin: 6mm; }
+  @media print {
+    body { background:#fff; font-size:7pt; }
+    nav.tabs, .vbar, .sub#note1 { display:none !important; }
+    main, body.fit main { padding:0 !important; max-width:none; }
+    h1 { font-size:11pt; margin:0 0 2px; } .sub { font-size:7pt; margin:0 0 4px; }
+    h2.group { font-size:9pt; margin:6px 0 2px; }
+    .wrap { overflow:visible !important; max-height:none !important; border:0; }
+    table.cmp { table-layout:fixed !important; width:100% !important; font-size:5.4pt !important; line-height:1.25 !important; }
+    table.cmp th, table.cmp td { min-width:0 !important; padding:1.5px 2px !important; position:static !important; word-break:keep-all; overflow-wrap:anywhere; }
+    table.cmp th.rowh { width:12mm !important; } table.cmp td.pts, table.cmp th.pts { width:6mm !important; }
+    table.cmp thead { display:table-header-group; }
+    table.cmp tr { break-inside:avoid; }
+    table.cmp thead th a, table.cmp thead th span { display:none !important; }
+    * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  }
+
+  td.sm { cursor:help; }
+  body.fit table.cmp td.sm { font-size:.8rem; line-height:1.35; padding:4px 5px; }
+  @media print { table.cmp td.sm { font-size:6.5pt !important; } }
 </style>
 </head>
 <body>
@@ -107,6 +140,7 @@
   <nav class="tabs"><a href="index.html">자료 모니터</a><a href="compare.html" class="on">PQ 기준 비교표</a></nav>
   <h1>PQ(사업수행능력평가) 기준 비교표</h1>
   <p class="sub" id="note"></p>
+  <div class="vbar"><label><input type="checkbox" id="sum" checked> 요약 보기(만점 기준만)</label><label><input type="checkbox" id="fit" checked> 한 화면에 맞춰 보기 (가로 스크롤 없이)</label><span class="regs" id="regs"></span><button class="printbtn" onclick="window.print()">🖨 가로 인쇄 / PDF 저장</button></div>
   <h2 class="group">1. 평가항목별 배점과 만점 기준</h2>
   <p class="sub" id="note1"></p>
   <div class="wrap" id="tbl1"><p class="load-err">불러오는 중…</p></div>
@@ -116,13 +150,14 @@
 </main>
 <script>
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-fetch("pq_compare.json?"+Date.now()).then(r=>r.json()).then(d=>{
+let D=null,SHOW=null;
+function render(){const d=Object.assign({},D,{regions:D.regions.filter(r=>SHOW.has(r.name))});
   document.getElementById("note").textContent=d.scope_note+" (최종 정리 "+d.updated+")";
   const head="<thead><tr><th class='rowh'>항목</th><th class='pts'>배점</th>"+d.regions.map(r=>"<th>"+esc(r.name)+"<br>"+(r.link?"<a href='"+esc(r.link)+"' target='_blank' rel='noopener'>원문 공고</a>":"<span style='font-weight:400;font-size:12px'>원문 파일 제공</span>")+"</th>").join("")+"</tr></thead>";
   let h1="<table class='cmp'>"+head+"<tbody>",g="";
   for(const it of d.items||[]){
     if(it.group!==g){g=it.group;h1+="<tr class='grp'><td colspan='"+(d.regions.length+2)+"'>"+esc(g)+"</td></tr>";}
-    h1+="<tr><th class='rowh'>"+esc(it.label)+"</th><td class='pts'>"+esc(it.pts)+"</td>"+d.regions.map(r=>"<td>"+esc((it.v||{})[r.name]||"-")+"</td>").join("")+"</tr>";
+    h1+="<tr><th class='rowh'>"+esc(it.label)+"</th><td class='pts'>"+esc(it.pts)+"</td>"+d.regions.map(r=>{const full=(it.v||{})[r.name]||"-";const sm=document.getElementById("sum").checked&&it.s&&it.s[r.name];return sm?"<td class='sm' title='"+esc(full).replace(/'/g,"&#39;")+"'>"+esc(sm)+"</td>":"<td>"+esc(full)+"</td>";}).join("")+"</tr>";
   }
   document.getElementById("tbl1").innerHTML=h1+"</tbody></table>";
   document.getElementById("note1").textContent=d.items_note||"";
@@ -130,6 +165,14 @@ fetch("pq_compare.json?"+Date.now()).then(r=>r.json()).then(d=>{
   for(const row of d.rows){h2+="<tr><th class='rowh'>"+esc(row.label)+"</th>"+d.regions.map(r=>"<td>"+esc(r.v[row.key]||"-")+"</td>").join("")+"</tr>";}
   document.getElementById("tbl").innerHTML=h2+"</tbody></table>";
   document.getElementById("pend").innerHTML=(d.pending&&d.pending.length)?"자료 정리 대기: "+d.pending.map(n=>"<span class='chip'>"+esc(n)+"</span>").join("")+(d.pending_note?"<div style='margin-top:6px;font-size:12px'>"+esc(d.pending_note)+"</div>":""):"";
+}
+document.getElementById("sum").onchange=()=>D&&render();
+document.getElementById("fit").onchange=e=>document.body.classList.toggle("fit",e.target.checked);
+document.body.classList.add("fit");
+fetch("pq_compare.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;SHOW=new Set(d.regions.map(r=>r.name));
+  document.getElementById("regs").innerHTML=d.regions.map(r=>"<label><input type='checkbox' data-n='"+esc(r.name)+"' checked>"+esc(r.name.replace(/(특별시|광역시|특별자치도|특별자치시|도)$/,""))+"</label>").join("");
+  document.getElementById("regs").onchange=e=>{const n=e.target.dataset.n;e.target.checked?SHOW.add(n):SHOW.delete(n);render();};
+  render();
 }).catch(()=>{document.getElementById("tbl1").innerHTML="<p class='load-err'>불러오지 못했습니다.</p>"});
 </script>
 </body>
