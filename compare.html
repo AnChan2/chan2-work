@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PQ 기준 비교표</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --ink: #17222b;
+    --muted: #5d6b77;
+    --line: #d5dde3;
+    --bg: #f6f8fa;
+    --panel: #ffffff;
+    --accent: #0b5c8f;
+    --new: #c2410c;
+    --new-bg: #fff1e6;
+    --ok: #1f7a4d;
+    --warn: #9a6700;
+    --err: #b42318;
+    --idle: #6b7782;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+    line-height: 1.55;
+  }
+  main { max-width: 1280px; margin: 0; padding: 32px 28px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: .95rem; }
+  .bar {
+    display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
+    padding: 12px 0; margin-bottom: 8px; border-bottom: 1px solid var(--line);
+    font-size: .92rem;
+  }
+  .bar label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  .bar .spacer { flex: 1; }
+  .summary b { font-variant-numeric: tabular-nums; }
+  details.site {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-top: 8px;
+  }
+  details.site > summary {
+    list-style: none; cursor: pointer;
+    display: grid; grid-template-columns: 9.5em 1fr auto; gap: 4px 14px;
+    align-items: baseline; padding: 12px 14px;
+  }
+  details.site > summary::-webkit-details-marker { display: none; }
+  details.site > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  .name { font-weight: 650; }
+  .latest { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .latest.has-new { color: var(--ink); }
+  .chip {
+    font-size: .78rem; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor;
+    white-space: nowrap;
+  }
+  .chip.ok { color: var(--ok); }
+  .chip.partial, .chip.empty, .chip.stale { color: var(--warn); }
+  .chip.error { color: var(--err); }
+  .chip.pending { color: var(--idle); }
+  .chip.new { color: var(--new); background: var(--new-bg); border-color: var(--new); font-weight: 650; }
+  .detail { padding: 0 14px 14px; border-top: 1px solid var(--line); }
+  .detail .meta { color: var(--muted); font-size: .85rem; margin: 10px 0; }
+  .detail .meta a { color: var(--accent); }
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li {
+    display: grid; grid-template-columns: 6.5em 1fr; gap: 10px;
+    padding: 8px 0; border-bottom: 1px solid var(--line);
+  }
+  ul.items li:last-child { border-bottom: 0; }
+  ul.items time { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
+  ul.items a { color: var(--ink); text-decoration: none; }
+  ul.items a:hover { color: var(--accent); text-decoration: underline; }
+  h2.group { font-size: 1.05rem; margin: 26px 0 4px; } h2.group small { color: var(--muted); font-weight: 400; font-size: .85rem; }
+  .errs { margin: 10px 0 0; padding: 8px 10px; background: #fef3f2; color: var(--err); font-size: .8rem; border-radius: 4px; word-break: break-all; }
+  .empty-msg, .load-err { color: var(--muted); padding: 24px 0; }
+  @media (max-width: 600px) {
+    details.site > summary { grid-template-columns: 1fr auto; }
+    .latest { grid-column: 1 / -1; grid-row: 2; }
+  }
+
+  nav.tabs { display:flex; gap:6px; margin:0 0 18px; border-bottom:1px solid var(--line); }
+  nav.tabs a { padding:8px 14px; color:var(--muted); text-decoration:none; border-bottom:2px solid transparent; margin-bottom:-1px; }
+  nav.tabs a.on { color:var(--accent); border-bottom-color:var(--accent); font-weight:650; }
+  .wrap { overflow:auto; border:1px solid var(--line); border-radius:6px; background:var(--panel); }
+  table.cmp { border-collapse:collapse; width:100%; font-size:.9rem; }
+  table.cmp th, table.cmp td { border-bottom:1px solid var(--line); border-right:1px solid var(--line); padding:10px 12px; vertical-align:top; text-align:left; min-width:15em; }
+  table.cmp th:last-child, table.cmp td:last-child { border-right:0; }
+  table.cmp thead th { background:#eef3f7; position:sticky; top:0; z-index:2; }
+  table.cmp th.rowh { min-width:9em; width:9em; background:#f6f8fa; position:sticky; left:0; z-index:1; font-weight:650; }
+  table.cmp thead th.rowh { z-index:3; }
+  table.cmp td a { color:var(--accent); font-weight:400; font-size:.82rem; }
+  .pend { margin-top:16px; color:var(--muted); font-size:.9rem; }
+  .pend .chip { margin:2px 4px 2px 0; display:inline-block; color:var(--idle); }
+</style>
+</head>
+<body>
+<main>
+  <nav class="tabs"><a href="index.html">자료 모니터</a><a href="compare.html" class="on">PQ 기준 비교표</a></nav>
+  <h1>PQ(사업수행능력평가) 기준 비교표</h1>
+  <p class="sub" id="note"></p>
+  <div class="wrap" id="tbl"><p class="load-err">불러오는 중…</p></div>
+  <p class="pend" id="pend"></p>
+</main>
+<script>
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fetch("pq_compare.json?"+Date.now()).then(r=>r.json()).then(d=>{
+  document.getElementById("note").textContent=d.scope_note+" (최종 정리 "+d.updated+")";
+  let h="<table class='cmp'><thead><tr><th class='rowh'>항목</th>"+d.regions.map(r=>"<th>"+esc(r.name)+"<br><a href='"+esc(r.link)+"' target='_blank' rel='noopener'>원문 공고</a></th>").join("")+"</tr></thead><tbody>";
+  for(const row of d.rows){h+="<tr><th class='rowh'>"+esc(row.label)+"</th>"+d.regions.map(r=>"<td>"+esc(r.v[row.key]||"-")+"</td>").join("")+"</tr>";}
+  document.getElementById("tbl").innerHTML=h+"</tbody></table>";
+  document.getElementById("pend").innerHTML="자료 정리 대기: "+d.pending.map(n=>"<span class='chip'>"+esc(n)+"</span>").join("");
+}).catch(()=>{document.getElementById("tbl").innerHTML="<p class='load-err'>불러오지 못했습니다.</p>"});
+</script>
+</body>
+</html>

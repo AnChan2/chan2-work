@@ -83,10 +83,14 @@
     details.site > summary { grid-template-columns: 1fr auto; }
     .latest { grid-column: 1 / -1; grid-row: 2; }
   }
+  nav.tabs { display:flex; gap:6px; margin:0 0 18px; border-bottom:1px solid var(--line); }
+  nav.tabs a { padding:8px 14px; color:var(--muted); text-decoration:none; border-bottom:2px solid transparent; margin-bottom:-1px; }
+  nav.tabs a.on { color:var(--accent); border-bottom-color:var(--accent); font-weight:650; }
 </style>
 </head>
 <body>
 <main>
+  <nav class="tabs"><a href="index.html" class="on">자료 모니터</a><a href="compare.html">PQ 기준 비교표</a></nav>
   <h1>사업수행능력 세부평가기준 모니터</h1>
   <p class="sub">광역지자체가 올리는 건설엔지니어링사업자 사업수행능력 세부평가기준 관련 게시물을 매일 확인합니다.</p>
 
