@@ -1,6 +1,53 @@
 {
  "sites": [
   {
+   "id": "molit",
+   "name": "국토교통부",
+   "group": "국토교통부",
+   "home": "https://www.molit.go.kr",
+   "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
+   "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
+   "sources": [
+    {
+     "type": "links",
+     "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
+     "keywords": [
+      "건설엔지니어링",
+      "건설기술용역"
+     ],
+     "require": [
+      "세부평가기준"
+     ],
+     "exclude": [
+      "건축사법",
+      "측량"
+     ]
+    },
+    {
+     "type": "links",
+     "url": "https://www.molit.go.kr/USR/law/m_36/lst.jsp?psize=100&lcmspage=1",
+     "keywords": [
+      "사업수행능력 세부평가기준"
+     ],
+     "require": [
+      "건설엔지니어링"
+     ]
+    }
+   ],
+   "seed": [
+    {
+     "title": "건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-387호)",
+     "link": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?lcmspage=1&idx=18604",
+     "date": "2025-07-09"
+    },
+    {
+     "title": "건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-120호)",
+     "link": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?lcmspage=1&idx=18481",
+     "date": "2025-03-13"
+    }
+   ]
+  },
+  {
    "id": "seoul",
    "name": "서울특별시",
    "home": "https://www.seoul.go.kr",
