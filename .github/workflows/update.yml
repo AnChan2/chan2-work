@@ -2,10 +2,9 @@ name: 자료 수집
 
 on:
   schedule:
-    # 하루 3번: 오전 8시, 낮 12시, 오후 4시(한국시간) = 23:00, 03:00, 07:00 UTC
-    - cron: "0 23 * * *"
-    - cron: "0 3 * * *"
-    - cron: "0 7 * * *"
+    # 2시간마다
+    - cron: "17 */2 * * *"
+
   workflow_dispatch: # Actions 탭에서 수동 실행 가능
 
 permissions:
