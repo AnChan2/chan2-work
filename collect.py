@@ -475,8 +475,10 @@ def run_site(site, prev):
         reverse=True,
     )[:MAX_ITEMS]
 
-    if not site.get("sources"):
+    if not site.get("sources") and not site.get("seed"):
         status = "pending"
+    elif not site.get("sources"):
+        status = "ok"  # 수동 등록(seed)만 있는 곳
     elif errors and ok_sources == 0:
         status = "stale" if (prev or {}).get("last_success") else "error"
     elif errors:

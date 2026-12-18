@@ -95,6 +95,9 @@
   table.cmp th.rowh { min-width:9em; width:9em; background:#f6f8fa; position:sticky; left:0; z-index:1; font-weight:650; }
   table.cmp thead th.rowh { z-index:3; }
   table.cmp td a { color:var(--accent); font-weight:400; font-size:.82rem; }
+  table.cmp td.pts { min-width:4.5em; width:4.5em; text-align:center; font-weight:650; }
+  table.cmp th.pts { min-width:4.5em; width:4.5em; text-align:center; }
+  table.cmp tr.grp td { background:#e6eef5; font-weight:650; min-width:0; }
   .pend { margin-top:16px; color:var(--muted); font-size:.9rem; }
   .pend .chip { margin:2px 4px 2px 0; display:inline-block; color:var(--idle); }
 </style>
@@ -104,18 +107,30 @@
   <nav class="tabs"><a href="index.html">자료 모니터</a><a href="compare.html" class="on">PQ 기준 비교표</a></nav>
   <h1>PQ(사업수행능력평가) 기준 비교표</h1>
   <p class="sub" id="note"></p>
-  <div class="wrap" id="tbl"><p class="load-err">불러오는 중…</p></div>
+  <h2 class="group">1. 평가항목별 배점과 만점 기준</h2>
+  <p class="sub" id="note1"></p>
+  <div class="wrap" id="tbl1"><p class="load-err">불러오는 중…</p></div>
+  <h2 class="group">2. 적용 범위·적격 기준·실적 인정 방식</h2>
+  <div class="wrap" id="tbl"></div>
   <p class="pend" id="pend"></p>
 </main>
 <script>
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 fetch("pq_compare.json?"+Date.now()).then(r=>r.json()).then(d=>{
   document.getElementById("note").textContent=d.scope_note+" (최종 정리 "+d.updated+")";
-  let h="<table class='cmp'><thead><tr><th class='rowh'>항목</th>"+d.regions.map(r=>"<th>"+esc(r.name)+"<br><a href='"+esc(r.link)+"' target='_blank' rel='noopener'>원문 공고</a></th>").join("")+"</tr></thead><tbody>";
-  for(const row of d.rows){h+="<tr><th class='rowh'>"+esc(row.label)+"</th>"+d.regions.map(r=>"<td>"+esc(r.v[row.key]||"-")+"</td>").join("")+"</tr>";}
-  document.getElementById("tbl").innerHTML=h+"</tbody></table>";
-  document.getElementById("pend").innerHTML="자료 정리 대기: "+d.pending.map(n=>"<span class='chip'>"+esc(n)+"</span>").join("");
-}).catch(()=>{document.getElementById("tbl").innerHTML="<p class='load-err'>불러오지 못했습니다.</p>"});
+  const head="<thead><tr><th class='rowh'>항목</th><th class='pts'>배점</th>"+d.regions.map(r=>"<th>"+esc(r.name)+"<br>"+(r.link?"<a href='"+esc(r.link)+"' target='_blank' rel='noopener'>원문 공고</a>":"<span style='font-weight:400;font-size:12px'>원문 파일 제공</span>")+"</th>").join("")+"</tr></thead>";
+  let h1="<table class='cmp'>"+head+"<tbody>",g="";
+  for(const it of d.items||[]){
+    if(it.group!==g){g=it.group;h1+="<tr class='grp'><td colspan='"+(d.regions.length+2)+"'>"+esc(g)+"</td></tr>";}
+    h1+="<tr><th class='rowh'>"+esc(it.label)+"</th><td class='pts'>"+esc(it.pts)+"</td>"+d.regions.map(r=>"<td>"+esc((it.v||{})[r.name]||"-")+"</td>").join("")+"</tr>";
+  }
+  document.getElementById("tbl1").innerHTML=h1+"</tbody></table>";
+  document.getElementById("note1").textContent=d.items_note||"";
+  let h2="<table class='cmp'>"+head.replace("<th class='pts'>배점</th>","")+"<tbody>";
+  for(const row of d.rows){h2+="<tr><th class='rowh'>"+esc(row.label)+"</th>"+d.regions.map(r=>"<td>"+esc(r.v[row.key]||"-")+"</td>").join("")+"</tr>";}
+  document.getElementById("tbl").innerHTML=h2+"</tbody></table>";
+  document.getElementById("pend").innerHTML=(d.pending&&d.pending.length)?"자료 정리 대기: "+d.pending.map(n=>"<span class='chip'>"+esc(n)+"</span>").join("")+(d.pending_note?"<div style='margin-top:6px;font-size:12px'>"+esc(d.pending_note)+"</div>":""):"";
+}).catch(()=>{document.getElementById("tbl1").innerHTML="<p class='load-err'>불러오지 못했습니다.</p>"});
 </script>
 </body>
 </html>
