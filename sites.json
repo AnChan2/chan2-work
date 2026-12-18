@@ -7,6 +7,28 @@
    "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
    "sources": [
     {
+     "type": "json_list",
+     "url": "https://seoulboard.seoul.go.kr/front/bbs.json?bbsNo=14810&cmd=list&curPage={page}",
+     "pages": 3,
+     "list_keys": [
+      "noticeListVO",
+      "listVO"
+     ],
+     "link_template": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability#view/{id}",
+     "keywords": [
+      "세부평가기준"
+     ],
+     "exclude": [
+      "(안)",
+      "의견수렴",
+      "면접",
+      "업무중복도",
+      "결과",
+      "수행실적평가서",
+      "행정예고"
+     ]
+    },
+    {
      "type": "feed",
      "urls": [
       "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
@@ -77,7 +99,8 @@
      ]
     }
    ],
-   "group": "광역지자체"
+   "group": "광역지자체",
+   "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)"
   },
   {
    "id": "busan",

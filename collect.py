@@ -7,6 +7,7 @@
 - hash  : 페이지 내용을 해시로 저장해 바뀌었는지만 감지한다.
 """
 import hashlib
+import html as htmllib
 import json
 import re
 import sys
@@ -337,6 +338,41 @@ def from_table_rows(src):
     return found, errors
 
 
+def from_json_list(src):
+    """서울시 게시판처럼 JSON 으로 목록을 주는 곳. url 의 {page} 를 쪽수로 바꾼다."""
+    found, errors = [], []
+    seen = set()
+    for page in range(1, src.get("pages", 3) + 1):
+        url = src["url"].replace("{page}", str(page))
+        try:
+            r = get(url, src.get("verify", True))
+            data = r.json()
+        except Exception as ex:
+            errors.append(f"{url} -> {ex}")
+            break
+        rows = []
+        for key in src.get("list_keys", ["listVO"]):
+            box = data.get(key) or {}
+            rows += box.get("listObject") or []
+        if not rows:
+            break
+        for o in rows:
+            num = str(o.get(src.get("id_field", "nttNo")))
+            if num in seen:
+                continue
+            seen.add(num)
+            title = " ".join(htmllib.unescape(str(o.get(src.get("title_field", "sj"), ""))).split())
+            ms = o.get(src.get("date_field", "beginDttm"))
+            try:
+                date = datetime.fromtimestamp(int(ms) / 1000, timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+            except Exception:
+                date = ""
+            link = src.get("link_template", src.get("link", src["url"])).replace("{id}", num)
+            if passes(title, src):
+                found.append({"id": link, "title": title, "link": link, "date": date})
+    return found, errors
+
+
 def from_hash(src):
     url = src["url"]
     r = get(url, src.get("verify", True))
@@ -371,6 +407,8 @@ def run_site(site, prev):
                 its, errs = from_links(src)
             elif kind == "citynet":
                 its, errs = from_citynet(src)
+            elif kind == "json_list":
+                its, errs = from_json_list(src)
             elif kind == "table_rows":
                 its, errs = from_table_rows(src)
             elif kind == "attach_list":
