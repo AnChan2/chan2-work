@@ -344,26 +344,83 @@
    "id": "gyeonggi",
    "name": "경기도",
    "home": "https://www.gg.go.kr",
-   "note": "고시·공고 게시판",
+   "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
    "sources": [
     {
-     "type": "links",
-     "url": "https://www.gg.go.kr/bbs/board.do?bsIdx=469&menuId=1547",
-     "keywords": [
-      "세부평가기준"
+     "type": "json_list",
+     "url": "https://www.gg.go.kr/ajax/board/getList.do",
+     "pages": 1,
+     "post": {
+      "bsIdx": "469",
+      "bcIdx": "",
+      "menuId": "1547",
+      "isManager": "false",
+      "isCharge": "false",
+      "keyfield": "SUBJECT",
+      "keyword": "건설엔지니어링사업자 사업수행능력 세부평가기준",
+      "sdate": "",
+      "edate": "",
+      "page": "{page}",
+      "length": "50"
+     },
+     "list_keys": [
+      "items"
      ],
-     "require": [
+     "id_field": "B_IDX",
+     "title_field": "SUBJECT",
+     "date_field": "WRITE_DATE2",
+     "link_template": "https://www.gg.go.kr/bbs/boardView.do?bIdx={id}&bsIdx=469&menuId=1547",
+     "keywords": [
       "세부평가기준"
      ],
      "exclude": [
       "(안)",
       "의견수렴",
+      "개정안",
+      "공람",
       "면접",
       "업무중복도",
       "결과",
       "수행실적평가서"
+     ]
+    },
+    {
+     "type": "json_list",
+     "url": "https://www.gg.go.kr/ajax/board/getList.do",
+     "pages": 1,
+     "post": {
+      "bsIdx": "469",
+      "bcIdx": "",
+      "menuId": "1547",
+      "isManager": "false",
+      "isCharge": "false",
+      "keyfield": "SUBJECT",
+      "keyword": "건설엔지니어링사업자 사업수행능력평가 세부평가기준",
+      "sdate": "",
+      "edate": "",
+      "page": "{page}",
+      "length": "50"
+     },
+     "list_keys": [
+      "items"
      ],
-     "link_regex": "boardView\\.do"
+     "id_field": "B_IDX",
+     "title_field": "SUBJECT",
+     "date_field": "WRITE_DATE2",
+     "link_template": "https://www.gg.go.kr/bbs/boardView.do?bIdx={id}&bsIdx=469&menuId=1547",
+     "keywords": [
+      "세부평가기준"
+     ],
+     "exclude": [
+      "(안)",
+      "의견수렴",
+      "개정안",
+      "공람",
+      "면접",
+      "업무중복도",
+      "결과",
+      "수행실적평가서"
+     ]
     }
    ],
    "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",

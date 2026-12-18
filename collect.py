@@ -94,13 +94,13 @@ def get(url, verify=True, tries=3):
     raise last
 
 
-def post(url, data, verify=True, tries=2):
+def post(url, data, verify=True, tries=2, extra=None):
     """검색 양식을 POST로 보내야 하는 사이트용."""
     check_host(url)
     last = None
     for n in range(tries):
         try:
-            r = requests.post(url, data=data, headers=HEADERS, timeout=(8, TIMEOUT), verify=verify)
+            r = requests.post(url, data=data, headers={**HEADERS, **(extra or {})}, timeout=(8, TIMEOUT), verify=verify)
             r.raise_for_status()
             if not r.encoding or r.encoding.lower() == "iso-8859-1":
                 r.encoding = r.apparent_encoding
@@ -339,21 +339,28 @@ def from_table_rows(src):
 
 
 def from_json_list(src):
-    """서울시 게시판처럼 JSON 으로 목록을 주는 곳. url 의 {page} 를 쪽수로 바꾼다."""
+    """JSON 으로 목록을 주는 게시판(서울시, 경기도 등). url 의 {page} 를 쪽수로 바꾼다.
+    post 가 있으면 POST 로 보내고, 값 안의 {page} 도 쪽수로 바꾼다."""
     found, errors = [], []
     seen = set()
-    for page in range(1, src.get("pages", 3) + 1):
+    for page in range(1, src.get("pages", 1) + 1):
         url = src["url"].replace("{page}", str(page))
         try:
-            r = get(url, src.get("verify", True))
+            if src.get("post") is not None:
+                data = {k: str(v).replace("{page}", str(page)) for k, v in src["post"].items()}
+                r = post(url, data, src.get("verify", True), extra={"X-Requested-With": "XMLHttpRequest", "Referer": src.get("referer", url)})
+            else:
+                r = get(url, src.get("verify", True))
             data = r.json()
         except Exception as ex:
             errors.append(f"{url} -> {ex}")
             break
         rows = []
         for key in src.get("list_keys", ["listVO"]):
-            box = data.get(key) or {}
-            rows += box.get("listObject") or []
+            box = data.get(key) or []
+            if isinstance(box, dict):
+                box = box.get("listObject") or []
+            rows += box
         if not rows:
             break
         for o in rows:
@@ -362,9 +369,13 @@ def from_json_list(src):
                 continue
             seen.add(num)
             title = " ".join(htmllib.unescape(str(o.get(src.get("title_field", "sj"), ""))).split())
-            ms = o.get(src.get("date_field", "beginDttm"))
+            val = o.get(src.get("date_field", "beginDttm"))
+            date = ""
             try:
-                date = datetime.fromtimestamp(int(ms) / 1000, timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+                if isinstance(val, str) and "-" in val:
+                    date = val[:10]
+                else:
+                    date = datetime.fromtimestamp(int(val) / 1000, timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
             except Exception:
                 date = ""
             link = src.get("link_template", src.get("link", src["url"])).replace("{id}", num)
