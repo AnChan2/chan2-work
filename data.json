@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:49+09:00",
+  "updated_at": "2026-12-20T01:54+09:00",
   "sites": [
     {
       "id": "molit",
@@ -8,8 +8,8 @@
       "home": "https://www.molit.go.kr",
       "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:52+09:00",
+      "last_success": "2026-12-20T01:52+09:00",
       "errors": [],
       "items": [
         {
@@ -102,8 +102,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:52+09:00",
+      "last_success": "2026-12-20T01:52+09:00",
       "errors": [],
       "items": [
         {
@@ -316,10 +316,10 @@
       "home": "https://www.busan.go.kr",
       "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "status": "stale",
-      "checked_at": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
       "last_success": "2026-12-16T09:29+09:00",
       "errors": [
-        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f631c7c5cd0>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
+        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7fdd226ea750>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -364,10 +364,10 @@
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "stale",
-      "checked_at": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
       "last_success": "2026-12-19T19:48+09:00",
       "errors": [
-        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7f631b28a7b0>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
+        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7fdd2270a4e0>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -427,10 +427,12 @@
       "url": "https://www.incheon.go.kr/build/BU050203",
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
-      "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
-      "errors": [],
+      "status": "partial",
+      "checked_at": "2026-12-20T01:53+09:00",
+      "last_success": "2026-12-20T01:53+09:00",
+      "errors": [
+        "https://www.incheon.go.kr/build/BU050203?curPage=5 -> HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /build/BU050203?curPage=5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7fdd22888890>, 'Connection to www.incheon.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.incheon.go.kr/build/BU050203/2163403",
@@ -458,7 +460,7 @@
       "home": "https://www.gwangju.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -471,8 +473,8 @@
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
+      "last_success": "2026-12-20T01:53+09:00",
       "errors": [],
       "items": [
         {
@@ -556,10 +558,12 @@
       "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
-      "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-20T01:53+09:00",
       "last_success": "2026-12-19T23:48+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000 -> HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Read timed out. (read timeout=8)"
+      ],
       "items": [
         {
           "id": "https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A",
@@ -619,7 +623,7 @@
       "home": "https://www.sejong.go.kr",
       "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -632,8 +636,8 @@
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
       "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
+      "last_success": "2026-12-20T01:53+09:00",
       "errors": [],
       "items": [
         {
@@ -726,8 +730,8 @@
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:53+09:00",
+      "last_success": "2026-12-20T01:53+09:00",
       "errors": [],
       "items": [
         {
@@ -756,8 +760,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:48+09:00",
-      "last_success": "2026-12-19T23:48+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -786,8 +790,8 @@
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (목록 주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:49+09:00",
-      "last_success": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -808,8 +812,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시",
       "status": "ok",
-      "checked_at": "2026-12-19T23:49+09:00",
-      "last_success": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -830,7 +834,7 @@
       "home": "https://www.jeonnam.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": "2026-12-16T12:40+09:00",
       "errors": [],
       "items": [
@@ -860,7 +864,7 @@
       "home": "https://www.gb.go.kr",
       "note": "알림마당 > 공고 (목록 주소 추정)",
       "status": "stale",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": "2026-12-17T16:47+09:00",
       "errors": [
         "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1 -> 404 Client Error: Not Found for url: https://www.gb.go.kr/?ref=/Main/page.do&mnu_uid=6786"
@@ -884,8 +888,8 @@
       "home": "https://www.gyeongnam.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:49+09:00",
-      "last_success": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -938,8 +942,8 @@
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:49+09:00",
-      "last_success": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -976,8 +980,8 @@
       "home": "https://www.lh.or.kr",
       "note": "전자조달 자료실 — 두 지침의 최신 개정분",
       "status": "ok",
-      "checked_at": "2026-12-19T23:49+09:00",
-      "last_success": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -1022,8 +1026,8 @@
       "home": "https://www.gh.or.kr",
       "note": "공지사항 제목 검색 (개정안 의견조회 포함)",
       "status": "ok",
-      "checked_at": "2026-12-19T23:49+09:00",
-      "last_success": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
+      "last_success": "2026-12-20T01:54+09:00",
       "errors": [],
       "items": [
         {
@@ -1092,7 +1096,7 @@
       "home": "https://www.i-sh.co.kr",
       "note": "서울시 투자·출연기관은 서울시 세부평가기준을 따름(자체 게시판 없음)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1105,7 +1109,7 @@
       "home": "https://www.ih.co.kr",
       "note": "용역별 세부평가기준을 입찰공고에 게시(상시 기준은 인천시 고시 적용)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1118,7 +1122,7 @@
       "home": "https://www.bmc.busan.kr",
       "note": "입찰공고가 나라장터로 연결되고 자체 평가기준 게시판은 없음(홈페이지 직접 확인)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1131,7 +1135,7 @@
       "home": "https://www.dudc.or.kr",
       "note": "공지사항에 용역별 세부평가기준만 게시(상시 기준 없음, 홈페이지 직접 확인)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1144,7 +1148,7 @@
       "home": "http://www.gmcc.co.kr",
       "note": "용역별 평가기준을 공고와 함께 게시(상시 기준 확인 못 함, 광주·전남 통합 전)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1157,7 +1161,7 @@
       "home": "https://www.dcco.kr",
       "note": "공지사항에 용역별 평가자료만 확인(상시 기준 확인 못 함)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1170,7 +1174,7 @@
       "home": "https://www.umca.co.kr",
       "note": "공지사항에 용역별 세부평가기준(안)만 게시(상시 기준 확인 못 함)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1183,7 +1187,7 @@
       "home": "https://www.ex.co.kr",
       "note": "전자조달 > 고객광장 > 자료실 > 용역에 사업수행능력 평가기준 다수 게시(자바스크립트 화면이라 자동 수집 불가, 링크만 제공)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1196,7 +1200,7 @@
       "home": "https://www.kwater.or.kr",
       "note": "자체 기준 게시판 없음(입찰 공지만 있음)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1209,10 +1213,10 @@
       "home": "https://www.kr.or.kr",
       "note": "KR전자조달 자료실 — 계약기준(사업수행능력 평가기준)",
       "status": "stale",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": "2026-12-19T22:04+09:00",
       "errors": [
-        "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000&pageIndex=1 -> HTTPSConnectionPool(host='ebid.kr.or.kr', port=443): Max retries exceeded with url: /spt/bbs/pdsList.do?menuNo=64000&pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ebid.kr.or.kr', port=443) at 0x7f631a9d0e00>, 'Connection to ebid.kr.or.kr timed out. (connect timeout=8)'))"
+        "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000&pageIndex=1 -> HTTPSConnectionPool(host='ebid.kr.or.kr', port=443): Max retries exceeded with url: /spt/bbs/pdsList.do?menuNo=64000&pageIndex=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ebid.kr.or.kr', port=443) at 0x7fdd22006ab0>, 'Connection to ebid.kr.or.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -1345,7 +1349,7 @@
       "home": "https://www.korail.com",
       "note": "코레일 전자조달 > 규정서식(용역·심사기준)에 평가기준 다수 게시. 서버가 자동 수집을 막아 링크만 제공",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1358,7 +1362,7 @@
       "home": "https://www.ekr.or.kr",
       "note": "자체 기준 없음 — 조달청 건설엔지니어링사업자 사업수행능력 세부평가기준 적용",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1371,7 +1375,7 @@
       "home": "https://www.keco.or.kr",
       "note": "자체 기준 게시판 없음(입찰자료 게시판에 평가기준 없음)",
       "status": "pending",
-      "checked_at": "2026-12-19T23:49+09:00",
+      "checked_at": "2026-12-20T01:54+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
