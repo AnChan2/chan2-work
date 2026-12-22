@@ -1,36 +1,46 @@
-name: 자료 수집
+name: 자료 수집 (내 PC)
 
+# GitHub 서버 접속을 막는 사이트(부산광역시·iH·광주도시공사)를 내 PC에서 수집한다.
+# 내 PC에 self-hosted runner를 설치해 두어야 하고, PC가 켜져 있는 동안 2시간마다 실행된다.
+# PC가 꺼져 있으면 켜질 때 가장 최근 1건이 실행된다.
 on:
   schedule:
-    # 2시간마다
-    - cron: "17 */2 * * *"
-
-  workflow_dispatch: # Actions 탭에서 수동 실행 가능
+    - cron: "47 */2 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
 jobs:
-  collect:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+  collect-local:
+    runs-on: self-hosted
+    timeout-minutes: 30
+    env:
+      COLLECT_MODE: local
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
-      - run: pip install -r requirements.txt
+      - run: python -m pip install -r requirements.txt
 
       - name: 수집 실행
         run: python collect.py
 
       - name: 바뀐 data.json 저장
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "local-runner[bot]"
+          git config user.email "local-runner[bot]@users.noreply.github.com"
           git add data.json debug
-          git diff --cached --quiet || git commit -m "자료 갱신 $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "자료 갱신(내 PC) $(date -u +%F\ %H:%M)"
+          git pull --rebase -q || true
           git push
