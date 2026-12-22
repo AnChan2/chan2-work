@@ -170,7 +170,8 @@ const isNew=(i)=>!i.baseline&&i.first_seen&&(state.now-Date.parse(i.first_seen+"
 const fd=d=>d?d.replace(/-/g,"."):"날짜 없음";
 function fmtT(s){const m=/(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(s||"");return m?`${+m[2]}월 ${+m[3]}일 ${m[4]}:${m[5]}`:"-"}
 async function load(){try{const r=await fetch("data.json",{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();if(!d||!d.sites)throw 0;return d}catch(e){state.sample=true;return sampleData()}}
-const sites=()=>state.data.sites.map(s=>({...s,items:s.items||[],nw:(s.items||[]).filter(isNew)}));
+const EXCL=/환경\s*영향|감리|건설\s*사업\s*관리/;
+const sites=()=>state.data.sites.map(s=>{const items=(s.items||[]).filter(i=>!EXCL.test(i.title||""));return {...s,items,nw:items.filter(isNew)}});
 
 function renderTop(S){
   const upd=state.data.updated_at||"",age=(state.now-Date.parse(upd))/36e5;

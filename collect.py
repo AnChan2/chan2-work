@@ -25,6 +25,8 @@ KST = timezone(timedelta(hours=9))
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; site-dashboard/1.0)"}
 TIMEOUT = 25
 MAX_ITEMS = 200
+# 사용자가 필요 없다고 한 분야(환경영향평가·감리·건설사업관리)는 제목에 포함되면 수집 결과에서 뺀다.
+EXCLUDE_TITLE = re.compile(r"환경\s*영향|감리|건설\s*사업\s*관리")
 
 
 def is_old_date(d, days=45):
@@ -607,6 +609,12 @@ def run_site(site, prev):
         except Exception as ex:
             errors.append(f"{src.get('url') or src.get('urls')} -> {ex}")
 
+    # 제외 분야 제거(이미 쌓인 항목 포함). 페이지 변경 감지용 hash 항목은 그대로 둔다.
+    fetched = [it for it in fetched if not EXCLUDE_TITLE.search(it.get("title") or "")]
+    merged = {
+        k: v for k, v in merged.items()
+        if k.startswith("hash:") or not EXCLUDE_TITLE.search(v.get("title") or "")
+    }
     filters = [x for x in site.get("sources", []) if x["type"] != "hash"]
     if filters:
         merged = {
