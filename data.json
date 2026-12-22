@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:32+09:00",
+  "updated_at": "2026-12-23T06:00+09:00",
   "sites": [
     {
       "id": "molit",
@@ -7,10 +7,13 @@
       "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
       "home": "https://www.molit.go.kr",
       "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:09+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:57+09:00",
       "last_success": "2026-12-23T04:09+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y -> HTTPSConnectionPool(host='www.molit.go.kr', port=443): Max retries exceeded with url: /USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.molit.go.kr', port=443) at 0x7f16ac232900>, 'Connection to www.molit.go.kr timed out. (connect timeout=8)'))",
+        "https://www.molit.go.kr/USR/law/m_36/lst.jsp?psize=100&lcmspage=1 -> www.molit.go.kr 접속 불가(이번 실행에서 이미 실패)"
+      ],
       "items": [
         {
           "id": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&psize=10&srch_usr_titl=Y&lcmspage=1&idx=18604",
@@ -103,8 +106,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)",
       "status": "ok",
-      "checked_at": "2026-12-23T04:09+09:00",
-      "last_success": "2026-12-23T04:09+09:00",
+      "checked_at": "2026-12-23T05:57+09:00",
+      "last_success": "2026-12-23T05:57+09:00",
       "errors": [],
       "items": [
         {
@@ -474,10 +477,10 @@
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "stale",
-      "checked_at": "2026-12-23T04:09+09:00",
+      "checked_at": "2026-12-23T05:57+09:00",
       "last_success": "2026-12-22T15:53+09:00",
       "errors": [
-        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7f9a72f849e0>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
+        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7f16abcdb740>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -530,10 +533,16 @@
       "url": "https://www.incheon.go.kr/build/BU050203",
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:57+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.incheon.go.kr/build/BU050203?curPage=1 -> HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /build/BU050203?curPage=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f16abafc050>, 'Connection to www.incheon.go.kr timed out. (connect timeout=8)'))",
+        "https://www.incheon.go.kr/build/BU050203?curPage=2 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.incheon.go.kr/build/BU050203?curPage=3 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.incheon.go.kr/build/BU050203?curPage=4 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.incheon.go.kr/build/BU050203?curPage=5 -> www.incheon.go.kr 접속 불가(이번 실행에서 이미 실패)"
+      ],
       "items": [
         {
           "id": "https://www.incheon.go.kr/build/BU050203/2163403",
@@ -642,10 +651,12 @@
       "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:58+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Max retries exceeded with url: /drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.daejeon.go.kr', port=443) at 0x7f16abcdb350>, 'Connection to www.daejeon.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.daejeon.go.kr/drh/drhGosiView.do?gosigbn=A&sno=53180&menuSeq=1908",
@@ -720,9 +731,7 @@
           "baseline": true
         }
       ],
-      "hidden": [
-        "「대전광역시 건설엔지니어링사업자 사업수행능력 세부평가기준」일부개정(안) 의견수렴 공고"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -731,10 +740,12 @@
       "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:58+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000 -> HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Max retries exceeded with url: /u/rep/transfer/notice/list.ulsan?mId=001004002000000000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ulsan.go.kr', port=443) at 0x7f16abafc470>, 'Connection to www.ulsan.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.ulsan.go.kr/u/rep/transfer/notice/47323.ulsan?mId=001004002000000000&gosiGbn=A",
@@ -794,10 +805,13 @@
       "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do",
       "home": "https://www.sejong.go.kr",
       "note": "세종소식 > 고시/공고 (일반공고·고시, 제목 '세부평가기준' 검색). 상·하수도분야 기준과 용역별 공고(예: 세종 스마트 국가산단 기반시설 기본 및 실시설계 2026-03) 확인",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:58+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do -> 502 Server Error: Bad Gateway for url: https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do",
+        "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030302/C1_2/list.do -> 502 Server Error: Bad Gateway for url: https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030302/C1_2/list.do"
+      ],
       "items": [
         {
           "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=68776",
@@ -832,26 +846,7 @@
           "baseline": true
         }
       ],
-      "hidden": [
-        "○○비행장 통합 이전사업 건설사업관리용역 사업수행능력 세부평가기준 공고",
-        "○○비행장 통합 이전사업 기본 및 실시설계용역 사업수행능력 세부평가기준 공고",
-        "김종서장군 역사테마공원 조성사업 기본 및 실시설계용역 사업수행능력 세부평가기준 공고",
-        "상하수도분야 건설사업관리용역사업자 사업수행능력평가서(PQ) 및 기술인평가서(SOQ) 세부평가기준 공고",
-        "상하수도분야 설계 등 용역업자의 사업수행능력 세부평가기준 공고",
-        "성능평가,정밀안전점검 및 정밀안전진단 용역(1억이상 적용) 사업수행능력 세부평가기준 변경공고",
-        "세종특별자치시 상・하수도분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준",
-        "세종특별자치시 상수도관망 기술진단 사업수행능력 세부평가기준 공고",
-        "세종특별자치시 상하수도분야 건설사업관리용역사업자 사업수행능력 세부평가기준 공고",
-        "세종특별자치시 상하수도분야 건설사업관리용역사업자 사업수행능력 세부평가기준 변경공고",
-        "세종특별자치시 상하수도분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준 공고",
-        "세종특별자치시 하천분야 설계 등 용역업자 사업수행능력 세부평가기준 일부개정 공고",
-        "스마트그린산단 진입도로 개설사업 기본 및 실시설계용역 사업수행능력평가서 세부평가기준 공고",
-        "조치원 동서연결도로 건설사업 기본 및 실시설계용역 용역업자 사업수행능력 세부평가기준 공고",
-        "조치원 동서연결도로 건설사업 기본 및 실시설계용역 용역업자 사업수행능력 세부평가기준 정정공고",
-        "조치원 동서연결도로 건설사업 기본 및 실시설계용역 용역업자 사업수행능력 세부평가기준(안) 공고",
-        "조치원 서북부지구 도시개발사업 감독권한대행 등 건설사업관리용역업자 사업수행능력 세부평가기준 공고",
-        "하수관로정비사업 기본 및 실시설계용역 사업수행능력평가서(PQ) 및 기술인평가서(SOQ) 세부평가기준 공고(정정)"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -860,10 +855,13 @@
       "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:58+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.gg.go.kr/ajax/board/getList.do -> HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /ajax/board/getList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7f16abafdca0>, 'Connection to www.gg.go.kr timed out. (connect timeout=8)'))",
+        "https://www.gg.go.kr/ajax/board/getList.do -> www.gg.go.kr 접속 불가(이번 실행에서 이미 실패)"
+      ],
       "items": [
         {
           "id": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547",
@@ -914,14 +912,7 @@
           "baseline": true
         }
       ],
-      "hidden": [
-        "「경기도 건설엔지니어링사업자 사업수행능력 세부평가기준」 개정안 의견수렴 공고",
-        "「경기도 건설엔지니어링사업자 사업수행능력 세부평가기준」일부개정안 의견수렴 공고",
-        "「경기도 도로터널관리분야 건설엔지니어링사업자 사업수행능력 세부평가기준」개정 공고",
-        "「경기도 도로터널관리분야 건설엔지니어링사업자 사업수행능력평가 세부평가기준」 개정 공고(정정)",
-        "경기도 도로터널관리분야 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
-        "경기도 도로터널관리분야 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(정정)"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -930,10 +921,12 @@
       "url": "https://state.gwd.go.kr/portal/bulletin/notification",
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (제목 '세부평가기준' 검색, 링크가 자바스크립트라 행 단위로 읽음)",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:58+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://state.gwd.go.kr/portal/bulletin/notification?pageIndex=1&recordCountPerPage=50&searchFromDate=2020-01-01&searchToDate=2030-12-31&searchCondition=TITLE&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='state.gwd.go.kr', port=443): Max retries exceeded with url: /portal/bulletin/notification?pageIndex=1&recordCountPerPage=50&searchFromDate=2020-01-01&searchToDate=2030-12-31&searchCondition=TITLE&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='state.gwd.go.kr', port=443) at 0x7f16abcdbe60>, 'Connection to state.gwd.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://state.gwd.go.kr/portal/bulletin/notification#263343",
@@ -992,25 +985,7 @@
           "baseline": true
         }
       ],
-      "hidden": [
-        "2021년 하반기 위임국도 도로유지관리 건설사업관리용역 세부평가기준(안) 공개",
-        "2022 강원세계산림엑스포 기본 및 실시설계 용역 사업수행능력 세부평가기준(안) 의견수렴 공고",
-        "22년 급경사지 붕괴위험지역 정비사업(현암, 계촌4) 건설사업관리용역 사업수행능력 세부평가기준(안) 공개",
-        "『강원 항만시설물 유지관리 중장기 사업계획수립 용역』사업수행능력 세부평가기준(안) 의견수렴",
-        "강원도 건설사업관리 용역업자의 사업수행능력 세부평가기준 개정 고시",
-        "강원도 건설사업관리용역사업자의 사업수행능력 세부평가기준 개정 고시",
-        "강원특별자치도 건설사업관리용역사업자의 사업수행능력 세부평가기준 개정 고시",
-        "강원특별자치도 신청사 건립공사 공사감독자 배치기준(안) 및 사업수행능력 세부평가기준(안) 공고",
-        "건설사업관리용역 사업수행능력 세부평가기준(안) 의견수렴",
-        "사업수행능력 세부평가기준(안) 공개 (강릉지소 유지보수사업 감독권한대행 등 통합건설사업관리용역)",
-        "사업수행능력 세부평가기준(안) 공개(강릉지소 지방도유지보수 감독권한대행 등 통합건설사업관리용역)",
-        "사업수행능력 세부평가기준(안) 공개(지방도 유지보수사업 감독권한대행 등 통합건설사업관리용역)",
-        "사업수행능력 세부평가기준(안) 의견 수렴(북부지소 지방도유지보수 감독권한대행 등 통합건설사업관리용역 외 1건)",
-        "사업수행능력 세부평가기준(안) 의견수렴",
-        "위임국도 도로유지보수사업감독권한대행 등 통합관리용역 세부평가기준(안)공개",
-        "주문진항 정비사업(3차 재협의) 사후환경영향조사용역(운영시) 사업수행능력 세부평가기준 확정 공고",
-        "지방도유지보수사업 감독권한대행 등 통합건설사업관리용역 사업수행능력 세부평가기준(안) 의견수렴"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -1020,8 +995,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (제목 '세부평가기준' 검색, 분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
-      "last_success": "2026-12-23T04:10+09:00",
+      "checked_at": "2026-12-23T05:58+09:00",
+      "last_success": "2026-12-23T05:58+09:00",
       "errors": [],
       "items": [
         {
@@ -1153,10 +1128,12 @@
       "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (제목 '세부평가기준' 검색, 2020년~)",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:59+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487&pageIndex=1&cl1CdValue=&sdate=2020-01-01&edate=2030-12-31&searchCnd=1&searchWrd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&pageUnit=30 -> HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /cnportal/province/province/list.do?menuNo=500487&pageIndex=1&cl1CdValue=&sdate=2020-01-01&edate=2030-12-31&searchCnd=1&searchWrd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&pageUnit=30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x7f16ac062e40>, 'Connection to www.chungnam.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.chungnam.go.kr/cnportal/province/province/view.do?nttId=2156574&menuNo=500487&searchWrd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&sdate=2020-01-01&edate=2030-12-31",
@@ -1231,29 +1208,7 @@
           "baseline": true
         }
       ],
-      "hidden": [
-        "교량 및 터널분야 정밀안전점검 및 정밀안전진단 사업수행능력 세부평가기준(안) 공고",
-        "대천항 북방파제 준설토투기장 조성사업 사후환경영향조사용역 사업수행능력 세부평가기준(안) 공고",
-        "덕산도립공원 공원계획 타당성조사 및 변경 용역 사업수행능력 세부평가기준(안) 공고",
-        "도로분야 건설사업관리용역 사업수행능력 세부평가기준 의견수렴 공고",
-        "도시·지역계획 및 도시개발분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준(안) 공고",
-        "충남도립파크골프장 기본 및 실시설계용역 사업수행능력 세부평가기준(안) 공고",
-        "충청남도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(상하수도분야)",
-        "충청남도 건축분야 건설사업관리업무 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고",
-        "충청남도 건축분야 건설사업관리업무 건설엔지니어링사업자 사업수행능력 세부평가기준(안) 공고",
-        "충청남도 도로건설관리계획 수립용역 사업수행능력 세부평가기준 공고",
-        "충청남도 도로건설관리계획 수립용역 사업수행능력 세부평가기준(안) 의견 수렴 공고",
-        "충청남도 도로분야 환경영향평가업자의 사업수행능력 세부평가기준 개정 공고",
-        "충청남도 항만 및 어항분야 건설사업관리 건설엔지니어링사업자 사업수행능력 세부평가기준",
-        "충청남도 항만 및 어항분야 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
-        "충청남도 항만 및 어항분야 건설엔지니어링사업자 사업수행능력 세부평가기준(안) 의견수렴 공고",
-        "충청남도 항만 및 어항분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준(안) 공고",
-        "충청남도 항만 및 어항분야 정밀안전점검·정밀안전진단용역사업자 사업수행능력 세부평가기준",
-        "충청남도 항만 및 어항분야 환경영향평가업자의 사업수행능력 세부평가기준",
-        "충청남도 항만 및 어항분야 환경영향평가업자의 사업수행능력 세부평가기준 공고",
-        "하천분야 건설사업관리용역 사업수행능력 세부평가기준 개정(안) 의견수렴 공고",
-        "홍예공원 정비사업 기본 및 실시설계용역 사업수행능력 세부평가기준(안) 공고"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -1263,8 +1218,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시 (제목 '세부평가기준' 검색, 2020년~)",
       "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
-      "last_success": "2026-12-23T04:10+09:00",
+      "checked_at": "2026-12-23T05:59+09:00",
+      "last_success": "2026-12-23T05:59+09:00",
       "errors": [],
       "items": [
         {
@@ -1512,10 +1467,12 @@
       "url": "https://www.gb.go.kr/page/link.do?mn=10109&pageNo=67",
       "home": "https://www.gb.go.kr",
       "note": "도정소식 > 고시공고 (제목 '세부평가기준' 검색, 자바스크립트 목록을 행 단위로 읽음). 경북 자체 기준 개정과 용역별 세부평가기준 공고가 함께 올라옴",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:59+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30 -> HTTPSConnectionPool(host='www.gb.go.kr', port=443): Max retries exceeded with url: /page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gb.go.kr', port=443) at 0x7f16ab632900>, 'Connection to www.gb.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1306767",
@@ -1582,23 +1539,7 @@
           "baseline": false
         }
       ],
-      "hidden": [
-        "「강구항 개발사업 사후환경영향조사(운영시) 용역」 사업수행능력 세부평가기준 공고",
-        "「경상북도 도로분야 환경영향평가 등」 사업수행능력 세부평가기준 공고",
-        "「경상북도 도로분야 환경영향평가 등」 사업수행능력 세부평가기준 공고(정정)",
-        "「구룡포항 남방파제 확장공사 환경영향평가(재협의)용역」 사업수행능력 세부평가기준 공고",
-        "「노물항 정비공사 등 2건 전략 및 환경영향평가용역」 사업수행능력 세부평가기준 공고",
-        "건설공사 안전점검 수행기관 모집결과 및 세부평가기준 공고",
-        "경상북도 남부권 터널운영관리 용역사업자 사업수행능력 세부평가기준 공고",
-        "경상북도 항만분여 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정",
-        "노물항 정비공사 사후환경영향조사용역(공사시) 외 1건 사업수행능력 세부평가기준 공고",
-        "사업수행능력 세부평가기준 공고(울릉 구암지구 외 1개소 급경사지 붕괴위험지역 정비사업 기본 및 실시설계 용역)",
-        "사업수행능력 세부평가기준 공고(울릉 천부지구 급경사지 붕괴위험지역 정비사업 기본 및 실시설계 용역)",
-        "사업수행능력 세부평가기준(안) 공고 (제2차 경상북도 자연재해저감 종합계획 수립 용역)",
-        "안전점검 수행기관 모집결과 및 세부평가기준 공고",
-        "정밀안전점검 및 정기안전점검 용역 사업수행능력 세부평가기준(안) 공개 및 의견수렴",
-        "직산항 정비공사 사후환경영향조사(운영시) 용역 사업수행능력 세부평가기준 공고"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -1662,10 +1603,12 @@
       "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T05:59+09:00",
       "last_success": "2026-12-23T04:10+09:00",
-      "errors": [],
+      "errors": [
+        "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.jeju.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.jeju.go.kr', port=80) at 0x7f16abd24e60>, 'Connection to sido.jeju.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=62478&gosiGbn=A",
@@ -1692,9 +1635,7 @@
           "baseline": true
         }
       ],
-      "hidden": [
-        "건설엔지니어링사업자 사업수행능력 세부평가기준(확정) 공고(용담중계펌프장 증설공사 건설사업관리용역)"
-      ],
+      "hidden": [],
       "group": "광역지자체"
     },
     {
@@ -1704,8 +1645,8 @@
       "home": "https://www.lh.or.kr",
       "note": "전자조달 자료실 ‘설계PQ 지침(단지조성 등 설계)’ 최신 개정분 — 제23차 2026-05-19 확인",
       "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
-      "last_success": "2026-12-23T04:10+09:00",
+      "checked_at": "2026-12-23T05:59+09:00",
+      "last_success": "2026-12-23T05:59+09:00",
       "errors": [],
       "items": [
         {
@@ -1764,8 +1705,8 @@
       "home": "https://www.gh.or.kr",
       "note": "공지사항 제목 검색 (개정안 의견조회 포함) — 2026-05-15 ‘설계 등 건설엔지니어링사업자 사업수행능력 평가기준’ 개정(안) 확인",
       "status": "ok",
-      "checked_at": "2026-12-23T04:10+09:00",
-      "last_success": "2026-12-23T04:10+09:00",
+      "checked_at": "2026-12-23T05:59+09:00",
+      "last_success": "2026-12-23T05:59+09:00",
       "errors": [],
       "items": [
         {
@@ -1794,8 +1735,8 @@
       "home": "https://www.i-sh.co.kr",
       "note": "SH소식 > 공고 및 공지(제목 '평가기준' 검색). 소방시설 설계·건설사업관리 등 용역별 사업수행능력 세부평가기준 공고가 올라옴. 입찰공고 게시판은 공고일 7일 단위 조회만 가능해 이 게시판으로 확인 / 2026-12-22 확인해 수집 설정 추가. 게시판에서 확인된 도시계획·단지 분야 기준 공고는 아직 없음",
       "status": "ok",
-      "checked_at": "2026-12-23T04:32+09:00",
-      "last_success": "2026-12-23T04:32+09:00",
+      "checked_at": "2026-12-23T05:59+09:00",
+      "last_success": "2026-12-23T05:59+09:00",
       "errors": [],
       "items": [
         {
@@ -1823,10 +1764,10 @@
       "home": "https://www.ih.co.kr",
       "note": "iH알림 > 공지사항(제목 검색). 입찰공고는 나라장터에서만 올라와 자체 게시판이 없음. GitHub 서버 접속이 막혀 직접 확인한 공고를 보여줌",
       "status": "stale",
-      "checked_at": "2026-12-23T04:32+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
       "last_success": "2026-12-23T02:26+09:00",
       "errors": [
-        "https://www.ih.co.kr/main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> ('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None))"
+        "https://www.ih.co.kr/main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='www.ih.co.kr', port=443): Max retries exceeded with url: /main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ih.co.kr', port=443) at 0x7f16aabb8a40>, 'Connection to www.ih.co.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -1864,8 +1805,8 @@
       "home": "https://www.bmc.busan.kr",
       "note": "BMC소식 > 공지사항 (제목 '세부평가기준' 검색). 용역별 사업수행능력 세부평가기준(안) 의견수렴 공고가 올라옴(단지사업처 센텀2지구 도시첨단산업단지 2024-08-05 등). 별도의 상시 PQ 규정은 확인하지 못함 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
       "status": "empty",
-      "checked_at": "2026-12-23T04:11+09:00",
-      "last_success": "2026-12-23T04:11+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [],
       "hidden": [
@@ -1889,8 +1830,8 @@
       "home": "https://www.dudc.or.kr",
       "note": "공지 및 공고 > 공지사항 (제목 '사업수행능력' 검색). 용역별 세부평가기준 공개·확정 공고와 업무중첩도 자료 공개가 올라옴(예: 제2수성알파시티 환경영향평가 2025-09-03, 대구대공원 전기설계 2025-12-30). 별도의 상시 PQ 규정은 확인하지 못함",
       "status": "empty",
-      "checked_at": "2026-12-23T04:11+09:00",
-      "last_success": "2026-12-23T04:11+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [],
       "hidden": [
@@ -1913,10 +1854,12 @@
       "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
       "home": "http://www.gmcc.co.kr",
       "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
-      "status": "empty",
-      "checked_at": "2026-12-23T04:32+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-23T06:00+09:00",
       "last_success": "2026-12-23T04:32+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=list&b_list=50&nPage=1&keyField=T&keyWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      ],
       "items": [],
       "hidden": [],
       "group": "공사·공기업"
@@ -1928,8 +1871,8 @@
       "home": "https://www.dcco.kr",
       "note": "공지사항·입찰공고 (제목 검색). 용역별 사업수행능력 세부평가기준(안) 공개·공고와 PQ 제출안내가 올라옴(택지·도시개발: 서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 2026-10, 하기지구 국가산단 조사설계용역 등). 사규 게시판에는 PQ 기준 없음",
       "status": "ok",
-      "checked_at": "2026-12-23T04:32+09:00",
-      "last_success": "2026-12-23T04:32+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -2072,8 +2015,8 @@
       "home": "https://www.umca.co.kr",
       "note": "공지/공고 > 공지사항 (제목 '평가기준'·'사업수행능력' 검색). 용역별 세부평가기준(안)·확정안과 업무중복도 자료 공개가 올라옴(단지·도시개발: 울산 U-밸리 산업단지 기본 및 실시설계 2025-08-13, 도심융합특구 기본 및 실시설계 2025-10-21, 자동차일반산업단지 건설사업관리 2026-07-20). 울산시 훈령 제547호·국토부 고시 제2025-387호를 따름",
       "status": "ok",
-      "checked_at": "2026-12-23T04:11+09:00",
-      "last_success": "2026-12-23T04:11+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -2139,8 +2082,8 @@
       "home": "https://www.ex.co.kr",
       "note": "전자조달 > 고객광장 > 자료실 > 용역의 PQ·평가기준 64개 분류를 자동 수집(분류별 최신 3개 파일, 수정일 기준). 고속국도 설계·조경설계·교통영향평가·환경영향평가 등 포함. 단지·도시계획 전용 분류는 확인되지 않음(목록 전체 확인 기준)",
       "status": "ok",
-      "checked_at": "2026-12-23T04:11+09:00",
-      "last_success": "2026-12-23T04:11+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -2769,8 +2712,8 @@
       "home": "https://www.kwater.or.kr",
       "note": "전자조달시스템 > 고객광장 > 자료실(용역)·공지사항 (제목 '사업수행능력' 검색, 자바스크립트 화면의 JSON 목록을 직접 읽음). 「기술용역 사업수행능력평가 공통기준」이 2026-01-07 개정본까지 게시됨. 수자원 분야 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
       "status": "ok",
-      "checked_at": "2026-12-23T04:11+09:00",
-      "last_success": "2026-12-23T04:11+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -3233,8 +3176,8 @@
       "home": "https://www.kr.or.kr",
       "note": "KR전자조달 자료실 — 설계등 건설엔지니어링 PQ(노반·궤도·교통·기계설비 등 철도 전용) 2025-11-04 시행분까지 확인. 단지·도시계획 해당 기준은 없음",
       "status": "ok",
-      "checked_at": "2026-12-23T04:12+09:00",
-      "last_success": "2026-12-23T04:12+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -3292,8 +3235,8 @@
       "home": "https://www.korail.com",
       "note": "전자조달시스템 > 고객지원센터 > 규정서식 > 용역 > 심사기준 (자바스크립트 표의 목록을 직접 읽음). 토목분야 설계 등 용역사업자 사업수행능력 세부평가기준(2025.05.01), 차량기지 건설엔지니어링사업자(2026.02.27), 궤도설계(2026.06.16) 등 게시. 철도 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
       "status": "ok",
-      "checked_at": "2026-12-23T04:12+09:00",
-      "last_success": "2026-12-23T04:12+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -3385,8 +3328,8 @@
       "home": "https://www.ekr.or.kr",
       "note": "입찰정보 > 입찰·계약정보 > 입찰자료: 자체 PQ 규정을 두지 않고 조달청 건설엔지니어링사업자 사업수행능력 세부평가기준, 환경영향평가업자 사업수행능력 세부평가기준 등 외부 기준 링크를 게시(확인). 페이지 변경(게시 기준 추가·교체)을 감지함",
       "status": "ok",
-      "checked_at": "2026-12-23T04:12+09:00",
-      "last_success": "2026-12-23T04:12+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [
         {
@@ -3408,8 +3351,8 @@
       "home": "https://www.keco.or.kr",
       "note": "열린공간 > 공지사항, 공고 및 자료실 (제목 검색). 두 게시판에서 '사업수행능력'·'평가기준'·'세부평가' 제목 검색 결과 0건(2026-12-22 확인). 새 게시물이 올라오면 감지하도록 연결해 둠",
       "status": "empty",
-      "checked_at": "2026-12-23T04:12+09:00",
-      "last_success": "2026-12-23T04:12+09:00",
+      "checked_at": "2026-12-23T06:00+09:00",
+      "last_success": "2026-12-23T06:00+09:00",
       "errors": [],
       "items": [],
       "hidden": [],
