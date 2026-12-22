@@ -353,6 +353,116 @@ def from_ebid_ex(src):
     return found, errors
 
 
+def from_onclick_rows(src):
+    """상세 주소가 없고 행마다 onclick="함수('번호')" 로만 열리는 게시판(경북 등).
+    목록 주소(GET, {page} 가능)를 읽어 행의 번호·제목·날짜를 뽑는다. 링크는 목록 주소로 건다."""
+    found, errors, seen = [], [], set()
+    id_rx = re.compile(src.get("id_regex", r"\(\s*['\"]?([\w-]+)['\"]?"))
+    for page in range(1, src.get("pages", 1) + 1):
+        url = src["url"].replace("{page}", str(page))
+        try:
+            r = get(url, src.get("verify", True))
+        except Exception as ex:
+            errors.append(f"{url} -> {ex}")
+            break
+        soup = BeautifulSoup(r.text, "html.parser")
+        rows = soup.select(src.get("row_selector", "tbody tr"))
+        if not rows:
+            break
+        for tr in rows:
+            oc = next((t["onclick"] for t in [tr] + tr.find_all(True) if t.get("onclick")), "")
+            m = id_rx.search(oc)
+            tt = tr.select_one(src.get("title_selector", "a")) or tr
+            title = " ".join(tt.get_text(" ", strip=True).split()).replace(" NEW", "")
+            if not m or not title or not passes(title, src):
+                continue
+            dm = DATE_RX.search(tr.get_text(" ", strip=True))
+            date = dm.group(0).replace(".", "-").replace("/", "-") if dm else ""
+            iid = f"{src['link']}#{m.group(1)}"
+            if iid in seen:
+                continue
+            seen.add(iid)
+            found.append({"id": iid, "title": title, "link": src["link"], "date": date})
+    return found, errors
+
+
+def dig(obj, path):
+    for k in path.split("."):
+        if obj is None:
+            return None
+        obj = obj.get(k) if isinstance(obj, dict) else None
+    return obj
+
+
+def from_json_api(src):
+    """JSON 본문(POST)으로 목록을 주는 사이트(K-water 전자조달 등).
+    body 안의 {page} 는 쪽수로 바뀐다. list_path/id_field/title_field/date_field 로 항목을 읽는다."""
+    found, errors, seen = [], [], set()
+    url = src["url"]
+    hdr = {**HEADERS, "Content-Type": "application/json", "Accept": "application/json", **src.get("headers", {})}
+    for page in range(1, src.get("pages", 1) + 1):
+        body = json.loads(json.dumps(src["body"]).replace('"{page}"', str(page)).replace("{page}", str(page)))
+        check_host(url)
+        try:
+            r = requests.post(url, data=json.dumps(body), headers=hdr, timeout=(8, TIMEOUT), verify=src.get("verify", True))
+            r.raise_for_status()
+            rows = dig(r.json(), src["list_path"]) or []
+        except Exception as ex:
+            mark_if_unreachable(url, ex)
+            errors.append(f"{url} (page {page}) -> {ex}")
+            break
+        if not rows:
+            break
+        for o in rows:
+            num = str(o.get(src.get("id_field", "id")))
+            title = " ".join(htmllib.unescape(str(o.get(src.get("title_field", "title"), ""))).split())
+            if num in seen or not title or not passes(title, src):
+                continue
+            seen.add(num)
+            date = str(o.get(src.get("date_field", "date"), ""))[:10]
+            prefix = ""
+            if src.get("prefix_field") and o.get(src["prefix_field"]):
+                prefix = f"[{' '.join(str(o[src['prefix_field']]).split())}] "
+            found.append({"id": f"{src['link']}#{num}", "title": prefix + title, "link": src["link"], "date": date})
+    return found, errors
+
+
+def from_korail(src):
+    """한국철도공사 전자조달 규정서식(자바스크립트 표). comnRfc.do 에 조회 조건을 폼으로 보내면
+    JSON 문자열로 목록을 준다. 수정일(aedat)·제목(zztitle)을 읽는다."""
+    base = src.get("base", "https://ebid.korail.com")
+    check_host(base)
+    found, errors, seen = [], [], set()
+    for q in src["queries"]:
+        p = [{"value_string": q.get("class", ""), "name": "I_ZZCLASS"},
+             {"value_string": q.get("code", ""), "name": "I_ZZCODE"},
+             {"value_string": q.get("text", ""), "name": "I_TEXT"}]
+        try:
+            r = requests.post(base + "/comnRfc.do",
+                              data={"p": json.dumps(p, ensure_ascii=False), "fn": json.dumps({"ZFUNCNM": "ZMME_EBID_SERV_0001"})},
+                              headers={**HEADERS, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, text/javascript, */*; q=0.01"},
+                              timeout=(8, TIMEOUT))
+            r.raise_for_status()
+            itab = json.loads(r.json()["data"])["itab"]
+            rows = next(x["value"] for x in itab if isinstance(x.get("value"), list))
+        except Exception as ex:
+            mark_if_unreachable(base, ex)
+            errors.append(f"{base}/comnRfc.do -> {ex}")
+            break
+        for o in rows:
+            title = " ".join(str(o.get("zztitle", "")).split())
+            key = (o.get("zzclass"), o.get("zzcode"), str(o.get("zseq", "")).strip())
+            if key in seen or not title or not passes(title, src):
+                continue
+            seen.add(key)
+            d = str(o.get("aedat", ""))
+            date = f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 and d != "00000000" else ""
+            kind = f"[{o.get('zzclass_t', '')}] " if o.get("zzclass_t") else ""
+            found.append({"id": f"{src['link']}#{key[0]}-{key[1]}-{key[2]}", "title": kind + title,
+                          "link": src["link"], "date": date})
+    return found, errors
+
+
 def from_table_rows(src):
     """링크 없이 표 행만 있는 게시판(국가철도공단 자료실 등). url 의 {page} 를 쪽수로 바꿔 읽는다."""
     found, errors = [], []
@@ -436,6 +546,8 @@ def from_hash(src):
     root = soup.select_one(src["selector"]) if src.get("selector") else None
     root = root or soup.body or soup
     text = " ".join(root.get_text(" ", strip=True).split())
+    if src.get("include_onclick"):  # 링크가 onclick 으로만 걸린 페이지(농어촌공사 입찰자료 등)
+        text += " " + " ".join(sorted(re.findall(r"window\.open\('([^']+)'", r.text)))
     digest = hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
     item = {
         "id": f"hash:{digest}",
@@ -465,6 +577,12 @@ def run_site(site, prev):
                 its, errs = from_json_list(src)
             elif kind == "table_rows":
                 its, errs = from_table_rows(src)
+            elif kind == "korail":
+                its, errs = from_korail(src)
+            elif kind == "json_api":
+                its, errs = from_json_api(src)
+            elif kind == "onclick_rows":
+                its, errs = from_onclick_rows(src)
             elif kind == "ebid_ex":
                 its, errs = from_ebid_ex(src)
             elif kind == "attach_list":
