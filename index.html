@@ -13,8 +13,8 @@ a{color:inherit}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
 .col{max-width:720px;margin:0 auto}
-.blk{background:var(--card);padding:28px 24px}
-.gap{height:12px}
+.blk{background:var(--card);padding:28px 24px;margin-bottom:12px}
+.lt{display:none}
 .skip{position:absolute;left:-999px;top:8px;background:var(--blue);color:#1a1000;padding:8px 14px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
 
@@ -90,10 +90,48 @@ details[open] .chev{transform:rotate(180deg)}
 .org .ft{display:flex;gap:16px;align-items:center;margin-top:6px;font-size:.84rem;color:var(--gray)}
 .org .ft a{color:var(--blue);font-weight:650;text-decoration:none}
 .org .ft a:hover{text-decoration:underline}
+.nb:empty{display:none}
 .xs{display:none}.xo .xs{display:grid}
 
 .foot{padding:28px 24px 48px;color:#76767c;font-size:.84rem;line-height:1.7}
 @media(max-width:520px){.top h1{font-size:1.7rem}.blk{padding:24px 20px}.tabs{margin:14px -20px 0;padding:0 20px 2px}.bar .col{padding:0 20px}.org li{grid-template-columns:1fr;gap:2px}}
+
+/* ===== PC 전용 레이아웃 (1024px 이상) ===== */
+@media(min-width:1024px){
+  .col{max-width:1280px}
+  main.col{display:grid;grid-template-columns:330px minmax(0,1fr);gap:20px;padding:24px 24px 0;align-items:start}
+  .side{position:sticky;top:76px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 92px);overflow:auto}
+  .side .blk{margin:0}
+  .blk{border-radius:16px;margin-bottom:16px}
+  .top h1{font-size:1.9rem}
+  .ctl{background:var(--card);border-radius:16px;padding:18px}
+  .ctl .tabs{flex-direction:column;gap:2px;margin:0;padding:0;overflow:visible}
+  .ctl .tabs button{width:100%;text-align:left;border-radius:10px;background:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 14px}
+  .ctl .tabs button:hover{background:var(--fill)}
+  .ctl .tabs button[aria-pressed=true]{background:var(--fill);color:var(--ink);box-shadow:inset 3px 0 0 var(--blue)}
+  .ctl .find{flex-wrap:wrap;margin-top:14px}
+  .ctl .find input[type=search]{flex-basis:100%}
+  .ctl .tg{flex:1}
+  /* 새 공고: 기관 | 제목 | 날짜 표 */
+  .row a{display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:20px;align-items:baseline;padding:14px 8px;border-radius:8px}
+  .row a:hover{background:var(--fill)}
+  .row .o{margin:0}.row .d{margin:0;text-align:right}
+  .row .t{font-size:1rem}
+  /* 기관: 이름 | 최신 공고 | 상태 한 줄 표 */
+  #list{margin-top:6px}
+  details.org summary{padding:6px 8px;border-radius:8px}
+  details.org summary:hover{background:var(--fill)}
+  .org .nm{flex:none;width:190px;font-size:1rem}
+  .org .lt{display:block;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--gray);font-size:.9rem}
+  .org .lt time{margin-right:10px;font-variant-numeric:tabular-nums}
+  .org .nb,.org .nb:empty{display:block;width:40px;text-align:right}
+  .org .st{width:86px;text-align:right}
+  .org .in{padding:4px 8px 16px 198px}
+  .org li{grid-template-columns:6.4em 1fr}
+  .grp{margin-top:20px}.grp:first-child{margin-top:8px}
+  .foot{padding:12px 24px 48px}
+}
+@media(min-width:1024px) and (max-width:1180px){.org .nm{width:150px}.org .in{padding-left:158px}.row a{grid-template-columns:120px minmax(0,1fr) 88px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -102,16 +140,21 @@ details[open] .chev{transform:rotate(180deg)}
 <header class="bar"><div class="col"><b>PQ 모니터</b><nav aria-label="주요 메뉴"><a href="index.html" aria-current="page">자료 모니터</a><a href="compare.html">PQ 기준 비교표</a></nav></div></header>
 
 <main id="main" class="col">
-  <section class="blk top" id="top"></section>
-  <div class="gap"></div>
-  <section class="blk" id="fresh" aria-labelledby="h1x"><h2 id="h1x">새로 올라온 공고</h2><p class="sub">최근 14일 안에 처음 확인된 공고예요</p><ul class="rows" id="freshList"></ul><div id="freshMore"></div></section>
-  <div class="gap"></div>
-  <section class="blk" id="orgs" aria-labelledby="h2x">
-    <h2 id="h2x">기관별로 보기</h2>
-    <div class="tabs" id="tabs" role="group" aria-label="기관 구분"></div>
-    <div class="find"><input type="search" id="q" placeholder="기관이나 공고 제목 검색" aria-label="기관이나 공고 제목 검색" autocomplete="off"><button class="tg" id="tgNew" type="button" aria-pressed="false">새 공고만</button><button class="tg" id="tgBad" type="button" aria-pressed="false">확인 필요만</button></div>
-    <div id="list" aria-live="polite"></div>
-  </section>
+  <aside class="side">
+    <section class="blk top" id="top"></section>
+    <div id="slotSide"></div>
+  </aside>
+  <div class="mainc">
+    <section class="blk" id="fresh" aria-labelledby="h1x"><h2 id="h1x">새로 올라온 공고</h2><p class="sub">최근 14일 안에 처음 확인된 공고예요</p><ul class="rows" id="freshList"></ul><div id="freshMore"></div></section>
+    <section class="blk" id="orgs" aria-labelledby="h2x">
+      <h2 id="h2x">기관별로 보기</h2>
+      <div id="slotMain"><div class="ctl" id="ctl">
+        <div class="tabs" id="tabs" role="group" aria-label="기관 구분"></div>
+        <div class="find"><input type="search" id="q" placeholder="기관이나 공고 제목 검색" aria-label="기관이나 공고 제목 검색" autocomplete="off"><button class="tg" id="tgNew" type="button" aria-pressed="false">새 공고만</button><button class="tg" id="tgBad" type="button" aria-pressed="false">확인 필요만</button></div>
+      </div></div>
+      <div id="list" aria-live="polite"></div>
+    </section>
+  </div>
 </main>
 <div class="col foot">공고 목록은 각 기관 홈페이지에서 2시간마다 자동으로 모은 것이에요. 정확한 내용은 꼭 원문 공고에서 확인해 주세요.</div>
 
@@ -169,10 +212,13 @@ function org(s,q){
   const open=state.open.has(s.name)||(q&&items.length&&!nameHit),all=state.all.has(s.name);
   const li=(i,x)=>`<li class="${x?"xs":""}"><time>${fd(i.date)}</time><a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">${isNew(i)?'<span class="n">새</span>':""}${esc(i.title)}</a></li>`;
   const why=s.status==="error"?`<p class="why">이번 확인에서 자료를 가져오지 못했어요.${s.errors&&s.errors[0]?" ("+esc(String(s.errors[0]).slice(0,80))+")":""} 원본 페이지에서 직접 확인해 주세요.</p>`:s.status==="stale"?`<p class="why">기관 사이트에 접속하지 못해서 이전에 모은 공고를 보여 드려요.</p>`:s.status==="partial"?`<p class="why">일부 게시판만 확인했어요. 빠진 공고가 있을 수 있어요.</p>`:s.status==="pending"?`<p class="why">아직 자동 수집을 준비하고 있어요. 원본 페이지에서 직접 확인해 주세요.</p>`:"";
-  return `<details class="org ${all?"xo":""}" data-n="${esc(s.name)}" ${open?"open":""}><summary><span class="nm">${esc(s.name)}</span>${s.nw.length?`<span class="nb">새 ${s.nw.length}</span>`:""}<span class="st ${cl}">${s.items.length&&!cl?s.items.length+"건":esc(lab)}</span>${CH}</summary>
+  return `<details class="org ${all?"xo":""}" data-n="${esc(s.name)}" ${open?"open":""}><summary><span class="nm">${esc(s.name)}</span>${s.items[0]?`<span class="lt"><time>${fd(s.items[0].date)}</time>${esc(s.items[0].title)}</span>`:`<span class="lt"></span>`}<span class="nb">${s.nw.length?"새 "+s.nw.length:""}</span><span class="st ${cl}">${s.items.length&&!cl?s.items.length+"건":esc(lab)}</span>${CH}</summary>
    <div class="in">${why}${items.length?`<ul>${items.slice(0,5).map(i=>li(i,false)).join("")}${items.slice(5).map(i=>li(i,true)).join("")}</ul>`:""}
    <div class="ft">${items.length>5?`<button type="button" class="textbtn" data-all="${esc(s.name)}">${all?"접기":`전체 ${items.length}건 보기`}</button>`:""}<span>${esc(fmtT(s.checked_at))} 확인</span>${s.url&&s.url!=="#"?`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">원본 페이지</a>`:""}</div></div></details>`;
 }
+const mq=window.matchMedia("(min-width:1024px)");
+function placeCtl(){const c=document.getElementById("ctl");(mq.matches?document.getElementById("slotSide"):document.getElementById("slotMain")).appendChild(c)}
+mq.addEventListener("change",placeCtl);placeCtl();
 function render(){const S=sites();renderTop(S);renderFresh(S);renderTabs(S);renderList(S)}
 document.addEventListener("click",e=>{
   const g=e.target.closest("[data-g]");if(g){state.group=g.dataset.g;const S=sites();renderTabs(S);renderList(S);return}
