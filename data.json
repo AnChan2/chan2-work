@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:21+09:00",
+  "updated_at": "2026-12-22T16:25+09:00",
   "sites": [
     {
       "id": "molit",
@@ -315,13 +315,10 @@
       "url": "https://www.busan.go.kr/depart/bireference",
       "home": "https://www.busan.go.kr",
       "note": "부산소식 > 고시공고 (제목 '세부평가기준' 검색). 자료실도 함께 확인. GitHub 서버에서 접속이 막힐 때는 직접 확인해 둔 공고를 보여줌",
-      "status": "stale",
-      "checked_at": "2026-12-22T16:21+09:00",
-      "last_success": "2026-12-16T09:29+09:00",
-      "errors": [
-        "https://www.busan.go.kr/nbgosi/list?curPage=1&conIfmStdt=2020-01-01&conIfmEnddt=2030-12-31&conGosiGbn=&schKeyType=A&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> ('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None))",
-        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> www.busan.go.kr 접속 불가(이번 실행에서 이미 실패)"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-22T16:25+09:00",
+      "last_success": "2026-12-22T16:25+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.busan.go.kr/nbgosi/view?sno=75032&gosiGbn=A",
@@ -335,6 +332,22 @@
           "id": "https://www.busan.go.kr/nbgosi/view?sno=72263&gosiGbn=A",
           "title": "부산광역시 설계등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
           "link": "https://www.busan.go.kr/nbgosi/view?sno=72263&gosiGbn=A",
+          "date": "2025-05-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.busan.go.kr/nbgosi/view?sno=72263&gosiGbn=A&schKeyType=A",
+          "title": "부산광역시 설계등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=72263&gosiGbn=A&schKeyType=A",
+          "date": "2025-05-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.busan.go.kr/nbgosi/view?sno=72245&gosiGbn=A&schKeyType=A",
+          "title": "사후모니터링조사용역(공사 시) 추진계획 및 사업수행능력 세부평가기준(확정) 공고(장낙대교 건설공사)",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=72245&gosiGbn=A&schKeyType=A",
           "date": "2025-05-12",
           "first_seen": "2026-12-22",
           "baseline": true
@@ -1594,7 +1607,7 @@
       "home": "https://www.i-sh.co.kr",
       "note": "자체 게시판에서 기준 공고를 찾지 못해(입찰공고는 공고일 7일 단위 조회만 가능) 링크만 제공",
       "status": "pending",
-      "checked_at": "2026-12-22T16:21+09:00",
+      "checked_at": "2026-12-22T16:25+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1607,8 +1620,8 @@
       "home": "https://www.ih.co.kr",
       "note": "iH알림 > 공지사항(제목 검색). 입찰공고는 나라장터에서만 올라와 자체 게시판이 없음. GitHub 서버 접속이 막혀 직접 확인한 공고를 보여줌",
       "status": "ok",
-      "checked_at": "2026-12-22T16:21+09:00",
-      "last_success": "2026-12-22T16:21+09:00",
+      "checked_at": "2026-12-22T16:25+09:00",
+      "last_success": "2026-12-22T16:25+09:00",
       "errors": [],
       "items": [
         {
@@ -1670,12 +1683,10 @@
       "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
       "home": "http://www.gmcc.co.kr",
       "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
-      "status": "error",
-      "checked_at": "2026-12-22T16:21+09:00",
-      "last_success": null,
-      "errors": [
-        "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=list&b_list=50&nPage=1&keyField=T&keyWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='www.gmcc.co.kr', port=443): Max retries exceeded with url: /board.es?mid=a10402000000&bid=0018&act=list&b_list=50&nPage=1&keyField=T&keyWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)')))"
-      ],
+      "status": "empty",
+      "checked_at": "2026-12-22T16:25+09:00",
+      "last_success": "2026-12-22T16:25+09:00",
+      "errors": [],
       "items": [],
       "group": "공사·공기업"
     },
