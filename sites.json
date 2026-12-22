@@ -1,1743 +1,1746 @@
 {
- "sites": [
-  {
-   "id": "molit",
-   "name": "국토교통부",
-   "group": "국토교통부",
-   "home": "https://www.molit.go.kr",
-   "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
-   "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
-     "keywords": [
-      "건설엔지니어링",
-      "건설기술용역"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "건축사법",
-      "측량"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://www.molit.go.kr/USR/law/m_36/lst.jsp?psize=100&lcmspage=1",
-     "keywords": [
-      "사업수행능력 세부평가기준"
-     ],
-     "require": [
-      "건설엔지니어링"
-     ]
-    }
-   ],
-   "seed": [
-    {
-     "title": "건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-387호)",
-     "link": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?lcmspage=1&idx=18604",
-     "date": "2025-07-09"
-    },
-    {
-     "title": "건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-120호)",
-     "link": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?lcmspage=1&idx=18481",
-     "date": "2025-03-13"
-    }
-   ]
-  },
-  {
-   "id": "seoul",
-   "name": "서울특별시",
-   "home": "https://www.seoul.go.kr",
-   "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
-   "sources": [
-    {
-     "type": "json_list",
-     "url": "https://seoulboard.seoul.go.kr/front/bbs.json?bbsNo=14810&cmd=list&curPage={page}",
-     "pages": 3,
-     "list_keys": [
-      "noticeListVO",
-      "listVO"
-     ],
-     "link_template": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability#view/{id}",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서",
-      "행정예고"
-     ]
-    },
-    {
-     "type": "feed",
-     "urls": [
-      "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
-      "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
-      "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5/feed"
-     ],
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
-     "container": "#sub_centent",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "skip_titles": [
-      "사업수행능력 세부평가 기준",
-      "건설엔지니어링 및 시공평가"
-     ],
-     "link_regex": "/archives/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
-     "container": "#sub_centent",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "skip_titles": [
-      "사업수행능력 세부평가 기준",
-      "건설엔지니어링 및 시공평가"
-     ],
-     "link_regex": "/archives/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    }
-   ],
-   "group": "광역지자체",
-   "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)"
-  },
-  {
-   "id": "busan",
-   "name": "부산광역시",
-   "home": "https://www.busan.go.kr",
-   "note": "부산소식 > 고시공고 (제목 '세부평가기준' 검색). 자료실도 함께 확인. GitHub 서버에서 접속이 막힐 때는 직접 확인해 둔 공고를 보여줌",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.busan.go.kr/nbgosi/list?curPage=1&conIfmStdt=2020-01-01&conIfmEnddt=2030-12-31&conGosiGbn=&schKeyType=A&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "nbgosi/view",
-     "runner": "local"
-    },
-    {
-     "type": "links",
-     "url": "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "bireference/\\d+",
-     "runner": "local"
-    }
-   ],
-   "url": "https://www.busan.go.kr/depart/bireference",
-   "group": "광역지자체",
-   "seed": [
-    {
-     "title": "부산광역시 정밀안전점검 또는 정밀안전진단 용역사업자 사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=72267&gosiGbn=A",
-     "date": "2025-05-12"
-    },
-    {
-     "title": "부산광역시 건설사업관리용역사업자 사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=72265&gosiGbn=A",
-     "date": "2025-05-12"
-    },
-    {
-     "title": "부산광역시 설계등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=72263&gosiGbn=A",
-     "date": "2025-05-12"
-    },
-    {
-     "title": "사후환경영향조사용역(공사시) 사업수행능력 세부평가기준 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=75032&gosiGbn=A",
-     "date": "2025-11-28"
-    },
-    {
-     "title": "사업수행능력 세부평가기준 공고(2025년 부산광역시 도로하부 공동탐사 용역)",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=71552&gosiGbn=A",
-     "date": "2025-03-31"
-    },
-    {
-     "title": "사업수행능력 세부평가기준 공고(2025년 도로 지하시설물 통합GPR탐사 안전점검 용역)",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=71544&gosiGbn=A",
-     "date": "2025-03-31"
-    },
-    {
-     "title": "부산광역시 정밀안전점검 또는 정밀안전진단 용역사업자 사업수행능력 세부평가기준 개정",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=65503&gosiGbn=A",
-     "date": "2024-02-16"
-    },
-    {
-     "title": "부산광역시 건설사업관리용역사업자 사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=65502&gosiGbn=A",
-     "date": "2024-02-16"
-    },
-    {
-     "title": "부산광역시 설계등 건설엔지니어링사업자 사업수행능력 세부평가기준",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=65489&gosiGbn=A",
-     "date": "2024-02-16"
-    },
-    {
-     "title": "부산광역시 정밀안전점검 또는 정밀안전진단 용역사업자사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=61349&gosiGbn=A",
-     "date": "2023-04-11"
-    },
-    {
-     "title": "부산광역시 건설사업관리용역사업자 사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=61347&gosiGbn=A",
-     "date": "2023-04-11"
-    },
-    {
-     "title": "부산광역시 설계 등 용역사업자 사업수행능력 세부평가기준 개정 공고",
-     "link": "https://www.busan.go.kr/nbgosi/view?sno=61346&gosiGbn=A",
-     "date": "2023-04-11"
-    }
-   ]
-  },
-  {
-   "id": "daegu",
-   "name": "대구광역시",
-   "home": "https://www.daegu.go.kr",
-   "note": "고시/공고 시스템 (제목 검색)",
-   "sources": [
-    {
-     "type": "citynet",
-     "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-     "search": "세부평가기준",
-     "pages": 3,
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    }
-   ],
-   "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-   "group": "광역지자체"
-  },
-  {
-   "id": "incheon",
-   "name": "인천광역시",
-   "home": "https://www.incheon.go.kr",
-   "note": "건설 > 기술정보 게시판",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.incheon.go.kr/build/BU050203?curPage=1",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "link_regex": "/build/BU050203/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://www.incheon.go.kr/build/BU050203?curPage=2",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "link_regex": "/build/BU050203/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://www.incheon.go.kr/build/BU050203?curPage=3",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "link_regex": "/build/BU050203/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://www.incheon.go.kr/build/BU050203?curPage=4",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "link_regex": "/build/BU050203/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "links",
-     "url": "https://www.incheon.go.kr/build/BU050203?curPage=5",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "link_regex": "/build/BU050203/\\d+",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    }
-   ],
-   "url": "https://www.incheon.go.kr/build/BU050203",
-   "group": "광역지자체"
-  },
-  {
-   "id": "gwangju",
-   "name": "광주광역시",
-   "home": "https://www.gwangju.go.kr",
-   "note": "광주·전남이 2026.7.1 전남광주통합특별시로 통합. 고시공고는 sido.jeonnam.go.kr 한 시스템에서 함께 제공(옛 광주 주소는 502). 제목에 '광주'가 든 공고만 이 행에 모음",
-   "sources": [
-    {
-     "type": "citynet",
-     "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-     "search": "세부평가기준",
-     "pages": 3,
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준",
-      "광주"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "verify": false
-    }
-   ],
-   "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-   "group": "광역지자체"
-  },
-  {
-   "id": "daejeon",
-   "name": "대전광역시",
-   "home": "https://www.daejeon.go.kr",
-   "note": "고시/공고 게시판 (제목 검색)",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "link_regex": "drhGosiView\\.do",
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서",
-      "용역)",
-      "공사)"
-     ]
-    }
-   ],
-   "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
-   "group": "광역지자체"
-  },
-  {
-   "id": "ulsan",
-   "name": "울산광역시",
-   "home": "https://www.ulsan.go.kr",
-   "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000",
-     "post": {
-      "srchGubun": "",
-      "srchType": "srchSj",
-      "srchWord": "사업수행능력 세부평가기준에 관한 규정"
-     },
-     "keywords": [
-      "세부평가기준에 관한 규정"
-     ],
-     "exclude": [
-      "행정처분"
-     ],
-     "link_regex": "/\\d+\\.ulsan"
-    }
-   ],
-   "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
-   "group": "광역지자체"
-  },
-  {
-   "id": "sejong",
-   "name": "세종특별자치시",
-   "home": "https://www.sejong.go.kr",
-   "note": "세종소식 > 고시/공고 (일반공고·고시, 제목 '세부평가기준' 검색). 상·하수도분야 기준과 용역별 공고(예: 세종 스마트 국가산단 기반시설 기본 및 실시설계 2026-03) 확인",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do",
-     "post": {
-      "pageSize": "10",
-      "pageIndex": "1",
-      "gubun": "C1_1",
-      "searchCondition": "not_ancmt_sj",
-      "searchKeyword": "세부평가기준",
-      "pageUnit": "30"
-     },
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "수행실적평가서"
-     ],
-     "link_regex": "view\\.do\\?not_ancmt_mgt_no=\\d+"
-    },
-    {
-     "type": "links",
-     "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030302/C1_2/list.do",
-     "post": {
-      "pageSize": "10",
-      "pageIndex": "1",
-      "gubun": "C1_2",
-      "searchCondition": "not_ancmt_sj",
-      "searchKeyword": "세부평가기준",
-      "pageUnit": "30"
-     },
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "수행실적평가서"
-     ],
-     "link_regex": "view\\.do\\?not_ancmt_mgt_no=\\d+"
-    }
-   ],
-   "group": "광역지자체",
-   "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do"
-  },
-  {
-   "id": "gyeonggi",
-   "name": "경기도",
-   "home": "https://www.gg.go.kr",
-   "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
-   "sources": [
-    {
-     "type": "json_list",
-     "url": "https://www.gg.go.kr/ajax/board/getList.do",
-     "pages": 1,
-     "post": {
-      "bsIdx": "469",
-      "bcIdx": "",
-      "menuId": "1547",
-      "isManager": "false",
-      "isCharge": "false",
-      "keyfield": "SUBJECT",
-      "keyword": "건설엔지니어링사업자 사업수행능력 세부평가기준",
-      "sdate": "",
-      "edate": "",
-      "page": "{page}",
-      "length": "50"
-     },
-     "list_keys": [
-      "items"
-     ],
-     "id_field": "B_IDX",
-     "title_field": "SUBJECT",
-     "date_field": "WRITE_DATE2",
-     "link_template": "https://www.gg.go.kr/bbs/boardView.do?bIdx={id}&bsIdx=469&menuId=1547",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "개정안",
-      "공람",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    },
-    {
-     "type": "json_list",
-     "url": "https://www.gg.go.kr/ajax/board/getList.do",
-     "pages": 1,
-     "post": {
-      "bsIdx": "469",
-      "bcIdx": "",
-      "menuId": "1547",
-      "isManager": "false",
-      "isCharge": "false",
-      "keyfield": "SUBJECT",
-      "keyword": "건설엔지니어링사업자 사업수행능력평가 세부평가기준",
-      "sdate": "",
-      "edate": "",
-      "page": "{page}",
-      "length": "50"
-     },
-     "list_keys": [
-      "items"
-     ],
-     "id_field": "B_IDX",
-     "title_field": "SUBJECT",
-     "date_field": "WRITE_DATE2",
-     "link_template": "https://www.gg.go.kr/bbs/boardView.do?bIdx={id}&bsIdx=469&menuId=1547",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "개정안",
-      "공람",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    }
-   ],
-   "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
-   "seed": [
-    {
-     "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5734호)",
-     "link": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547",
-     "date": "2025-07-04"
-    },
-    {
-     "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5474호)",
-     "link": "https://www.gg.go.kr/bbs/boardView.do?bIdx=167450882&bsIdx=469&menuId=1547",
-     "date": "2025-04-23"
-    },
-    {
-     "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2023-5497호)",
-     "link": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=469&bIdx=76073982&menuId=1547&bcIdx=599",
-     "date": "2023-05-04"
-    }
-   ],
-   "group": "광역지자체"
-  },
-  {
-   "id": "gangwon",
-   "name": "강원특별자치도",
-   "home": "https://www.provin.gangwon.kr",
-   "note": "도정마당 > 공고/고시 (제목 '세부평가기준' 검색, 링크가 자바스크립트라 행 단위로 읽음)",
-   "sources": [
-    {
-     "type": "onclick_rows",
-     "url": "https://state.gwd.go.kr/portal/bulletin/notification?pageIndex={page}&recordCountPerPage=50&searchFromDate=2020-01-01&searchToDate=2030-12-31&searchCondition=TITLE&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "link": "https://state.gwd.go.kr/portal/bulletin/notification",
-     "link_tpl": "https://state.gwd.go.kr/portal/bulletin/notification?articleSeq={id}",
-     "pages": 2,
-     "row_selector": "table tbody tr",
-     "title_selector": "td.skinTb-sbj a",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ]
-    }
-   ],
-   "url": "https://state.gwd.go.kr/portal/bulletin/notification",
-   "group": "광역지자체"
-  },
-  {
-   "id": "chungbuk",
-   "name": "충청북도",
-   "home": "https://www.chungbuk.go.kr",
-   "note": "고시/공고 (제목 '세부평가기준' 검색, 분야별 기준이 따로 올라옴)",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422&pageUnit=50&searchCnd=title&searchKrwd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "selectGosiPblancView\\.do"
-    }
-   ],
-   "url": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422",
-   "group": "광역지자체"
-  },
-  {
-   "id": "chungnam",
-   "name": "충청남도",
-   "home": "https://www.chungnam.go.kr",
-   "note": "도 및 산하기관 공고 (제목 '세부평가기준' 검색, 2020년~)",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487&pageIndex=1&cl1CdValue=&sdate=2020-01-01&edate=2030-12-31&searchCnd=1&searchWrd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&pageUnit=30",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "province/view\\.do",
-     "container": "table"
-    }
-   ],
-   "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
-   "group": "광역지자체"
-  },
-  {
-   "id": "jeonbuk",
-   "name": "전북특별자치도",
-   "home": "https://www.jeonbuk.go.kr",
-   "note": "전북소식 > 공고/고시 (제목 '세부평가기준' 검색, 2020년~)",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.jeonbuk.go.kr/board/list.jeonbuk?menuCd=DOM_000000102002005000&boardId=BBS_0000129&listCel=1&searchStartDt=2020-01-01&searchEndDt=2030-12-31&searchType=DATA_TITLE&listRow=30&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "board/view\\.jeonbuk"
-    }
-   ],
-   "url": "https://www.jeonbuk.go.kr/board/list.jeonbuk?boardId=BBS_0000129&menuCd=DOM_000000102002005000",
-   "group": "광역지자체"
-  },
-  {
-   "id": "jeonnam",
-   "name": "전라남도",
-   "home": "https://www.jeonnam.go.kr",
-   "note": "고시/공고 (제목 '세부평가기준' 검색). 전남 자체 「건설엔지니어링사업자 사업수행능력 세부평가기준」 변경 공고가 있음(2024-07-02, 2025-10-17 확인). 통합특별시 출범 후 기준은 별도 확인 필요 / 2026-07-01 이후 공고는 전남광주통합특별시 고시공고 시스템(sido.jeonnam.go.kr)에서도 수집 / 2026.7.1 이후 전남광주통합특별시. 제목에 '광주광역시'가 든 공고는 광주광역시 행으로 분리",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.jeonnam.go.kr/J0203/boardList.do",
-     "post": {
-      "menuId": "jeonnam0203000000",
-      "boardId": "J0203",
-      "searchType": "1",
-      "searchText": "세부평가기준"
-     },
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "수행실적평가서"
-     ],
-     "link_regex": "boardView\\.do\\?seq=\\d+",
-     "verify": false
-    },
-    {
-     "type": "citynet",
-     "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-     "search": "세부평가기준",
-     "pages": 2,
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "수행실적평가서",
-      "광주광역시"
-     ],
-     "verify": false
-    }
-   ],
-   "url": "https://www.jeonnam.go.kr/J0203/boardList.do?menuId=jeonnam0203000000",
-   "group": "광역지자체"
-  },
-  {
-   "id": "gyeongbuk",
-   "name": "경상북도",
-   "home": "https://www.gb.go.kr",
-   "note": "도정소식 > 고시공고 (제목 '세부평가기준' 검색, 자바스크립트 목록을 행 단위로 읽음). 경북 자체 기준 개정과 용역별 세부평가기준 공고가 함께 올라옴",
-   "sources": [
-    {
-     "type": "onclick_rows",
-     "url": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
-     "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
-     "row_selector": "table tbody tr",
-     "title_selector": ".title_text",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "수행실적평가서"
-     ]
-    }
-   ],
-   "url": "https://www.gb.go.kr/page/link.do?mn=10109&pageNo=67",
-   "seed": [
-    {
-     "title": "경상북도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2024-640호)",
-     "link": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=2&B_NUM=394878801&B_STEP=394878800",
-     "date": "2024-03-21"
-    }
-   ],
-   "group": "광역지자체"
-  },
-  {
-   "id": "gyeongnam",
-   "name": "경상남도",
-   "home": "https://www.gyeongnam.go.kr",
-   "note": "고시/공고 시스템 (제목 검색)",
-   "sources": [
-    {
-     "type": "citynet",
-     "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-     "search": "세부평가기준",
-     "pages": 3,
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "건설엔지니어링사업자",
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서",
-      "용역)",
-      "공사)"
-     ]
-    }
-   ],
-   "seed": [
-    {
-     "title": "경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2024-856호)",
-     "link": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A",
-     "date": "2024-05-09"
-    }
-   ],
-   "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-   "group": "광역지자체"
-  },
-  {
-   "id": "jeju",
-   "name": "제주특별자치도",
-   "home": "https://www.jeju.go.kr",
-   "note": "고시/공고 시스템 (제목 검색)",
-   "sources": [
-    {
-     "type": "citynet",
-     "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-     "search": "세부평가기준",
-     "pages": 3,
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "건설엔지니어링사업자",
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서",
-      "용역)",
-      "공사)"
-     ]
-    }
-   ],
-   "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
-   "group": "광역지자체"
-  },
-  {
-   "id": "org-lh",
-   "name": "한국토지주택공사(LH)",
-   "group": "공사·공기업",
-   "home": "https://www.lh.or.kr",
-   "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
-   "note": "전자조달 자료실 ‘설계PQ 지침(단지조성 등 설계)’ 최신 개정분 — 제23차 2026-05-19 확인",
-   "sources": [
-    {
-     "type": "attach_list",
-     "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
-     "post": {
-      "classfiCd": "1019",
-      "detailClassfiCd": "0102"
-     },
-     "link": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
-     "label": "[종합심사낙찰제] ",
-     "latest": 2,
-     "exclude": [
-      "엑셀",
-      "excel",
-      "자기평가표",
-      "TOOL",
-      "안내문",
-      "Q&A",
-      "(안)"
-     ]
-    },
-    {
-     "type": "attach_list",
-     "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
-     "post": {
-      "classfiCd": "1023",
-      "detailClassfiCd": "0303"
-     },
-     "link": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
-     "label": "[사업수행능력평가 지침(설계)] ",
-     "latest": 2,
-     "exclude": [
-      "엑셀",
-      "excel",
-      "자기평가표",
-      "TOOL",
-      "안내문",
-      "Q&A",
-      "(안)"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "org-gh",
-   "name": "경기주택도시공사(GH)",
-   "group": "공사·공기업",
-   "home": "https://www.gh.or.kr",
-   "url": "https://www.gh.or.kr/gh/notice.do",
-   "note": "공지사항 제목 검색 (개정안 의견조회 포함) — 2026-05-15 ‘설계 등 건설엔지니어링사업자 사업수행능력 평가기준’ 개정(안) 확인",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5",
-     "keywords": [
-      "건설엔지니어링",
-      "설계 등 용역사업자",
-      "설계등 용역사업자",
-      "건설사업관리용역사업자"
-     ],
-     "require": [
-      "사업수행능력"
-     ],
-     "exclude": [
-      "결과",
-      "면접",
-      "평가위원",
-      "수행실적평가서",
-      "업무중복도",
-      "재해영향평가",
-      "환경영향평가",
-      "측량"
-     ],
-     "link_regex": "mode=view"
-    }
-   ]
-  },
-  {
-   "id": "org-sh",
-   "name": "서울주택도시공사(SH)",
-   "group": "공사·공기업",
-   "home": "https://www.i-sh.co.kr",
-   "url": "https://www.i-sh.co.kr",
-   "note": "자체 게시판에서 기준 공고를 찾지 못해(입찰공고는 공고일 7일 단위 조회만 가능) 링크만 제공",
-   "sources": []
-  },
-  {
-   "id": "org-ih",
-   "name": "인천도시공사(iH)",
-   "group": "공사·공기업",
-   "home": "https://www.ih.co.kr",
-   "url": "https://www.ih.co.kr/main/customer/notification/notice.jsp",
-   "note": "iH알림 > 공지사항(제목 검색). 입찰공고는 나라장터에서만 올라와 자체 게시판이 없음. GitHub 서버 접속이 막혀 직접 확인한 공고를 보여줌",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.ih.co.kr/main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준",
-      "PQ작성지침"
-     ],
-     "link_regex": "bcd=notice",
-     "exclude": [
-      "안전보건"
-     ],
-     "runner": "local"
-    }
-   ],
-   "seed": [
-    {
-     "title": "「제물포역 북측 도심 공공주택 복합사업 조사설계용역」용역사업 집행계획 및 사업수행능력평가서 제출 안내공고 관련 질의답변 및 사업수행능력 세부평가기준 및 작성안내서(질의의견 반영분) 게시",
-     "link": "https://www.ih.co.kr/main/bbs/bbsMsgDetail.do?msg_seq=3184&bcd=notice",
-     "date": "2022-07-29"
-    },
-    {
-     "title": "iH 전기공사 감리용역 PQ작성지침 및 세부평가기준 공개 및 의견수렴",
-     "link": "https://www.ih.co.kr/main/bbs/bbsMsgDetail.do?msg_seq=3960&bcd=notice",
-     "date": "2025-03-20"
-    }
-   ]
-  },
-  {
-   "id": "org-bmc",
-   "name": "부산도시공사",
-   "group": "공사·공기업",
-   "home": "https://www.bmc.busan.kr",
-   "url": "https://www.bmc.busan.kr/index.do?menuCd=DOM_000000101001001000",
-   "note": "BMC소식 > 공지사항 (제목 '세부평가기준' 검색). 용역별 사업수행능력 세부평가기준(안) 의견수렴 공고가 올라옴(단지사업처 센텀2지구 도시첨단산업단지 2024-08-05 등). 별도의 상시 PQ 규정은 확인하지 못함 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.bmc.busan.kr/board/list2.do?boardId=BBS_0000001&startPage=1&searchType=DATA_TITLE&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&orderBy=DATA_SID%20DESC",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "board/view\\.do"
-    }
-   ]
-  },
-  {
-   "id": "org-duco",
-   "name": "대구도시개발공사",
-   "group": "공사·공기업",
-   "home": "https://www.dudc.or.kr",
-   "url": "https://www.dudc.or.kr/ko/page.do?mnu_uid=100&appId=notice",
-   "note": "공지 및 공고 > 공지사항 (제목 '사업수행능력' 검색). 용역별 세부평가기준 공개·확정 공고와 업무중첩도 자료 공개가 올라옴(예: 제2수성알파시티 환경영향평가 2025-09-03, 대구대공원 전기설계 2025-12-30). 별도의 상시 PQ 규정은 확인하지 못함",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.dudc.or.kr/ko/page.do?mnu_uid=100&appId=notice&srchColumn=board_title&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5",
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ],
-     "link_regex": "board_idx=\\d+"
-    }
-   ]
-  },
-  {
-   "id": "org-gjud",
-   "name": "광주도시공사",
-   "group": "공사·공기업",
-   "home": "http://www.gmcc.co.kr",
-   "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
-   "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=list&b_list=50&nPage=1&keyField=T&keyWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-     "keywords": [
-      "세부평가기준"
-     ],
-     "require": [
-      "세부평가기준"
-     ],
-     "exclude": [
-      "(안)",
-      "의견수렴",
-      "의견청취",
-      "면접",
-      "업무중복도",
-      "결과",
-      "수행실적평가서"
-     ],
-     "link_regex": "act=view",
-     "runner": "local"
-    }
-   ]
-  },
-  {
-   "id": "org-djdsc",
-   "name": "대전도시공사",
-   "group": "공사·공기업",
-   "home": "https://www.dcco.kr",
-   "url": "https://www.dcco.kr/web/board/list.do?mId=113",
-   "note": "공지사항·입찰공고 (제목 검색). 용역별 사업수행능력 세부평가기준(안) 공개·공고와 PQ 제출안내가 올라옴(택지·도시개발: 서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 2026-10, 하기지구 국가산단 조사설계용역 등). 사규 게시판에는 PQ 기준 없음",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.dcco.kr/web/board/list.do?mId=113&keyField=subject&key=평가기준",
-     "keywords": [
-      "평가기준"
-     ],
-     "link_regex": "brdIdx=\\d+"
-    },
-    {
-     "type": "links",
-     "url": "https://www.dcco.kr/web/board/list.do?mId=113&keyField=subject&key=사업수행능력",
-     "keywords": [
-      "사업수행능력"
-     ],
-     "link_regex": "brdIdx=\\d+"
-    },
-    {
-     "type": "links",
-     "url": "https://www.dcco.kr/web/board/list.do?mId=191&keyField=subject&key=사업수행능력",
-     "keywords": [
-      "사업수행능력"
-     ],
-     "link_regex": "brdIdx=\\d+"
-    }
-   ]
-  },
-  {
-   "id": "org-ucorp",
-   "name": "울산도시공사",
-   "group": "공사·공기업",
-   "home": "https://www.umca.co.kr",
-   "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
-   "note": "공지/공고 > 공지사항 (제목 '평가기준'·'사업수행능력' 검색). 용역별 세부평가기준(안)·확정안과 업무중복도 자료 공개가 올라옴(단지·도시개발: 울산 U-밸리 산업단지 기본 및 실시설계 2025-08-13, 도심융합특구 기본 및 실시설계 2025-10-21, 자동차일반산업단지 건설사업관리 2026-07-20). 울산시 훈령 제547호·국토부 고시 제2025-387호를 따름",
-   "sources": [
-    {
-     "type": "links",
-     "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
-     "post": {
-      "page": "1",
-      "searchType": "DATA_TITLE",
-      "searchTxt": "평가기준"
-     },
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ],
-     "link_regex": "dataId=\\d+"
-    },
-    {
-     "type": "links",
-     "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
-     "post": {
-      "page": "1",
-      "searchType": "DATA_TITLE",
-      "searchTxt": "사업수행능력"
-     },
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ],
-     "link_regex": "dataId=\\d+"
-    }
-   ]
-  },
-  {
-   "id": "org-ex",
-   "name": "한국도로공사",
-   "group": "공사·공기업",
-   "home": "https://www.ex.co.kr",
-   "url": "https://ebid.ex.co.kr/default.do",
-   "note": "전자조달 > 고객광장 > 자료실 > 용역의 PQ·평가기준 64개 분류를 자동 수집(분류별 최신 3개 파일, 수정일 기준). 고속국도 설계·조경설계·교통영향평가·환경영향평가 등 포함. 단지·도시계획 전용 분류는 확인되지 않음(목록 전체 확인 기준)",
-   "sources": [
-    {
-     "type": "ebid_ex",
-     "link": "https://ebid.ex.co.kr/default.do",
-     "latest": 3,
-     "groups": [
-      [
-       "RFMR-PS-PBS02",
-       "용역입찰유의서"
+  "sites": [
+    {
+      "id": "molit",
+      "name": "국토교통부",
+      "group": "국토교통부",
+      "home": "https://www.molit.go.kr",
+      "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
+      "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.molit.go.kr/USR/I0204/m_45/lst.jsp?search=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srch_usr_titl=Y",
+          "keywords": [
+            "건설엔지니어링",
+            "건설기술용역"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "건축사법",
+            "측량"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://www.molit.go.kr/USR/law/m_36/lst.jsp?psize=100&lcmspage=1",
+          "keywords": [
+            "사업수행능력 세부평가기준"
+          ],
+          "require": [
+            "건설엔지니어링"
+          ]
+        }
       ],
-      [
-       "RFMR-PS-PBS15",
-       "용역계약일반조건"
-      ],
-      [
-       "RFMR-PS-PBS16",
-       "용역계약특수조건( I )"
-      ],
-      [
-       "RFMR-PS-PBS17",
-       "용역계약특수조건( II )"
-      ],
-      [
-       "RFMR-PS-PBS01",
-       "용역적격심사세부기준"
-      ],
-      [
-       "RFMR-PS-PBS08",
-       "협상에 의한 계약체결 세부기준"
-      ],
-      [
-       "RFMR-PS-PBS61",
-       "(구) 설계 용역 종합심사낙찰제 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS66",
-       "용역계약 종합심사낙찰제 세부심사기준"
-      ],
-      [
-       "RFMR-PS-PBS19",
-       "용역 기타"
-      ],
-      [
-       "RFMR-PS-PBS57",
-       "ITS 구축 감리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS56",
-       "ITS 사업 설계용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS09",
-       "강교감리용역 과업수행계획서 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS36",
-       "강교감리용역 기술자평가서 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS74",
-       "건물 소방(기계)공사 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS53",
-       "건설사업관리용역(시공단계) 기술자평가서 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS52",
-       "건설사업관리용역(시공단계) 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS23",
-       "건설폐기물처리용역 적격업체 평가기준"
-      ],
-      [
-       "e33b2a80-c704-483d-abd2-fb044c72e7cd",
-       "건축공사 건설사업관리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS26",
-       "검측감리용역 기술제안서 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS22",
-       "검측감리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS67",
-       "고속도로 교통정체 개선계획 수립 엔지니어링 사업수행능력 평가기준"
-      ],
-      [
-       "9b2d6662-7916-4cc7-8503-b6749da93fe5",
-       "고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS64",
-       "고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS65",
-       "고속도로 유지관리 건설사업관리용역(시공단계) 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS68",
-       "고속도로 사전타당성조사 엔지니어링 사업수행능력 평가기준"
-      ],
-      [
-       "21e1dbaf-0788-4de8-aad9-a26c6e57fd28",
-       "교통량 영상촬영 조사 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS32",
-       "교통영향평가 용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS70",
-       "국도 ITS 구축 감리용역 사업수행능력 평가기준"
-      ],
-      [
-       "b287e043-6fa9-4a38-9ea1-dee14a78f5d7",
-       "국도 ITS 구축 실시설계 용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS63",
-       "국도ITS 운영관리용역 사업수행능력 평가기준 및 신청안내서"
-      ],
-      [
-       "RFMR-PS-PBS50",
-       "기본설계용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS21",
-       "기술자문용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS45",
-       "도로안전진단 PQ평가기준"
-      ],
-      [
-       "RFMR-PS-PBS51",
-       "매장문화재조사용역 적격심사 세부기준"
-      ],
-      [
-       "RFMR-PS-PBS55",
-       "민자수탁 고속도로 정보통신시설 유지관리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS69",
-       "별도의 재해영향 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS59",
-       "비탈면 및 옹벽 PQ평가기준"
-      ],
-      [
-       "RFMR-PS-PBS37",
-       "소프트웨어 기술성 평가기준(소프트웨어 용역 사업수행 능력 평가기준)"
-      ],
-      [
-       "RFMR-PS-PBS10",
-       "시공감리 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS27",
-       "시공감리용역 기술제안서 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS58",
-       "시설개량공사 건설사업관리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS24",
-       "고속국도 설계 엔지니어링 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS62",
-       "전기공사 감리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS12",
-       "전기설계 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS20",
-       "전면책임감리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS31",
-       "정밀안전진단용역 PQ기준"
-      ],
-      [
-       "RFMR-PS-PBS30",
-       "정밀점검용역 PQ기준"
-      ],
-      [
-       "RFMR-PS-PBS60",
-       "정보통신유지관리용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS34",
-       "조경설계 엔지니어링 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS71",
-       "지하안전영향평가"
-      ],
-      [
-       "RFMR-PS-PBS72",
-       "지형현황도"
-      ],
-      [
-       "RFMR-PS-PBS54",
-       "측량용역 사업수행능력 평가기준"
-      ],
-      [
-       "2209dd4b-17c7-41a5-945b-59a066ae5c12",
-       "터널 방재분야 안전성 평가용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS73",
-       "터널 환기 및 방재시설 유지관리용역 사업수행능력평가기준"
-      ],
-      [
-       "RFMR-PS-PBS28",
-       "터널기계설비공사 설계용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS33",
-       "토질조사용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS14",
-       "환경영향평가 등 용역 사업수행능력 평가기준"
-      ],
-      [
-       "RFMR-PS-PBS80",
-       "고속도로 유지관리 건설사업관리용역(시공단계) 기술인평가 평가기준"
-      ],
-      [
-       "fa90dc1e-e7f8-42f1-bd0b-3d57fa22457d",
-       "방음시설 설치공사 설계엔지니어링 사업수행능력(PQ) 평가기준"
-      ],
-      [
-       "df19c1e8-fc98-4be6-9ec5-f716c0a303f2",
-       "소방시설공사 감리용역 사업수행능력 평가기준"
-      ],
-      [
-       "2352907c-82b3-43f6-96b1-0d2190a87a85",
-       "고속도로 리모델링 실시설계 엔지니어링 평가기준"
-      ],
-      [
-       "e4bc0b6a-399f-41b8-970b-816ff6cf4452",
-       "고속도로 건설공사 품질시험용역 사업수행능력 평가기준"
-      ],
-      [
-       "90da9435-98ad-45dd-b76b-a2f9abfee906",
-       "건축물 정밀안전진단용역 사업수행능력 평가기준"
-      ],
-      [
-       "62c2fc68-d48d-4120-9da5-a3e3e3fdd3bc",
-       "비탈면 보완공사 설계 엔지니어링 사업수행능력 평가기준"
+      "seed": [
+        {
+          "title": "건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-387호)",
+          "link": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?lcmspage=1&idx=18604",
+          "date": "2025-07-09"
+        },
+        {
+          "title": "건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-120호)",
+          "link": "https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?lcmspage=1&idx=18481",
+          "date": "2025-03-13"
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "org-kwater",
-   "name": "한국수자원공사",
-   "group": "공사·공기업",
-   "home": "https://www.kwater.or.kr",
-   "url": "https://ebid.kwater.or.kr/",
-   "note": "전자조달시스템 > 고객광장 > 자료실(용역)·공지사항 (제목 '사업수행능력' 검색, 자바스크립트 화면의 JSON 목록을 직접 읽음). 「기술용역 사업수행능력평가 공통기준」이 2026-01-07 개정본까지 게시됨. 수자원 분야 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
-   "sources": [
-    {
-     "type": "json_api",
-     "url": "https://ebid.kwater.or.kr/common/Bbs/selectCommonBbsList.do",
-     "link": "https://ebid.kwater.or.kr/",
-     "headers": {
-      "client-type": "WEBSQUARE"
-     },
-     "body": {
-      "dmaSearchData": {
-       "bbsId": "BID0000000059",
-       "clsCd": "",
-       "sysDivCd": "BID",
-       "rowStatus": "",
-       "nttNo": "",
-       "useYn": "",
-       "searchNttTit": "사업수행능력",
-       "recordCountPerPage": "20",
-       "searchNttClsCd2": "",
-       "searchNtfStrtDe": "",
-       "searchNtfEndDe": "",
-       "searchFrstRegistStrtDt": "",
-       "searchFrstRegistEndDt": "",
-       "pageIndex": "{page}"
-      },
-      "ktagTokenField": "BID_savedToken",
-      "BID_savedToken": null
-     },
-     "list_path": "data.list",
-     "id_field": "nttNo",
-     "title_field": "nttTit",
-     "date_field": "frstRegistDt",
-     "prefix_field": "nttClsNm1",
-     "pages": 2,
-     "keywords": [
-      "사업수행능력",
-      "평가기준",
-      "유사용역"
-     ]
     },
     {
-     "type": "json_api",
-     "url": "https://ebid.kwater.or.kr/common/Bbs/selectCommonBbsList.do",
-     "link": "https://ebid.kwater.or.kr/",
-     "headers": {
-      "client-type": "WEBSQUARE"
-     },
-     "body": {
-      "dmaSearchData": {
-       "bbsId": "BID0000000003",
-       "clsCd": "FMS_0067",
-       "sysDivCd": "BID",
-       "rowStatus": "",
-       "nttNo": "",
-       "useYn": "",
-       "searchNttTit": "사업수행능력",
-       "recordCountPerPage": "20",
-       "searchNttClsCd2": "",
-       "searchNtfStrtDe": "",
-       "searchNtfEndDe": "",
-       "searchFrstRegistStrtDt": "",
-       "searchFrstRegistEndDt": "",
-       "pageIndex": "{page}"
-      },
-      "ktagTokenField": "BID_savedToken",
-      "BID_savedToken": null
-     },
-     "list_path": "data.list",
-     "id_field": "nttNo",
-     "title_field": "nttTit",
-     "date_field": "frstRegistDt",
-     "prefix_field": "nttClsNm1",
-     "pages": 2,
-     "keywords": [
-      "사업수행능력",
-      "평가기준",
-      "유사용역"
-     ]
+      "id": "seoul",
+      "name": "서울특별시",
+      "home": "https://www.seoul.go.kr",
+      "url": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability",
+      "sources": [
+        {
+          "type": "json_list",
+          "url": "https://seoulboard.seoul.go.kr/front/bbs.json?bbsNo=14810&cmd=list&curPage={page}",
+          "pages": 3,
+          "list_keys": [
+            "noticeListVO",
+            "listVO"
+          ],
+          "link_template": "https://news.seoul.go.kr/citybuild/technical/detailed_evaluation_criteria_for_project_execution_ability#view/{id}",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서",
+            "행정예고"
+          ]
+        },
+        {
+          "type": "feed",
+          "urls": [
+            "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
+            "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80/feed",
+            "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5/feed"
+          ],
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%82%ac%ec%97%85%ec%88%98%ed%96%89%eb%8a%a5%eb%a0%a5-%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
+          "container": "#sub_centent",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "skip_titles": [
+            "사업수행능력 세부평가 기준",
+            "건설엔지니어링 및 시공평가"
+          ],
+          "link_regex": "/archives/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://news.seoul.go.kr/citybuild/archives/tag/%ec%84%b8%eb%b6%80%ed%8f%89%ea%b0%80%ea%b8%b0%ec%a4%80",
+          "container": "#sub_centent",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "skip_titles": [
+            "사업수행능력 세부평가 기준",
+            "건설엔지니어링 및 시공평가"
+          ],
+          "link_regex": "/archives/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "group": "광역지자체",
+      "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)"
     },
     {
-     "type": "json_api",
-     "url": "https://ebid.kwater.or.kr/common/Bbs/selectCommonBbsList.do",
-     "link": "https://ebid.kwater.or.kr/",
-     "headers": {
-      "client-type": "WEBSQUARE"
-     },
-     "body": {
-      "dmaSearchData": {
-       "bbsId": "BID0000000003",
-       "clsCd": "FMS_0067",
-       "sysDivCd": "BID",
-       "rowStatus": "",
-       "nttNo": "",
-       "useYn": "",
-       "searchNttTit": "유사용역",
-       "recordCountPerPage": "20",
-       "searchNttClsCd2": "",
-       "searchNtfStrtDe": "",
-       "searchNtfEndDe": "",
-       "searchFrstRegistStrtDt": "",
-       "searchFrstRegistEndDt": "",
-       "pageIndex": "{page}"
-      },
-      "ktagTokenField": "BID_savedToken",
-      "BID_savedToken": null
-     },
-     "list_path": "data.list",
-     "id_field": "nttNo",
-     "title_field": "nttTit",
-     "date_field": "frstRegistDt",
-     "prefix_field": "nttClsNm1",
-     "pages": 2,
-     "keywords": [
-      "사업수행능력",
-      "평가기준",
-      "유사용역"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "org-kr",
-   "name": "국가철도공단",
-   "group": "공사·공기업",
-   "home": "https://www.kr.or.kr",
-   "url": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000",
-   "note": "KR전자조달 자료실 — 설계등 건설엔지니어링 PQ(노반·궤도·교통·기계설비 등 철도 전용) 2025-11-04 시행분까지 확인. 단지·도시계획 해당 기준은 없음",
-   "sources": [
-    {
-     "type": "table_rows",
-     "url": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000&pageIndex={page}",
-     "link": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000",
-     "pages": 4,
-     "prefix_kind": false,
-     "keywords": [
-      "사업수행능력"
-     ],
-     "exclude": [
-      "(안)",
-      "의견",
-      "결과",
-      "면접"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "org-korail",
-   "name": "한국철도공사",
-   "group": "공사·공기업",
-   "home": "https://www.korail.com",
-   "url": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
-   "note": "전자조달시스템 > 고객지원센터 > 규정서식 > 용역 > 심사기준 (자바스크립트 표의 목록을 직접 읽음). 토목분야 설계 등 용역사업자 사업수행능력 세부평가기준(2025.05.01), 차량기지 건설엔지니어링사업자(2026.02.27), 궤도설계(2026.06.16) 등 게시. 철도 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
-   "sources": [
-    {
-     "type": "korail",
-     "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
-     "queries": [
-      {
-       "class": "B03",
-       "code": "A05"
-      }
-     ],
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "org-ekr",
-   "name": "한국농어촌공사",
-   "group": "공사·공기업",
-   "home": "https://www.ekr.or.kr",
-   "url": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
-   "note": "입찰정보 > 입찰·계약정보 > 입찰자료: 자체 PQ 규정을 두지 않고 조달청 건설엔지니어링사업자 사업수행능력 세부평가기준, 환경영향평가업자 사업수행능력 세부평가기준 등 외부 기준 링크를 게시(확인). 페이지 변경(게시 기준 추가·교체)을 감지함",
-   "sources": [
-    {
-     "type": "hash",
-     "url": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
-     "include_onclick": true
-    }
-   ]
-  },
-  {
-   "id": "org-keco",
-   "name": "한국환경공단",
-   "group": "공사·공기업",
-   "home": "https://www.keco.or.kr",
-   "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
-   "note": "열린공간 > 공지사항, 공고 및 자료실 (제목 검색). 두 게시판에서 '사업수행능력'·'평가기준'·'세부평가' 제목 검색 결과 0건(2026-12-22 확인). 새 게시물이 올라오면 감지하도록 연결해 둠",
-   "sources": [
-    {
-     "type": "onclick_rows",
-     "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do?rows=20&cpage=1&condition=TITLE&keyword=사업수행능력",
-     "link": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
-     "row_selector": "table tbody tr",
-     "title_selector": "td.tit a",
-     "id_regex": "article_seq=(\\d+)",
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ]
+      "id": "busan",
+      "name": "부산광역시",
+      "home": "https://www.busan.go.kr",
+      "note": "부산소식 > 고시공고 (제목 '세부평가기준' 검색). 자료실도 함께 확인. GitHub 서버에서 접속이 막힐 때는 직접 확인해 둔 공고를 보여줌",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.busan.go.kr/nbgosi/list?curPage=1&conIfmStdt=2020-01-01&conIfmEnddt=2030-12-31&conGosiGbn=&schKeyType=A&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "nbgosi/view",
+          "runner": "local",
+          "browser": true
+        },
+        {
+          "type": "links",
+          "url": "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "bireference/\\d+",
+          "runner": "local",
+          "browser": true
+        }
+      ],
+      "url": "https://www.busan.go.kr/depart/bireference",
+      "group": "광역지자체",
+      "seed": [
+        {
+          "title": "부산광역시 정밀안전점검 또는 정밀안전진단 용역사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=72267&gosiGbn=A",
+          "date": "2025-05-12"
+        },
+        {
+          "title": "부산광역시 건설사업관리용역사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=72265&gosiGbn=A",
+          "date": "2025-05-12"
+        },
+        {
+          "title": "부산광역시 설계등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=72263&gosiGbn=A",
+          "date": "2025-05-12"
+        },
+        {
+          "title": "사후환경영향조사용역(공사시) 사업수행능력 세부평가기준 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=75032&gosiGbn=A",
+          "date": "2025-11-28"
+        },
+        {
+          "title": "사업수행능력 세부평가기준 공고(2025년 부산광역시 도로하부 공동탐사 용역)",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=71552&gosiGbn=A",
+          "date": "2025-03-31"
+        },
+        {
+          "title": "사업수행능력 세부평가기준 공고(2025년 도로 지하시설물 통합GPR탐사 안전점검 용역)",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=71544&gosiGbn=A",
+          "date": "2025-03-31"
+        },
+        {
+          "title": "부산광역시 정밀안전점검 또는 정밀안전진단 용역사업자 사업수행능력 세부평가기준 개정",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=65503&gosiGbn=A",
+          "date": "2024-02-16"
+        },
+        {
+          "title": "부산광역시 건설사업관리용역사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=65502&gosiGbn=A",
+          "date": "2024-02-16"
+        },
+        {
+          "title": "부산광역시 설계등 건설엔지니어링사업자 사업수행능력 세부평가기준",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=65489&gosiGbn=A",
+          "date": "2024-02-16"
+        },
+        {
+          "title": "부산광역시 정밀안전점검 또는 정밀안전진단 용역사업자사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=61349&gosiGbn=A",
+          "date": "2023-04-11"
+        },
+        {
+          "title": "부산광역시 건설사업관리용역사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=61347&gosiGbn=A",
+          "date": "2023-04-11"
+        },
+        {
+          "title": "부산광역시 설계 등 용역사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.busan.go.kr/nbgosi/view?sno=61346&gosiGbn=A",
+          "date": "2023-04-11"
+        }
+      ]
     },
     {
-     "type": "onclick_rows",
-     "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do?rows=20&cpage=1&condition=TITLE&keyword=평가기준",
-     "link": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
-     "row_selector": "table tbody tr",
-     "title_selector": "td.tit a",
-     "id_regex": "article_seq=(\\d+)",
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ]
+      "id": "daegu",
+      "name": "대구광역시",
+      "home": "https://www.daegu.go.kr",
+      "note": "고시/공고 시스템 (제목 검색)",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+      "group": "광역지자체"
     },
     {
-     "type": "onclick_rows",
-     "url": "https://www.keco.or.kr/web/lay1/bbs/S1T260C262/A/113/list.do?rows=20&cpage=1&condition=TITLE&keyword=사업수행능력",
-     "link": "https://www.keco.or.kr/web/lay1/bbs/S1T260C262/A/113/list.do",
-     "row_selector": "table tbody tr",
-     "title_selector": "td.tit a",
-     "id_regex": "article_seq=(\\d+)",
-     "keywords": [
-      "사업수행능력",
-      "평가기준"
-     ]
+      "id": "incheon",
+      "name": "인천광역시",
+      "home": "https://www.incheon.go.kr",
+      "note": "건설 > 기술정보 게시판",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=1",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=2",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=3",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=4",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "links",
+          "url": "https://www.incheon.go.kr/build/BU050203?curPage=5",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "/build/BU050203/\\d+",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "https://www.incheon.go.kr/build/BU050203",
+      "group": "광역지자체"
+    },
+    {
+      "id": "gwangju",
+      "name": "광주광역시",
+      "home": "https://www.gwangju.go.kr",
+      "note": "광주·전남이 2026.7.1 전남광주통합특별시로 통합. 고시공고는 sido.jeonnam.go.kr 한 시스템에서 함께 제공(옛 광주 주소는 502). 제목에 '광주'가 든 공고만 이 행에 모음",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준",
+            "광주"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "verify": false
+        }
+      ],
+      "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+      "group": "광역지자체"
+    },
+    {
+      "id": "daejeon",
+      "name": "대전광역시",
+      "home": "https://www.daejeon.go.kr",
+      "note": "고시/공고 게시판 (제목 검색)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908&conifmstdt=2015-01-01&conifmenddt=2026-12-31&title=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "link_regex": "drhGosiView\\.do",
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서",
+            "용역)",
+            "공사)"
+          ]
+        }
+      ],
+      "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
+      "group": "광역지자체"
+    },
+    {
+      "id": "ulsan",
+      "name": "울산광역시",
+      "home": "https://www.ulsan.go.kr",
+      "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000",
+          "post": {
+            "srchGubun": "",
+            "srchType": "srchSj",
+            "srchWord": "사업수행능력 세부평가기준에 관한 규정"
+          },
+          "keywords": [
+            "세부평가기준에 관한 규정"
+          ],
+          "exclude": [
+            "행정처분"
+          ],
+          "link_regex": "/\\d+\\.ulsan"
+        }
+      ],
+      "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
+      "group": "광역지자체"
+    },
+    {
+      "id": "sejong",
+      "name": "세종특별자치시",
+      "home": "https://www.sejong.go.kr",
+      "note": "세종소식 > 고시/공고 (일반공고·고시, 제목 '세부평가기준' 검색). 상·하수도분야 기준과 용역별 공고(예: 세종 스마트 국가산단 기반시설 기본 및 실시설계 2026-03) 확인",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do",
+          "post": {
+            "pageSize": "10",
+            "pageIndex": "1",
+            "gubun": "C1_1",
+            "searchCondition": "not_ancmt_sj",
+            "searchKeyword": "세부평가기준",
+            "pageUnit": "30"
+          },
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "수행실적평가서"
+          ],
+          "link_regex": "view\\.do\\?not_ancmt_mgt_no=\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030302/C1_2/list.do",
+          "post": {
+            "pageSize": "10",
+            "pageIndex": "1",
+            "gubun": "C1_2",
+            "searchCondition": "not_ancmt_sj",
+            "searchKeyword": "세부평가기준",
+            "pageUnit": "30"
+          },
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "수행실적평가서"
+          ],
+          "link_regex": "view\\.do\\?not_ancmt_mgt_no=\\d+"
+        }
+      ],
+      "group": "광역지자체",
+      "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do"
+    },
+    {
+      "id": "gyeonggi",
+      "name": "경기도",
+      "home": "https://www.gg.go.kr",
+      "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
+      "sources": [
+        {
+          "type": "json_list",
+          "url": "https://www.gg.go.kr/ajax/board/getList.do",
+          "pages": 1,
+          "post": {
+            "bsIdx": "469",
+            "bcIdx": "",
+            "menuId": "1547",
+            "isManager": "false",
+            "isCharge": "false",
+            "keyfield": "SUBJECT",
+            "keyword": "건설엔지니어링사업자 사업수행능력 세부평가기준",
+            "sdate": "",
+            "edate": "",
+            "page": "{page}",
+            "length": "50"
+          },
+          "list_keys": [
+            "items"
+          ],
+          "id_field": "B_IDX",
+          "title_field": "SUBJECT",
+          "date_field": "WRITE_DATE2",
+          "link_template": "https://www.gg.go.kr/bbs/boardView.do?bIdx={id}&bsIdx=469&menuId=1547",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "개정안",
+            "공람",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        },
+        {
+          "type": "json_list",
+          "url": "https://www.gg.go.kr/ajax/board/getList.do",
+          "pages": 1,
+          "post": {
+            "bsIdx": "469",
+            "bcIdx": "",
+            "menuId": "1547",
+            "isManager": "false",
+            "isCharge": "false",
+            "keyfield": "SUBJECT",
+            "keyword": "건설엔지니어링사업자 사업수행능력평가 세부평가기준",
+            "sdate": "",
+            "edate": "",
+            "page": "{page}",
+            "length": "50"
+          },
+          "list_keys": [
+            "items"
+          ],
+          "id_field": "B_IDX",
+          "title_field": "SUBJECT",
+          "date_field": "WRITE_DATE2",
+          "link_template": "https://www.gg.go.kr/bbs/boardView.do?bIdx={id}&bsIdx=469&menuId=1547",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "개정안",
+            "공람",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
+      "seed": [
+        {
+          "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5734호)",
+          "link": "https://www.gg.go.kr/bbs/boardView.do?bIdx=180272066&bsIdx=469&menuId=1547",
+          "date": "2025-07-04"
+        },
+        {
+          "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5474호)",
+          "link": "https://www.gg.go.kr/bbs/boardView.do?bIdx=167450882&bsIdx=469&menuId=1547",
+          "date": "2025-04-23"
+        },
+        {
+          "title": "경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2023-5497호)",
+          "link": "https://www.gg.go.kr/bbs/boardView.do?bsIdx=469&bIdx=76073982&menuId=1547&bcIdx=599",
+          "date": "2023-05-04"
+        }
+      ],
+      "group": "광역지자체"
+    },
+    {
+      "id": "gangwon",
+      "name": "강원특별자치도",
+      "home": "https://www.provin.gangwon.kr",
+      "note": "도정마당 > 공고/고시 (제목 '세부평가기준' 검색, 링크가 자바스크립트라 행 단위로 읽음)",
+      "sources": [
+        {
+          "type": "onclick_rows",
+          "url": "https://state.gwd.go.kr/portal/bulletin/notification?pageIndex={page}&recordCountPerPage=50&searchFromDate=2020-01-01&searchToDate=2030-12-31&searchCondition=TITLE&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "link": "https://state.gwd.go.kr/portal/bulletin/notification",
+          "link_tpl": "https://state.gwd.go.kr/portal/bulletin/notification?articleSeq={id}",
+          "pages": 2,
+          "row_selector": "table tbody tr",
+          "title_selector": "td.skinTb-sbj a",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "https://state.gwd.go.kr/portal/bulletin/notification",
+      "group": "광역지자체"
+    },
+    {
+      "id": "chungbuk",
+      "name": "충청북도",
+      "home": "https://www.chungbuk.go.kr",
+      "note": "고시/공고 (제목 '세부평가기준' 검색, 분야별 기준이 따로 올라옴)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422&pageUnit=50&searchCnd=title&searchKrwd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "selectGosiPblancView\\.do"
+        }
+      ],
+      "url": "https://www.chungbuk.go.kr/www/selectGosiPblancList.do?key=422",
+      "group": "광역지자체"
+    },
+    {
+      "id": "chungnam",
+      "name": "충청남도",
+      "home": "https://www.chungnam.go.kr",
+      "note": "도 및 산하기관 공고 (제목 '세부평가기준' 검색, 2020년~)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487&pageIndex=1&cl1CdValue=&sdate=2020-01-01&edate=2030-12-31&searchCnd=1&searchWrd=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&pageUnit=30",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "province/view\\.do",
+          "container": "table"
+        }
+      ],
+      "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
+      "group": "광역지자체"
+    },
+    {
+      "id": "jeonbuk",
+      "name": "전북특별자치도",
+      "home": "https://www.jeonbuk.go.kr",
+      "note": "전북소식 > 공고/고시 (제목 '세부평가기준' 검색, 2020년~)",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.jeonbuk.go.kr/board/list.jeonbuk?menuCd=DOM_000000102002005000&boardId=BBS_0000129&listCel=1&searchStartDt=2020-01-01&searchEndDt=2030-12-31&searchType=DATA_TITLE&listRow=30&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "board/view\\.jeonbuk"
+        }
+      ],
+      "url": "https://www.jeonbuk.go.kr/board/list.jeonbuk?boardId=BBS_0000129&menuCd=DOM_000000102002005000",
+      "group": "광역지자체"
+    },
+    {
+      "id": "jeonnam",
+      "name": "전라남도",
+      "home": "https://www.jeonnam.go.kr",
+      "note": "고시/공고 (제목 '세부평가기준' 검색). 전남 자체 「건설엔지니어링사업자 사업수행능력 세부평가기준」 변경 공고가 있음(2024-07-02, 2025-10-17 확인). 통합특별시 출범 후 기준은 별도 확인 필요 / 2026-07-01 이후 공고는 전남광주통합특별시 고시공고 시스템(sido.jeonnam.go.kr)에서도 수집 / 2026.7.1 이후 전남광주통합특별시. 제목에 '광주광역시'가 든 공고는 광주광역시 행으로 분리",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.jeonnam.go.kr/J0203/boardList.do",
+          "post": {
+            "menuId": "jeonnam0203000000",
+            "boardId": "J0203",
+            "searchType": "1",
+            "searchText": "세부평가기준"
+          },
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "수행실적평가서"
+          ],
+          "link_regex": "boardView\\.do\\?seq=\\d+",
+          "verify": false
+        },
+        {
+          "type": "citynet",
+          "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 2,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "수행실적평가서",
+            "광주광역시"
+          ],
+          "verify": false
+        }
+      ],
+      "url": "https://www.jeonnam.go.kr/J0203/boardList.do?menuId=jeonnam0203000000",
+      "group": "광역지자체"
+    },
+    {
+      "id": "gyeongbuk",
+      "name": "경상북도",
+      "home": "https://www.gb.go.kr",
+      "note": "도정소식 > 고시공고 (제목 '세부평가기준' 검색, 자바스크립트 목록을 행 단위로 읽음). 경북 자체 기준 개정과 용역별 세부평가기준 공고가 함께 올라옴",
+      "sources": [
+        {
+          "type": "onclick_rows",
+          "url": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "row_selector": "table tbody tr",
+          "title_selector": ".title_text",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "수행실적평가서"
+          ]
+        }
+      ],
+      "url": "https://www.gb.go.kr/page/link.do?mn=10109&pageNo=67",
+      "seed": [
+        {
+          "title": "경상북도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2024-640호)",
+          "link": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=2&B_NUM=394878801&B_STEP=394878800",
+          "date": "2024-03-21"
+        }
+      ],
+      "group": "광역지자체"
+    },
+    {
+      "id": "gyeongnam",
+      "name": "경상남도",
+      "home": "https://www.gyeongnam.go.kr",
+      "note": "고시/공고 시스템 (제목 검색)",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "건설엔지니어링사업자",
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서",
+            "용역)",
+            "공사)"
+          ]
+        }
+      ],
+      "seed": [
+        {
+          "title": "경상남도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2024-856호)",
+          "link": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=45933&gosiGbn=A",
+          "date": "2024-05-09"
+        }
+      ],
+      "url": "https://minwon.gyeongnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+      "group": "광역지자체"
+    },
+    {
+      "id": "jeju",
+      "name": "제주특별자치도",
+      "home": "https://www.jeju.go.kr",
+      "note": "고시/공고 시스템 (제목 검색)",
+      "sources": [
+        {
+          "type": "citynet",
+          "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+          "search": "세부평가기준",
+          "pages": 3,
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "건설엔지니어링사업자",
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서",
+            "용역)",
+            "공사)"
+          ]
+        }
+      ],
+      "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
+      "group": "광역지자체"
+    },
+    {
+      "id": "org-lh",
+      "name": "한국토지주택공사(LH)",
+      "group": "공사·공기업",
+      "home": "https://www.lh.or.kr",
+      "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
+      "note": "전자조달 자료실 ‘설계PQ 지침(단지조성 등 설계)’ 최신 개정분 — 제23차 2026-05-19 확인",
+      "sources": [
+        {
+          "type": "attach_list",
+          "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
+          "post": {
+            "classfiCd": "1019",
+            "detailClassfiCd": "0102"
+          },
+          "link": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
+          "label": "[종합심사낙찰제] ",
+          "latest": 2,
+          "exclude": [
+            "엑셀",
+            "excel",
+            "자기평가표",
+            "TOOL",
+            "안내문",
+            "Q&A",
+            "(안)"
+          ]
+        },
+        {
+          "type": "attach_list",
+          "url": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutDetailPopCmd.dev",
+          "post": {
+            "classfiCd": "1023",
+            "detailClassfiCd": "0303"
+          },
+          "link": "https://ebid.lh.or.kr/ebid.cm.om.cmd.DataOutListCmd.dev",
+          "label": "[사업수행능력평가 지침(설계)] ",
+          "latest": 2,
+          "exclude": [
+            "엑셀",
+            "excel",
+            "자기평가표",
+            "TOOL",
+            "안내문",
+            "Q&A",
+            "(안)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org-gh",
+      "name": "경기주택도시공사(GH)",
+      "group": "공사·공기업",
+      "home": "https://www.gh.or.kr",
+      "url": "https://www.gh.or.kr/gh/notice.do",
+      "note": "공지사항 제목 검색 (개정안 의견조회 포함) — 2026-05-15 ‘설계 등 건설엔지니어링사업자 사업수행능력 평가기준’ 개정(안) 확인",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.gh.or.kr/gh/notice.do?mode=list&srSearchKey=article_title&srSearchVal=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5",
+          "keywords": [
+            "건설엔지니어링",
+            "설계 등 용역사업자",
+            "설계등 용역사업자",
+            "건설사업관리용역사업자"
+          ],
+          "require": [
+            "사업수행능력"
+          ],
+          "exclude": [
+            "결과",
+            "면접",
+            "평가위원",
+            "수행실적평가서",
+            "업무중복도",
+            "재해영향평가",
+            "환경영향평가",
+            "측량"
+          ],
+          "link_regex": "mode=view"
+        }
+      ]
+    },
+    {
+      "id": "org-sh",
+      "name": "서울주택도시공사(SH)",
+      "group": "공사·공기업",
+      "home": "https://www.i-sh.co.kr",
+      "url": "https://www.i-sh.co.kr",
+      "note": "자체 게시판에서 기준 공고를 찾지 못해(입찰공고는 공고일 7일 단위 조회만 가능) 링크만 제공",
+      "sources": []
+    },
+    {
+      "id": "org-ih",
+      "name": "인천도시공사(iH)",
+      "group": "공사·공기업",
+      "home": "https://www.ih.co.kr",
+      "url": "https://www.ih.co.kr/main/customer/notification/notice.jsp",
+      "note": "iH알림 > 공지사항(제목 검색). 입찰공고는 나라장터에서만 올라와 자체 게시판이 없음. GitHub 서버 접속이 막혀 직접 확인한 공고를 보여줌",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.ih.co.kr/main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준",
+            "PQ작성지침"
+          ],
+          "link_regex": "bcd=notice",
+          "exclude": [
+            "안전보건"
+          ],
+          "runner": "local"
+        }
+      ],
+      "seed": [
+        {
+          "title": "「제물포역 북측 도심 공공주택 복합사업 조사설계용역」용역사업 집행계획 및 사업수행능력평가서 제출 안내공고 관련 질의답변 및 사업수행능력 세부평가기준 및 작성안내서(질의의견 반영분) 게시",
+          "link": "https://www.ih.co.kr/main/bbs/bbsMsgDetail.do?msg_seq=3184&bcd=notice",
+          "date": "2022-07-29"
+        },
+        {
+          "title": "iH 전기공사 감리용역 PQ작성지침 및 세부평가기준 공개 및 의견수렴",
+          "link": "https://www.ih.co.kr/main/bbs/bbsMsgDetail.do?msg_seq=3960&bcd=notice",
+          "date": "2025-03-20"
+        }
+      ]
+    },
+    {
+      "id": "org-bmc",
+      "name": "부산도시공사",
+      "group": "공사·공기업",
+      "home": "https://www.bmc.busan.kr",
+      "url": "https://www.bmc.busan.kr/index.do?menuCd=DOM_000000101001001000",
+      "note": "BMC소식 > 공지사항 (제목 '세부평가기준' 검색). 용역별 사업수행능력 세부평가기준(안) 의견수렴 공고가 올라옴(단지사업처 센텀2지구 도시첨단산업단지 2024-08-05 등). 별도의 상시 PQ 규정은 확인하지 못함 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.bmc.busan.kr/board/list2.do?boardId=BBS_0000001&startPage=1&searchType=DATA_TITLE&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&orderBy=DATA_SID%20DESC",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "board/view\\.do"
+        }
+      ]
+    },
+    {
+      "id": "org-duco",
+      "name": "대구도시개발공사",
+      "group": "공사·공기업",
+      "home": "https://www.dudc.or.kr",
+      "url": "https://www.dudc.or.kr/ko/page.do?mnu_uid=100&appId=notice",
+      "note": "공지 및 공고 > 공지사항 (제목 '사업수행능력' 검색). 용역별 세부평가기준 공개·확정 공고와 업무중첩도 자료 공개가 올라옴(예: 제2수성알파시티 환경영향평가 2025-09-03, 대구대공원 전기설계 2025-12-30). 별도의 상시 PQ 규정은 확인하지 못함",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.dudc.or.kr/ko/page.do?mnu_uid=100&appId=notice&srchColumn=board_title&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5",
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ],
+          "link_regex": "board_idx=\\d+"
+        }
+      ]
+    },
+    {
+      "id": "org-gjud",
+      "name": "광주도시공사",
+      "group": "공사·공기업",
+      "home": "http://www.gmcc.co.kr",
+      "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
+      "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=list&b_list=50&nPage=1&keyField=T&keyWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "keywords": [
+            "세부평가기준"
+          ],
+          "require": [
+            "세부평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "link_regex": "act=view",
+          "runner": "local",
+          "verify": false
+        }
+      ]
+    },
+    {
+      "id": "org-djdsc",
+      "name": "대전도시공사",
+      "group": "공사·공기업",
+      "home": "https://www.dcco.kr",
+      "url": "https://www.dcco.kr/web/board/list.do?mId=113",
+      "note": "공지사항·입찰공고 (제목 검색). 용역별 사업수행능력 세부평가기준(안) 공개·공고와 PQ 제출안내가 올라옴(택지·도시개발: 서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 2026-10, 하기지구 국가산단 조사설계용역 등). 사규 게시판에는 PQ 기준 없음",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.dcco.kr/web/board/list.do?mId=113&keyField=subject&key=평가기준",
+          "keywords": [
+            "평가기준"
+          ],
+          "link_regex": "brdIdx=\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.dcco.kr/web/board/list.do?mId=113&keyField=subject&key=사업수행능력",
+          "keywords": [
+            "사업수행능력"
+          ],
+          "link_regex": "brdIdx=\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.dcco.kr/web/board/list.do?mId=191&keyField=subject&key=사업수행능력",
+          "keywords": [
+            "사업수행능력"
+          ],
+          "link_regex": "brdIdx=\\d+"
+        }
+      ]
+    },
+    {
+      "id": "org-ucorp",
+      "name": "울산도시공사",
+      "group": "공사·공기업",
+      "home": "https://www.umca.co.kr",
+      "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
+      "note": "공지/공고 > 공지사항 (제목 '평가기준'·'사업수행능력' 검색). 용역별 세부평가기준(안)·확정안과 업무중복도 자료 공개가 올라옴(단지·도시개발: 울산 U-밸리 산업단지 기본 및 실시설계 2025-08-13, 도심융합특구 기본 및 실시설계 2025-10-21, 자동차일반산업단지 건설사업관리 2026-07-20). 울산시 훈령 제547호·국토부 고시 제2025-387호를 따름",
+      "sources": [
+        {
+          "type": "links",
+          "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
+          "post": {
+            "page": "1",
+            "searchType": "DATA_TITLE",
+            "searchTxt": "평가기준"
+          },
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ],
+          "link_regex": "dataId=\\d+"
+        },
+        {
+          "type": "links",
+          "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
+          "post": {
+            "page": "1",
+            "searchType": "DATA_TITLE",
+            "searchTxt": "사업수행능력"
+          },
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ],
+          "link_regex": "dataId=\\d+"
+        }
+      ]
+    },
+    {
+      "id": "org-ex",
+      "name": "한국도로공사",
+      "group": "공사·공기업",
+      "home": "https://www.ex.co.kr",
+      "url": "https://ebid.ex.co.kr/default.do",
+      "note": "전자조달 > 고객광장 > 자료실 > 용역의 PQ·평가기준 64개 분류를 자동 수집(분류별 최신 3개 파일, 수정일 기준). 고속국도 설계·조경설계·교통영향평가·환경영향평가 등 포함. 단지·도시계획 전용 분류는 확인되지 않음(목록 전체 확인 기준)",
+      "sources": [
+        {
+          "type": "ebid_ex",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "latest": 3,
+          "groups": [
+            [
+              "RFMR-PS-PBS02",
+              "용역입찰유의서"
+            ],
+            [
+              "RFMR-PS-PBS15",
+              "용역계약일반조건"
+            ],
+            [
+              "RFMR-PS-PBS16",
+              "용역계약특수조건( I )"
+            ],
+            [
+              "RFMR-PS-PBS17",
+              "용역계약특수조건( II )"
+            ],
+            [
+              "RFMR-PS-PBS01",
+              "용역적격심사세부기준"
+            ],
+            [
+              "RFMR-PS-PBS08",
+              "협상에 의한 계약체결 세부기준"
+            ],
+            [
+              "RFMR-PS-PBS61",
+              "(구) 설계 용역 종합심사낙찰제 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS66",
+              "용역계약 종합심사낙찰제 세부심사기준"
+            ],
+            [
+              "RFMR-PS-PBS19",
+              "용역 기타"
+            ],
+            [
+              "RFMR-PS-PBS57",
+              "ITS 구축 감리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS56",
+              "ITS 사업 설계용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS09",
+              "강교감리용역 과업수행계획서 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS36",
+              "강교감리용역 기술자평가서 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS74",
+              "건물 소방(기계)공사 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS53",
+              "건설사업관리용역(시공단계) 기술자평가서 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS52",
+              "건설사업관리용역(시공단계) 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS23",
+              "건설폐기물처리용역 적격업체 평가기준"
+            ],
+            [
+              "e33b2a80-c704-483d-abd2-fb044c72e7cd",
+              "건축공사 건설사업관리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS26",
+              "검측감리용역 기술제안서 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS22",
+              "검측감리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS67",
+              "고속도로 교통정체 개선계획 수립 엔지니어링 사업수행능력 평가기준"
+            ],
+            [
+              "9b2d6662-7916-4cc7-8503-b6749da93fe5",
+              "고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS64",
+              "고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS65",
+              "고속도로 유지관리 건설사업관리용역(시공단계) 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS68",
+              "고속도로 사전타당성조사 엔지니어링 사업수행능력 평가기준"
+            ],
+            [
+              "21e1dbaf-0788-4de8-aad9-a26c6e57fd28",
+              "교통량 영상촬영 조사 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS32",
+              "교통영향평가 용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS70",
+              "국도 ITS 구축 감리용역 사업수행능력 평가기준"
+            ],
+            [
+              "b287e043-6fa9-4a38-9ea1-dee14a78f5d7",
+              "국도 ITS 구축 실시설계 용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS63",
+              "국도ITS 운영관리용역 사업수행능력 평가기준 및 신청안내서"
+            ],
+            [
+              "RFMR-PS-PBS50",
+              "기본설계용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS21",
+              "기술자문용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS45",
+              "도로안전진단 PQ평가기준"
+            ],
+            [
+              "RFMR-PS-PBS51",
+              "매장문화재조사용역 적격심사 세부기준"
+            ],
+            [
+              "RFMR-PS-PBS55",
+              "민자수탁 고속도로 정보통신시설 유지관리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS69",
+              "별도의 재해영향 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS59",
+              "비탈면 및 옹벽 PQ평가기준"
+            ],
+            [
+              "RFMR-PS-PBS37",
+              "소프트웨어 기술성 평가기준(소프트웨어 용역 사업수행 능력 평가기준)"
+            ],
+            [
+              "RFMR-PS-PBS10",
+              "시공감리 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS27",
+              "시공감리용역 기술제안서 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS58",
+              "시설개량공사 건설사업관리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS24",
+              "고속국도 설계 엔지니어링 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS62",
+              "전기공사 감리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS12",
+              "전기설계 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS20",
+              "전면책임감리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS31",
+              "정밀안전진단용역 PQ기준"
+            ],
+            [
+              "RFMR-PS-PBS30",
+              "정밀점검용역 PQ기준"
+            ],
+            [
+              "RFMR-PS-PBS60",
+              "정보통신유지관리용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS34",
+              "조경설계 엔지니어링 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS71",
+              "지하안전영향평가"
+            ],
+            [
+              "RFMR-PS-PBS72",
+              "지형현황도"
+            ],
+            [
+              "RFMR-PS-PBS54",
+              "측량용역 사업수행능력 평가기준"
+            ],
+            [
+              "2209dd4b-17c7-41a5-945b-59a066ae5c12",
+              "터널 방재분야 안전성 평가용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS73",
+              "터널 환기 및 방재시설 유지관리용역 사업수행능력평가기준"
+            ],
+            [
+              "RFMR-PS-PBS28",
+              "터널기계설비공사 설계용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS33",
+              "토질조사용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS14",
+              "환경영향평가 등 용역 사업수행능력 평가기준"
+            ],
+            [
+              "RFMR-PS-PBS80",
+              "고속도로 유지관리 건설사업관리용역(시공단계) 기술인평가 평가기준"
+            ],
+            [
+              "fa90dc1e-e7f8-42f1-bd0b-3d57fa22457d",
+              "방음시설 설치공사 설계엔지니어링 사업수행능력(PQ) 평가기준"
+            ],
+            [
+              "df19c1e8-fc98-4be6-9ec5-f716c0a303f2",
+              "소방시설공사 감리용역 사업수행능력 평가기준"
+            ],
+            [
+              "2352907c-82b3-43f6-96b1-0d2190a87a85",
+              "고속도로 리모델링 실시설계 엔지니어링 평가기준"
+            ],
+            [
+              "e4bc0b6a-399f-41b8-970b-816ff6cf4452",
+              "고속도로 건설공사 품질시험용역 사업수행능력 평가기준"
+            ],
+            [
+              "90da9435-98ad-45dd-b76b-a2f9abfee906",
+              "건축물 정밀안전진단용역 사업수행능력 평가기준"
+            ],
+            [
+              "62c2fc68-d48d-4120-9da5-a3e3e3fdd3bc",
+              "비탈면 보완공사 설계 엔지니어링 사업수행능력 평가기준"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org-kwater",
+      "name": "한국수자원공사",
+      "group": "공사·공기업",
+      "home": "https://www.kwater.or.kr",
+      "url": "https://ebid.kwater.or.kr/",
+      "note": "전자조달시스템 > 고객광장 > 자료실(용역)·공지사항 (제목 '사업수행능력' 검색, 자바스크립트 화면의 JSON 목록을 직접 읽음). 「기술용역 사업수행능력평가 공통기준」이 2026-01-07 개정본까지 게시됨. 수자원 분야 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
+      "sources": [
+        {
+          "type": "json_api",
+          "url": "https://ebid.kwater.or.kr/common/Bbs/selectCommonBbsList.do",
+          "link": "https://ebid.kwater.or.kr/",
+          "headers": {
+            "client-type": "WEBSQUARE"
+          },
+          "body": {
+            "dmaSearchData": {
+              "bbsId": "BID0000000059",
+              "clsCd": "",
+              "sysDivCd": "BID",
+              "rowStatus": "",
+              "nttNo": "",
+              "useYn": "",
+              "searchNttTit": "사업수행능력",
+              "recordCountPerPage": "20",
+              "searchNttClsCd2": "",
+              "searchNtfStrtDe": "",
+              "searchNtfEndDe": "",
+              "searchFrstRegistStrtDt": "",
+              "searchFrstRegistEndDt": "",
+              "pageIndex": "{page}"
+            },
+            "ktagTokenField": "BID_savedToken",
+            "BID_savedToken": null
+          },
+          "list_path": "data.list",
+          "id_field": "nttNo",
+          "title_field": "nttTit",
+          "date_field": "frstRegistDt",
+          "prefix_field": "nttClsNm1",
+          "pages": 2,
+          "keywords": [
+            "사업수행능력",
+            "평가기준",
+            "유사용역"
+          ]
+        },
+        {
+          "type": "json_api",
+          "url": "https://ebid.kwater.or.kr/common/Bbs/selectCommonBbsList.do",
+          "link": "https://ebid.kwater.or.kr/",
+          "headers": {
+            "client-type": "WEBSQUARE"
+          },
+          "body": {
+            "dmaSearchData": {
+              "bbsId": "BID0000000003",
+              "clsCd": "FMS_0067",
+              "sysDivCd": "BID",
+              "rowStatus": "",
+              "nttNo": "",
+              "useYn": "",
+              "searchNttTit": "사업수행능력",
+              "recordCountPerPage": "20",
+              "searchNttClsCd2": "",
+              "searchNtfStrtDe": "",
+              "searchNtfEndDe": "",
+              "searchFrstRegistStrtDt": "",
+              "searchFrstRegistEndDt": "",
+              "pageIndex": "{page}"
+            },
+            "ktagTokenField": "BID_savedToken",
+            "BID_savedToken": null
+          },
+          "list_path": "data.list",
+          "id_field": "nttNo",
+          "title_field": "nttTit",
+          "date_field": "frstRegistDt",
+          "prefix_field": "nttClsNm1",
+          "pages": 2,
+          "keywords": [
+            "사업수행능력",
+            "평가기준",
+            "유사용역"
+          ]
+        },
+        {
+          "type": "json_api",
+          "url": "https://ebid.kwater.or.kr/common/Bbs/selectCommonBbsList.do",
+          "link": "https://ebid.kwater.or.kr/",
+          "headers": {
+            "client-type": "WEBSQUARE"
+          },
+          "body": {
+            "dmaSearchData": {
+              "bbsId": "BID0000000003",
+              "clsCd": "FMS_0067",
+              "sysDivCd": "BID",
+              "rowStatus": "",
+              "nttNo": "",
+              "useYn": "",
+              "searchNttTit": "유사용역",
+              "recordCountPerPage": "20",
+              "searchNttClsCd2": "",
+              "searchNtfStrtDe": "",
+              "searchNtfEndDe": "",
+              "searchFrstRegistStrtDt": "",
+              "searchFrstRegistEndDt": "",
+              "pageIndex": "{page}"
+            },
+            "ktagTokenField": "BID_savedToken",
+            "BID_savedToken": null
+          },
+          "list_path": "data.list",
+          "id_field": "nttNo",
+          "title_field": "nttTit",
+          "date_field": "frstRegistDt",
+          "prefix_field": "nttClsNm1",
+          "pages": 2,
+          "keywords": [
+            "사업수행능력",
+            "평가기준",
+            "유사용역"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org-kr",
+      "name": "국가철도공단",
+      "group": "공사·공기업",
+      "home": "https://www.kr.or.kr",
+      "url": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000",
+      "note": "KR전자조달 자료실 — 설계등 건설엔지니어링 PQ(노반·궤도·교통·기계설비 등 철도 전용) 2025-11-04 시행분까지 확인. 단지·도시계획 해당 기준은 없음",
+      "sources": [
+        {
+          "type": "table_rows",
+          "url": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000&pageIndex={page}",
+          "link": "https://ebid.kr.or.kr/spt/bbs/pdsList.do?menuNo=64000",
+          "pages": 4,
+          "prefix_kind": false,
+          "keywords": [
+            "사업수행능력"
+          ],
+          "exclude": [
+            "(안)",
+            "의견",
+            "결과",
+            "면접"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org-korail",
+      "name": "한국철도공사",
+      "group": "공사·공기업",
+      "home": "https://www.korail.com",
+      "url": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+      "note": "전자조달시스템 > 고객지원센터 > 규정서식 > 용역 > 심사기준 (자바스크립트 표의 목록을 직접 읽음). 토목분야 설계 등 용역사업자 사업수행능력 세부평가기준(2025.05.01), 차량기지 건설엔지니어링사업자(2026.02.27), 궤도설계(2026.06.16) 등 게시. 철도 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
+      "sources": [
+        {
+          "type": "korail",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "queries": [
+            {
+              "class": "B03",
+              "code": "A05"
+            }
+          ],
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "org-ekr",
+      "name": "한국농어촌공사",
+      "group": "공사·공기업",
+      "home": "https://www.ekr.or.kr",
+      "url": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
+      "note": "입찰정보 > 입찰·계약정보 > 입찰자료: 자체 PQ 규정을 두지 않고 조달청 건설엔지니어링사업자 사업수행능력 세부평가기준, 환경영향평가업자 사업수행능력 세부평가기준 등 외부 기준 링크를 게시(확인). 페이지 변경(게시 기준 추가·교체)을 감지함",
+      "sources": [
+        {
+          "type": "hash",
+          "url": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
+          "include_onclick": true
+        }
+      ]
+    },
+    {
+      "id": "org-keco",
+      "name": "한국환경공단",
+      "group": "공사·공기업",
+      "home": "https://www.keco.or.kr",
+      "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
+      "note": "열린공간 > 공지사항, 공고 및 자료실 (제목 검색). 두 게시판에서 '사업수행능력'·'평가기준'·'세부평가' 제목 검색 결과 0건(2026-12-22 확인). 새 게시물이 올라오면 감지하도록 연결해 둠",
+      "sources": [
+        {
+          "type": "onclick_rows",
+          "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do?rows=20&cpage=1&condition=TITLE&keyword=사업수행능력",
+          "link": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
+          "row_selector": "table tbody tr",
+          "title_selector": "td.tit a",
+          "id_regex": "article_seq=(\\d+)",
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ]
+        },
+        {
+          "type": "onclick_rows",
+          "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do?rows=20&cpage=1&condition=TITLE&keyword=평가기준",
+          "link": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
+          "row_selector": "table tbody tr",
+          "title_selector": "td.tit a",
+          "id_regex": "article_seq=(\\d+)",
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ]
+        },
+        {
+          "type": "onclick_rows",
+          "url": "https://www.keco.or.kr/web/lay1/bbs/S1T260C262/A/113/list.do?rows=20&cpage=1&condition=TITLE&keyword=사업수행능력",
+          "link": "https://www.keco.or.kr/web/lay1/bbs/S1T260C262/A/113/list.do",
+          "row_selector": "table tbody tr",
+          "title_selector": "td.tit a",
+          "id_regex": "article_seq=(\\d+)",
+          "keywords": [
+            "사업수행능력",
+            "평가기준"
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

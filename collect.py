@@ -94,13 +94,33 @@ def mark_if_unreachable(url, ex):
         BAD_HOSTS.add(urlsplit(url).netloc)
 
 
-def get(url, verify=True, tries=3):
-    """접속이 끊기거나 느린 사이트가 있어서 몇 번 다시 시도한다."""
+BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Upgrade-Insecure-Requests": "1",
+}
+
+
+def get(url, verify=True, tries=3, browser=False):
+    """접속이 끊기거나 느린 사이트가 있어서 몇 번 다시 시도한다.
+    browser=True 이면 브라우저처럼 보이는 헤더로, 먼저 사이트 첫 화면을 열어 쿠키를 받은 뒤 접속한다."""
     check_host(url)
     last = None
     for n in range(tries):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=(8, TIMEOUT), verify=verify)
+            if browser:
+                sp = urlsplit(url)
+                origin = f"{sp.scheme}://{sp.netloc}/"
+                sess = requests.Session()
+                sess.headers.update(BROWSER_HEADERS)
+                try:
+                    sess.get(origin, timeout=(8, TIMEOUT), verify=verify)
+                except requests.RequestException:
+                    pass
+                r = sess.get(url, headers={"Referer": origin}, timeout=(8, TIMEOUT), verify=verify)
+            else:
+                r = requests.get(url, headers=HEADERS, timeout=(8, TIMEOUT), verify=verify)
             r.raise_for_status()
             if not r.encoding or r.encoding.lower() == "iso-8859-1":
                 r.encoding = r.apparent_encoding
@@ -179,7 +199,7 @@ def from_links(src):
     if src.get("post"):
         r = post(url, src["post"], src.get("verify", True))
     else:
-        r = get(url, src.get("verify", True))
+        r = get(url, src.get("verify", True), browser=src.get("browser", False))
     soup = BeautifulSoup(r.text, "html.parser")
     root = soup.select_one(src["container"]) if src.get("container") else None
     root = root or soup
