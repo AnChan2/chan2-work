@@ -21,7 +21,8 @@
           "exclude": [
             "건축사법",
             "측량"
-          ]
+          ],
+          "runner": "local"
         },
         {
           "type": "links",
@@ -31,7 +32,8 @@
           ],
           "require": [
             "건설엔지니어링"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "seed": [
@@ -289,7 +291,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
@@ -318,7 +321,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         },
         {
           "type": "links",
@@ -337,7 +341,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         },
         {
           "type": "links",
@@ -356,7 +361,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         },
         {
           "type": "links",
@@ -375,7 +381,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         },
         {
           "type": "links",
@@ -394,7 +401,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "https://www.incheon.go.kr/build/BU050203",
@@ -459,7 +467,8 @@
             "수행실적평가서",
             "용역)",
             "공사)"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "https://www.daejeon.go.kr/drh/drhGosiList.do?gosigbn=A&menuSeq=1908",
@@ -485,7 +494,8 @@
           "exclude": [
             "행정처분"
           ],
-          "link_regex": "/\\d+\\.ulsan"
+          "link_regex": "/\\d+\\.ulsan",
+          "runner": "local"
         }
       ],
       "url": "https://www.ulsan.go.kr/u/rep/transfer/notice/list.ulsan?mId=001004002000000000&gosiGbn=A",
@@ -597,7 +607,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         },
         {
           "type": "json_list",
@@ -635,7 +646,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "https://www.gg.go.kr/bbs/boardList.do?bsIdx=469&menuId=1547",
@@ -686,7 +698,8 @@
             "업무중복도",
             "결과",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "https://state.gwd.go.kr/portal/bulletin/notification",
@@ -747,7 +760,8 @@
             "수행실적평가서"
           ],
           "link_regex": "province/view\\.do",
-          "container": "table"
+          "container": "table",
+          "runner": "local"
         }
       ],
       "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
@@ -867,7 +881,8 @@
             "면접",
             "업무중복도",
             "수행실적평가서"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "https://www.gb.go.kr/page/link.do?mn=10109&pageNo=67",
@@ -948,7 +963,8 @@
             "수행실적평가서",
             "용역)",
             "공사)"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
@@ -1163,17 +1179,13 @@
       "group": "공사·공기업",
       "home": "http://www.gmcc.co.kr",
       "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
-      "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐",
+      "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음 / 제목 검색 주소로 변경(2026-12-22). 이 기관은 입찰을 나라장터로 해서 자체 전자조달 게시판이 없고, 게시판에서 확인된 기준 공고는 의견수렴(안)뿐 / 목록 제목이 '..'으로 잘려 보여서 제목 키워드 검사는 빼고, 사이트의 제목 검색('세부평가기준') 결과를 그대로 받아 제외 기준만 적용(2026-12-22)",
       "sources": [
         {
           "type": "links",
           "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018&act=list&b_list=50&nPage=1&keyField=T&keyWord=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
-          "keywords": [
-            "세부평가기준"
-          ],
-          "require": [
-            "세부평가기준"
-          ],
+          "keywords": [],
+          "require": [],
           "exclude": [
             "(안)",
             "의견수렴",
