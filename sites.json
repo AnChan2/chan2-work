@@ -752,7 +752,8 @@
             "업무중복도",
             "수행실적평가서"
           ],
-          "link_regex": "boardView\\.do\\?seq=\\d+"
+          "link_regex": "boardView\\.do\\?seq=\\d+",
+          "verify": false
         },
         {
           "type": "citynet",
@@ -772,7 +773,8 @@
             "면접",
             "업무중복도",
             "수행실적평가서"
-          ]
+          ],
+          "verify": false
         }
       ],
       "url": "https://www.jeonnam.go.kr/J0203/boardList.do?menuId=jeonnam0203000000",
@@ -1050,7 +1052,7 @@
       "sources": [
         {
           "type": "links",
-          "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
+          "url": "http://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
           "post": {
             "mid": "a10402000000",
             "bid": "0018",
@@ -1068,7 +1070,7 @@
         },
         {
           "type": "links",
-          "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
+          "url": "http://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
           "post": {
             "mid": "a10402000000",
             "bid": "0018",
@@ -1086,7 +1088,7 @@
         },
         {
           "type": "links",
-          "url": "https://www.gmcc.co.kr/board.es?mid=a10401000000&bid=0001",
+          "url": "http://www.gmcc.co.kr/board.es?mid=a10401000000&bid=0001",
           "post": {
             "mid": "a10401000000",
             "bid": "0001",
