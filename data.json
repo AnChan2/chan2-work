@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:47+09:00",
+  "updated_at": "2026-12-22T10:58+09:00",
   "sites": [
     {
       "id": "molit",
@@ -8,8 +8,8 @@
       "home": "https://www.molit.go.kr",
       "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:45+09:00",
-      "last_success": "2026-12-22T10:45+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
       "errors": [],
       "items": [
         {
@@ -102,8 +102,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
       "errors": [],
       "items": [
         {
@@ -316,10 +316,10 @@
       "home": "https://www.busan.go.kr",
       "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "status": "stale",
-      "checked_at": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
       "last_success": "2026-12-16T09:29+09:00",
       "errors": [
-        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f7ac1deecf0>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
+        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f5d5133b950>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -363,12 +363,10 @@
       "url": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "stale",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T05:57+09:00",
-      "errors": [
-        "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.daegu.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.daegu.go.kr', port=80) at 0x7f7ac1e12660>, 'Connection to sido.daegu.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
+      "errors": [],
       "items": [
         {
           "id": "http://sido.daegu.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=42855&gosiGbn=A",
@@ -427,12 +425,10 @@
       "url": "https://www.incheon.go.kr/build/BU050203",
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
-      "status": "partial",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
-      "errors": [
-        "https://www.incheon.go.kr/build/BU050203?curPage=5 -> HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /build/BU050203?curPage=5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f7ac1fb73b0>, 'Connection to www.incheon.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
+      "errors": [],
       "items": [
         {
           "id": "https://www.incheon.go.kr/build/BU050203/2163403",
@@ -460,7 +456,7 @@
       "home": "https://www.gwangju.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -473,8 +469,8 @@
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
       "errors": [],
       "items": [
         {
@@ -559,8 +555,8 @@
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
       "status": "ok",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
       "errors": [],
       "items": [
         {
@@ -621,7 +617,7 @@
       "home": "https://www.sejong.go.kr",
       "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -634,8 +630,8 @@
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
       "status": "ok",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
       "errors": [],
       "items": [
         {
@@ -728,8 +724,8 @@
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:57+09:00",
+      "last_success": "2026-12-22T10:57+09:00",
       "errors": [],
       "items": [
         {
@@ -758,8 +754,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:46+09:00",
-      "last_success": "2026-12-22T10:46+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -788,8 +784,8 @@
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (목록 주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -810,8 +806,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시",
       "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -832,7 +828,7 @@
       "home": "https://www.jeonnam.go.kr",
       "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": "2026-12-16T12:40+09:00",
       "errors": [],
       "items": [
@@ -862,7 +858,7 @@
       "home": "https://www.gb.go.kr",
       "note": "알림마당 > 공고 (목록 주소 추정)",
       "status": "stale",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": "2026-12-17T16:47+09:00",
       "errors": [
         "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1 -> 404 Client Error: Not Found for url: https://www.gb.go.kr/?ref=/Main/page.do&mnu_uid=6786"
@@ -886,8 +882,8 @@
       "home": "https://www.gyeongnam.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -939,10 +935,12 @@
       "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "status": "stale",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": "2026-12-22T10:47+09:00",
-      "errors": [],
+      "errors": [
+        "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.jeju.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.jeju.go.kr', port=80) at 0x7f5d5035cda0>, 'Connection to sido.jeju.go.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [
         {
           "id": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=62478&gosiGbn=A",
@@ -978,8 +976,8 @@
       "home": "https://www.lh.or.kr",
       "note": "전자조달 자료실 ‘설계PQ 지침(단지조성 등 설계)’ 최신 개정분 — 제23차 2026-05-19 확인",
       "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -1024,8 +1022,8 @@
       "home": "https://www.gh.or.kr",
       "note": "공지사항 제목 검색 (개정안 의견조회 포함) — 2026-05-15 ‘설계 등 건설엔지니어링사업자 사업수행능력 평가기준’ 개정(안) 확인",
       "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -1094,7 +1092,7 @@
       "home": "https://www.i-sh.co.kr",
       "note": "사규 공개 게시판(8페이지)에서 설계 PQ 기준은 못 찾음. 공고 및 공지 > 기타에 SH 자체 ‘건설사업관리용역 사업수행능력 세부평가기준’ 개정 공고(2025-09-05)는 확인. 설계용역은 서울시 기준 적용 여부 미확인",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1107,7 +1105,7 @@
       "home": "https://www.ih.co.kr",
       "note": "사규 게시판(12페이지)에 PQ 기준 없음. 인천시 세부평가기준을 따르며 용역별 PQ 세부평가기준(안)을 공지사항·입찰공고에 개별 게시(확인)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1120,7 +1118,7 @@
       "home": "https://www.bmc.busan.kr",
       "note": "건설사업관리 등은 조달청을 통해 PQ를 진행한 사례 확인(2025-12 서부산 행정복합타운). 자체 상시 기준 게시는 확인 못 함",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1133,7 +1131,7 @@
       "home": "https://www.dudc.or.kr",
       "note": "공지사항에서 용역별 평가 자료만 확인, 상시 설계 PQ 기준 게시는 확인 못 함(없다고 단정하지 않음)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1146,7 +1144,7 @@
       "home": "http://www.gmcc.co.kr",
       "note": "광주시 건설엔지니어링 세부평가기준 + 국토부 고시를 적용하고, 용역별 PQ 안내를 공고와 함께 게시(확인). 상시 단독 기준은 확인 못 함",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1159,7 +1157,7 @@
       "home": "https://www.dcco.kr",
       "note": "사규 게시판 검색에서 PQ 기준 없음. 공지사항에 용역별 세부평가기준(안)을 개별 게시(예: 단지개발팀 기본·실시설계 2020-06, 최근 게시는 적음)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1172,7 +1170,7 @@
       "home": "https://www.umca.co.kr",
       "note": "사규·정보공개 메뉴에서 상시 기준 못 찾음. 울산시 훈령 제547호 + 국토부 고시에 따라 용역별 세부평가기준(안)을 공지사항에 게시(예: U-밸리 산단 기본·실시설계 2025-08-13)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1183,12 +1181,1277 @@
       "name": "한국도로공사",
       "url": "https://ebid.ex.co.kr/default.do",
       "home": "https://www.ex.co.kr",
-      "note": "전자조달 > 고객광장 > 자료실 > 용역에 PQ 기준 다수 게시(확인). 고속국도 설계·조경설계·교통영향평가 등 도로 전용이라 단지·도시계획 해당 기준은 없음. 자바스크립트 화면이라 자동 수집 불가, 링크만 제공",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": null,
+      "note": "전자조달 > 고객광장 > 자료실 > 용역의 PQ·평가기준 64개 분류를 자동 수집(분류별 최신 3개 파일, 수정일 기준). 고속국도 설계·조경설계·교통영향평가·환경영향평가 등 포함. 단지·도시계획 전용 분류는 확인되지 않음(목록 전체 확인 기준)",
+      "status": "ok",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://ebid.ex.co.kr/default.do#911d49dd-1afc-4b55-8941-1aea93c6fa37",
+          "title": "[용역계약 종합심사낙찰제 세부심사기준] [별지1,2] (설계) 용역계약종합심사낙찰제 세부심사기준(20261204).zip",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-12-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#bf3f132f-09bb-449f-b07f-2082cabfe9f4",
+          "title": "[고속도로 건설공사 품질시험용역 사업수행능력 평가기준] 고속도로+건설공사+품질시험용역+사업수행능력(PQ)+평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-12-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#1c8a2ad6-7f75-454c-a9fd-50167285889a",
+          "title": "[정보통신유지관리용역 사업수행능력 평가기준] 사업수행능력평가기준(통행료수납시스템 유지관리).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-12-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#c21aaaa0-d328-409c-865a-b3a2033f05c4",
+          "title": "[정밀안전진단용역 PQ기준] 3.2027년 구조물 정밀안전진단 및 성능평가 용역 SOQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-10-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#a85436fa-c7e4-4b12-a17b-05a65ed0bb46",
+          "title": "[정밀안전진단용역 PQ기준] 1.2027년 구조물 정밀안전진단 및 성능평가 용역 PQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-10-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#1e995497-c2c4-405c-9275-6bcbd7f8edf2",
+          "title": "[정밀점검용역 PQ기준] 4.2027년 구조물 정밀안전점검 및 성능평가 용역 SOQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-10-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4b9598a3-7de1-4fee-9871-e2e354a197fa",
+          "title": "[정밀점검용역 PQ기준] 2.2027년 구조물 정밀안전점검 및 성능평가 용역 PQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-10-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2dec9661-8019-4121-b193-21ecc3b3d774",
+          "title": "[비탈면 및 옹벽 PQ평가기준] 비탈면·옹벽 정밀안전점검(진단) 및 성능평가 용역 SOQ 평가기준(2027).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-09-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2e07963b-e349-4c48-9047-e868f53c3b54",
+          "title": "[비탈면 및 옹벽 PQ평가기준] 비탈면, 옹벽 안전점검 및 성능평가용역 PQ 평가기준(2027).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-09-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2e35863a-a474-4468-9354-ced974f02faa",
+          "title": "[비탈면 및 옹벽 PQ평가기준] 비탈면, 옹벽 정밀안전진단 및 성능평가용역 PQ 평가기준(2027).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-09-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#bdd40538-0b7f-479e-b497-ea85700f962e",
+          "title": "[용역계약 종합심사낙찰제 세부심사기준] [별지3,4] (건설사업관리_건설공사) 용역계약종합심사낙찰제 세부심사기준(2026.09.21.).zip",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-09-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#dfac66c1-c020-4f89-9869-a714b15df3b1",
+          "title": "[고속국도 설계 엔지니어링 사업수행능력 평가기준] ★설계 사업수행능력(PQ) 평가기준(2026).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-09-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#984736d6-235a-47fd-a2f9-95e6fb56ad35",
+          "title": "[고속국도 설계 엔지니어링 사업수행능력 평가기준] ★고속국도 설계엔지니어링 사업수행능력(PQ) 평가 신청서 작성지침(2026).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-09-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4bec0bfb-fe2f-4a41-a88c-f34a8203eabf",
+          "title": "[고속도로 리모델링 실시설계 엔지니어링 평가기준] 고속도로 리모델링 실시설계 엔지니어링 기술인평가서(SOQ) 평가기준('26.8).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-08-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#6735ad75-29e0-4c0a-9bb7-6266d3b36cc5",
+          "title": "[소프트웨어 기술성 평가기준(소프트웨어 용역 사업수행 능력 평가기준)] 소프트웨어 기술성 평가기준(20260223).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-06-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#51baa386-5fa2-400a-8257-1e2cbcb18ed8",
+          "title": "[고속도로 리모델링 실시설계 엔지니어링 평가기준] 고속도로 리모델링 실시설계 엔지니어링 사업수행능력(PQ) 평가기준(`26.4).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-05-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#07fe1ab0-a4d8-4263-82c1-b796977fabf2",
+          "title": "[용역계약일반조건] 용역계약일반조건(20260430).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-04-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#9e329af3-397b-43f6-ba50-49d1e0fbf821",
+          "title": "[ITS 구축 감리용역 사업수행능력 평가기준] ITS구축 감리용역 사업수행능력 평가기준_최종★.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-04-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#103ba3a0-961c-42f2-b30e-c91e781178fb",
+          "title": "[고속도로 유지관리 건설사업관리용역(시공단계) 사업수행능력 평가기준] 1. (평가기준) 유지관리 시공단계 건설사업관리엔지니어링 사업수행능력평가(PQ) 평가기준_개정안.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-02-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#724d6b1f-2e9d-43e5-9345-87e5d42d825c",
+          "title": "[고속도로 유지관리 건설사업관리용역(시공단계) 기술인평가 평가기준] 2. (평가기준) 유지관리 시공단계 건설사업관리엔지니어링 기술인평가(SOQ) 평가기준_개정안.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-02-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#dad8aa01-f913-4da8-a365-f5e86c7a3664",
+          "title": "[ITS 구축 감리용역 사업수행능력 평가기준] ITS구축 감리용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-02-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#c50e5680-452e-4eb8-9b1d-4274b46ee5ea",
+          "title": "[ITS 사업 설계용역 사업수행능력 평가기준] ITS사업 설계용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-02-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#9ddb2c4f-6959-45e3-b10e-70d12fad1db5",
+          "title": "[환경영향평가 등 용역 사업수행능력 평가기준] 환경영향평가 등 사업수행능력(PQ) 평가기준(2026).pdf",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-01-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2b87674f-0fbd-43a7-a644-9da709631b33",
+          "title": "[용역계약 종합심사낙찰제 세부심사기준] 용역계약 종합심사낙찰제 세부심사기준(2026.01.22.).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-01-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#ab1091c3-48e4-4d29-859d-ea5e89f302eb",
+          "title": "[ITS 구축 감리용역 사업수행능력 평가기준] [최종] ITS구축 감리용역 사업수행능력 평가기준_251231_수정.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-01-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#cd86b0c6-bd97-4104-84f1-6bcd5d248ca0",
+          "title": "[ITS 사업 설계용역 사업수행능력 평가기준] [최종] ITS사업 설계용역 사업수행능력 평가기준_251231_수정.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2026-01-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#0f1b5262-f65d-48ce-951e-e2228a6857d1",
+          "title": "[고속도로 교통정체 개선계획 수립 엔지니어링 사업수행능력 평가기준] 사업수행능력 평가기준(고속도로 교통정체 개선계획 수립 엔지니어링_2025)_수정.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-12-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#c479cfb2-a1cb-4c0b-987d-c3c60609fb0b",
+          "title": "[토질조사용역 사업수행능력 평가기준] 토질조사 엔지니어링 사업수행능력(PQ) 평가기준(2025).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-12-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#67bbec15-9e6a-4c92-8e6e-08eab8261da4",
+          "title": "[토질조사용역 사업수행능력 평가기준] 토질조사 엔지니어링 사업수행능력(PQ) 작성지침(2025).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-12-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#ca47ed23-1dfb-41df-9d0c-bd081791a751",
+          "title": "[용역계약일반조건] 용역계약일반조건(20251208).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-12-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#a7456bd8-572c-4558-ab8f-0796b7d63c9e",
+          "title": "[정밀안전진단용역 PQ기준] 1.2026년 구조물 정밀안전진단 및 성능평가 용역 PQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-11-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#ce70fc86-d3be-4192-86f8-47174338d8b4",
+          "title": "[정밀점검용역 PQ기준] 2.2026년 구조물 정밀안전점검 및 성능평가 용역 PQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-11-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#90b052bc-b376-4046-9a83-3aaa6ac8ec4b",
+          "title": "[방음시설 설치공사 설계엔지니어링 사업수행능력(PQ) 평가기준] 방음시설 설치공사 설계엔지니어링 사업수행능력(PQ) 평가기준(2025).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-09-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#93b99225-1c9e-496b-aecb-5e6a9da0e256",
+          "title": "[터널 환기 및 방재시설 유지관리용역 사업수행능력평가기준] 터널 환기 및 방재시설 유지관리용역 사업수행능력 평가 기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-08-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#cfea81e0-b284-4d51-a652-1a332aa67c2f",
+          "title": "[정보통신유지관리용역 사업수행능력 평가기준] 통행료수납시스템 유지관리용역 사업수행능력평가기준(개정).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-07-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d3b290b4-77e0-4d67-9fb9-4e84394fffe2",
+          "title": "[고속국도 설계 엔지니어링 사업수행능력 평가기준] ★고속국도 설계엔지니어링 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-06-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#70f63fc4-4379-4dea-bb2b-d1012b48bd9f",
+          "title": "[비탈면 보완공사 설계 엔지니어링 사업수행능력 평가기준] 비탈면 보완공사 실시설계 엔지니어링 사업수행능력(PQ) 작성지침.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-06-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#08eeadc8-89a2-4d77-b040-1ecbb3f479d9",
+          "title": "[비탈면 보완공사 설계 엔지니어링 사업수행능력 평가기준] 비탈면 보완공사 실시설계 엔지니어링 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-06-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#a6583f01-0352-433e-8563-ed39f1b841ba",
+          "title": "[건축물 정밀안전진단용역 사업수행능력 평가기준] 건축물 정밀안전진단용역 사업수행능력 평가기준 1부.hwpx",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-05-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#de833ce5-1d6d-4f7b-a589-6da3fac9d667",
+          "title": "[고속도로 사전타당성조사 엔지니어링 사업수행능력 평가기준] (2025.04) 고속도로 사전타당성 조사엔지니어링 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-04-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#7193f410-c399-4ea9-9a3c-3c8280a20efb",
+          "title": "[고속도로 건설공사 품질시험용역 사업수행능력 평가기준] 250224 고속도로 건설공사 품질시험용역 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-03-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#f9f2fc5e-f797-4962-9db0-aa7bc8dd3623",
+          "title": "[고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력 평가기준] 고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-02-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#bdc6d658-0c53-48d4-bf7c-f7347c49d29c",
+          "title": "[고속도로 리모델링 실시설계 엔지니어링 평가기준] 고속도로 리모델링 실시설계 엔지니어링 기술인평가서(SOQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2025-02-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#147ae597-5342-41a4-82df-35b62c9c1803",
+          "title": "[정보통신유지관리용역 사업수행능력 평가기준] ITS(교통시설) 유지관리용역 사업수행능력평가 신청안내서(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-12-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#497b6c0a-ede0-45dc-8b28-8cf11d1d1985",
+          "title": "[터널 환기 및 방재시설 유지관리용역 사업수행능력평가기준] 터널 환기 및 방재시설 유지관리용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-10-31",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#acb2a12c-429e-4f79-b328-1dfe53342f3e",
+          "title": "[전기공사 감리용역 사업수행능력 평가기준] 전기공사 감리용역 사업수행능력평가 기준 (1).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-10-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#66640b6d-44a3-479a-859a-93fddbfb025e",
+          "title": "[소방시설공사 감리용역 사업수행능력 평가기준] 2. 소방시설공사 감리용역 사업수행능력 평가서 양식.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-08-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#6e5833e9-2ade-474a-a3a5-941701eeb80d",
+          "title": "[소방시설공사 감리용역 사업수행능력 평가기준] 1. 소방시설공사 감리용역 사업수행능력 평가 기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-08-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#137a6590-598b-48ad-9d39-7606dbbb962b",
+          "title": "[국도 ITS 구축 감리용역 사업수행능력 평가기준] ITS구축 감리용역 사업수행능력 평가기준_0703.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-07-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#540ed4a3-5ef0-4339-aa00-26c9033f534f",
+          "title": "[전기설계 사업수행능력 평가기준] 전기설계용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-07-09",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#ad840953-e68f-4527-8180-863a4cac08e4",
+          "title": "[방음시설 설치공사 설계엔지니어링 사업수행능력(PQ) 평가기준] 방음시설 설치공사 설계엔지니어링 사업수행능력(PQ) 평가기준(2024).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-07-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#05236d1d-b3e8-44b8-b8ac-7f0fb55e6f85",
+          "title": "[조경설계 엔지니어링 사업수행능력 평가기준] 고속도로 조경설계 엔지니어링 사업수행능력(PQ) 평가기준.hwpx",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-06-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#0b1ae82d-e32a-473b-9e78-3a346c5b7f9d",
+          "title": "[ITS 사업 설계용역 사업수행능력 평가기준] ITS 사업 설계용역 사업수행능력 평가기준(2024.06.03.).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-06-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d453d5d5-ab13-4721-9f9e-36181407db3d",
+          "title": "[고속도로 사전타당성조사 엔지니어링 사업수행능력 평가기준] 고속도로 사전타당성 조사엔지니어링 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-03-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#dbb9a95d-28cd-4ea8-96bd-2e8eb9287be0",
+          "title": "[고속도로 유지관리 건설사업관리용역(시공단계) 기술인평가 평가기준] 2. (평가기준) 유지관리 시공단계 건설사업관리용역 기술인평가(SOQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-03-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#986539b1-1a41-4716-b137-c9c6c65617c7",
+          "title": "[고속도로 유지관리 건설사업관리용역(시공단계) 사업수행능력 평가기준] 1. (평가기준) 유지관리 시공단계 건설사업관리용역  사업수행능력평가(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-03-15",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#e13cfad6-b21d-4b81-9bfc-562e6ac0e2bb",
+          "title": "[시설개량공사 건설사업관리용역 사업수행능력 평가기준] 3. (평가기준) 고속국도 시설개량공사 시공단계의 건설사업관리용역 PQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2024-03-15",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4ed83d68-a1c6-47c1-8a74-45123ea59aeb",
+          "title": "[환경영향평가 등 용역 사업수행능력 평가기준] 환경영향평가 등 사업수행능력(PQ) 평가기준(2022).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2023-11-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2d02f12e-9770-4ecd-aa1f-c4e2323e3a09",
+          "title": "[조경설계 엔지니어링 사업수행능력 평가기준] 고속도로 조경설계 엔지니어링 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2023-07-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#0263a088-2fb4-4dd5-aed0-194b5f19b3ce",
+          "title": "[협상에 의한 계약체결 세부기준] 협상에의한계약체결세부기준(20230724).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2023-07-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#45dbc0f6-249d-4691-8c87-b58a1d57b9ee",
+          "title": "[고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력 평가기준] 고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력(PQ) 평가기준_20230404.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2023-04-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#85b85796-92dd-4757-bf1e-0a038a617b25",
+          "title": "[고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준] 고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2023-02-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d230cf54-8b30-4067-ac5e-45539fb9c741",
+          "title": "[고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력 평가기준] 고속도로 시설개량 및 유지관리공사 품질시험용역 사업수행능력(PQ) 평가기준_20230209.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2023-02-09",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#1f6fc7c0-0f40-40d9-bb92-08e23a33a800",
+          "title": "[고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준] 고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-12-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d57089d4-d502-4323-a720-339ea4ec8a37",
+          "title": "[국도 ITS 구축 실시설계 용역 사업수행능력 평가기준] 국도 ITS 구축 실시설계 용역 사업수행능력 평가기준(20221111)_수정.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-12-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#c757ab13-b866-484e-a776-e503f6e19b8d",
+          "title": "[용역 기타] (양식) 조세포탈 유무확인 서약서.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-11-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#151e18e9-695e-4354-9280-c14034a4aac5",
+          "title": "[민자수탁 고속도로 정보통신시설 유지관리용역 사업수행능력 평가기준] 민자수탁고속도로 정보통신시설 유지관리용역 사업수행능력평가기준(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-11-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#3d9782ac-69bb-46d3-9cec-baf016a12233",
+          "title": "[민자수탁 고속도로 정보통신시설 유지관리용역 사업수행능력 평가기준] 민자수탁고속도로 정보통신시설 유지관리용역 사업수행능력평가 신청안내서(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-11-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#79d8de41-2945-4488-a352-c747517a7fca",
+          "title": "[민자수탁 고속도로 정보통신시설 유지관리용역 사업수행능력 평가기준] 민자수탁고속도로_정보통신시설 유지관리용역_사업수행능력평가기준(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-11-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#e41ba892-238e-41d9-a3da-111a79c0e660",
+          "title": "[소프트웨어 기술성 평가기준(소프트웨어 용역 사업수행 능력 평가기준)] 소프트웨어 기술성 평가기준(220607).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-11-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#aea305b5-3535-4ffb-88e1-ebc8a95dee31",
+          "title": "[소프트웨어 기술성 평가기준(소프트웨어 용역 사업수행 능력 평가기준)] 소프트웨어 기술성 평가기준(210420).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-11-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#b5036175-ccc2-4dd5-b321-3534b08525ea",
+          "title": "[건축공사 건설사업관리용역 사업수행능력 평가기준] 건축공사 건설사업관리용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-10-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#f640f58a-ac22-45cc-9b4a-bd53f216d3b5",
+          "title": "[터널 방재분야 안전성 평가용역 사업수행능력 평가기준] 사업수행능력 평가기준(터널 방재분야 안전성 평가).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-10-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2d2f2687-89b5-4d79-8447-8212d6b53742",
+          "title": "[터널 방재분야 안전성 평가용역 사업수행능력 평가기준] 사업수행능력 평가 작성지침(터널 방재분야 안전성 평가).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-10-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#00c41250-d06c-4468-86ee-d5d135b1e327",
+          "title": "[용역적격심사세부기준] 용역적격심사세부기준(20221001시행).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-09-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#48f23512-6129-407a-b616-277d78bb835a",
+          "title": "[협상에 의한 계약체결 세부기준] 협상에의한계약체결세부기준(20221001).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-09-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#7d5c0307-b260-4096-afcb-15ecaa0be99d",
+          "title": "[용역 기타] 화면.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-08-17",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#5ec6d3a5-5682-449c-a35c-a56c86c9c1a0",
+          "title": "[전기설계 사업수행능력 평가기준] 2022년 전기설계용역 사업수행능력평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-08-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#db93fe4f-069e-4074-b4db-8022903ccb54",
+          "title": "[교통량 영상촬영 조사 사업수행능력 평가기준] 교통량 영상촬영 조사 용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#7dab02a9-7cf6-4129-9b2e-ac78daf69e80",
+          "title": "[시설개량공사 건설사업관리용역 사업수행능력 평가기준] 100_고속도로 시설개량공사 시공단계의 건설사업관리용역 PQ 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#5afe0e5a-856d-4ca5-b34e-1c7f64020a78",
+          "title": "[조경설계 엔지니어링 사업수행능력 평가기준] 조경설계용역 사업수행능력 평가기준(2021년).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#1a09e457-11c1-428d-93c5-6d0836eaffc1",
+          "title": "[측량용역 사업수행능력 평가기준] 측량 용역 사업수행능력(PQ) 평가기준(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#36277c68-4cb6-4536-9595-c91bd1525d0d",
+          "title": "[용역계약일반조건] 용역계약일반조건(20210101).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-07-26",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#acdd5440-2abc-408a-a605-337856f34d60",
+          "title": "[용역계약특수조건( I )] 용역계약특수조건1(20110413시행).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-07-26",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#34222844-6a78-4abb-a5e3-763c22995c62",
+          "title": "[용역계약특수조건( I )] 용역계약특수조건1(20100305시행).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-07-26",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#62716314-f6d9-4db2-a746-061f1f43ed0d",
+          "title": "[고속도로 사전타당성조사 엔지니어링 사업수행능력 평가기준] (220707) 고속도로 조사용역 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-07-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#0f342296-8829-4386-be4b-6cce1ab7338c",
+          "title": "[(구) 설계 용역 종합심사낙찰제 평가기준] ★종합심사낙찰제 종합기술제안서 평가기준(2022).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-06-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#690c9a67-3d16-4b0d-97d7-9794897ffdff",
+          "title": "[(구) 설계 용역 종합심사낙찰제 평가기준] ★종합심사낙찰제 기술적이행능력평가서 평가기준(2022).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-06-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#40eabe46-23cc-486c-94c4-a9caaf795676",
+          "title": "[국도 ITS 구축 감리용역 사업수행능력 평가기준] 국도 ITS 구축 감리용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-05-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#86a23143-1aae-4f98-b982-ba2b27e3b9b1",
+          "title": "[교통영향평가 용역 사업수행능력 평가기준] ★고속국도 건설사업 교통영향평가 용역 사업수행능력 평가기준_최종.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-05-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#f8a3449b-0f2f-499c-a5fd-b25d5fe9223e",
+          "title": "[고속도로 유지관리 건설사업관리용역(시공단계) 사업수행능력 평가기준] 유지관리 시공단계 건설사업관리용역 PQ 평가기준(20220323).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-03-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#42cfed34-93cb-404e-8a87-143c3c859c3e",
+          "title": "[국도ITS 운영관리용역 사업수행능력 평가기준 및 신청안내서] 2022년 국도ITS 운영관리용역 사업수행능력 평가 신청안내서(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-02-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4733aa96-3a12-4aad-8bf9-51070c4119fd",
+          "title": "[국도ITS 운영관리용역 사업수행능력 평가기준 및 신청안내서] 2022년 국도ITS 운영관리용역 사업수행능력 평가 기준(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-02-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#e41a1232-5a51-4bef-9d40-137b101e7104",
+          "title": "[협상에 의한 계약체결 세부기준] 협상에의한계약체결세부기준(20220221).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-02-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#ff260fc8-9235-4696-aab0-9a668b278b75",
+          "title": "[건물 소방(기계)공사 사업수행능력 평가기준] 건물 소방(기계)공사 설계엔지니어링 사업수행능력 평가 기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-02-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#db524725-1a59-4bb2-9a8d-98cd516b2aa1",
+          "title": "[고속도로 교통정체 개선계획 수립 엔지니어링 사업수행능력 평가기준] 사업수행능력 평가기준(고속도로 교통정체 개선계획 수립 용역_2022).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2022-01-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#5ac4fc22-55ea-431f-86d2-9049a4ef1f7f",
+          "title": "[터널 환기 및 방재시설 유지관리용역 사업수행능력평가기준] 터널 환기 및 방재시설 유지관리용역 사업수행능력 평가기준 전문_게시(정정).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-12-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#129c3f36-e824-492a-b987-43d7367bf02f",
+          "title": "[고속도로 교통정체 개선계획 수립 엔지니어링 사업수행능력 평가기준] 사업수행능력 평가기준(고속도로 교통정체 개선계획 수립 용역).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-12-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#aaea52ac-b186-4366-a88d-63fd02ed6756",
+          "title": "[도로안전진단 PQ평가기준] 교통시설안전진단(RSA) 사업수행능력(PQ) 평가기준(21 11).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-11-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#799aa794-f2dd-40cf-a5e7-998e58722052",
+          "title": "[지하안전영향평가] 지하안전영향평가 사업수행능력(PQ) 평가기준(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#3ed046d3-90e9-47eb-a4d9-87d977c0ac38",
+          "title": "[지하안전영향평가] 지하안전영향평가 사업수행능력(PQ) 작성지침(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4d60561f-43aa-4d54-8827-9e54ceaf1d7a",
+          "title": "[지형현황도] 지형현황도 작성용역 사업수행능력 평가기준(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#fca60ef2-5923-44c0-bf25-53346aac9bfe",
+          "title": "[지형현황도] 지형현황도 작성용역 사업수행능력 작성지침(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#8e071ea5-b84b-4fdf-aaed-64d555a8e2a8",
+          "title": "[측량용역 사업수행능력 평가기준] 측량 용역 사업수행능력(PQ) 작성지침(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#7c983e08-f2bd-406d-a209-790e56184b5a",
+          "title": "[토질조사용역 사업수행능력 평가기준] 토질조사 용역 사업수행능력(PQ) 평가기준(2021).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#a8be7592-5c72-4df1-8414-8c12cd7b6184",
+          "title": "[국도 ITS 구축 감리용역 사업수행능력 평가기준] 국도 ITS 구축 감리용역 사업수행능력 평가기준(20210706)_최종.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-07-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#698e80db-5423-412c-a60d-c97bb1087aad",
+          "title": "[매장문화재조사용역 적격심사 세부기준] 매장문화재 조사용역 적격심사 세부기준(문화재청고시)(제2021-33호)(20210326).pdf",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-07-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#65e5664e-2de2-427f-a8f3-668843b6c1f4",
+          "title": "[별도의 재해영향 사업수행능력 평가기준] 재해영향평가용역 사업수행능력(PQ) 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-06-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#5d6f915a-a703-4d52-a9f1-6a1832b9065a",
+          "title": "[별도의 재해영향 사업수행능력 평가기준] 재해영향평가용역 사업수행능력(PQ) 작성지침.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-06-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#052a8fd7-22cd-43e8-87ab-d19f8d53a629",
+          "title": "[용역적격심사세부기준] 용역적격심사세부기준(20210302시행).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-02-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#49156b0a-d641-460d-83f1-b348bf4a8de0",
+          "title": "[국도ITS 운영관리용역 사업수행능력 평가기준 및 신청안내서] 2021년 국도ITS 운영관리용역 사업수행능력평가 평가기준(공고용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2021-02-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#683ad3d8-311b-471d-89b3-a34892850421",
+          "title": "[환경영향평가 등 용역 사업수행능력 평가기준] 환경영향평가 등 사업수행능력(PQ) 평가기준(2020).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-08-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#0db8c3e3-5eef-4321-913d-290daceabb70",
+          "title": "[터널기계설비공사 설계용역 사업수행능력 평가기준] 사업수행능력 평가기준(2020).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-08-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#9406fc29-e74e-4368-84e4-2dd23511a580",
+          "title": "[터널기계설비공사 설계용역 사업수행능력 평가기준] 사업수행능력 평가작성지침(2020).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-08-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#02fa5db0-455f-4507-82a3-f2c81b80b60c",
+          "title": "[교통영향평가 용역 사업수행능력 평가기준] 고속국도 건설사업 교통영향평가 용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-07-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#f55bde2a-57b8-4206-8d78-dfaf0f0abb76",
+          "title": "[용역적격심사세부기준] 용역적격심사세부기준(20200402시행).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-04-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d179a7c3-f95c-414f-8eab-eda29faedee7",
+          "title": "[용역입찰유의서] 용역입찰유의서(20200311).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-03-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#1720b3e1-af7e-4fca-89ca-fe7babc0cf1d",
+          "title": "[도로안전진단 PQ평가기준] 01_공용노선 도로안전진단 사업수행능력평가기준 개정(게시용).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-03-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#a8d35273-cc70-4337-835d-3809824ed211",
+          "title": "[측량용역 사업수행능력 평가기준] 사업수행능력(PQ) 평가기준_측량(2020).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2020-03-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#2212c693-b423-4553-906e-5e050b91b654",
+          "title": "[건설폐기물처리용역 적격업체 평가기준] 건설폐기물처리용역 적격업체 평가기준(2019-179호).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2019-10-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#e2e7639c-ecca-4dc9-a0ac-2e3f2d2426fb",
+          "title": "[(구) 설계 용역 종합심사낙찰제 평가기준] 종합심사낙찰제 기술적이행능력평가서 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2019-06-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#004392ee-bfb7-4fa9-a442-56b75872d535",
+          "title": "[도로안전진단 PQ평가기준] 도로교통 안전진단 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2019-03-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#f8dd8ad7-ae4a-4fea-a467-79c94ce1fd14",
+          "title": "[건설폐기물처리용역 적격업체 평가기준] 건설폐기물처리용역 적격업체 평가기준(2019-28호).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2019-02-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#809d8bb5-b7b3-4257-ac79-6a74e6b167b2",
+          "title": "[용역입찰유의서] 용역입찰유의서(20190130).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2019-01-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#12334e50-5638-4f1b-a6e2-7c123db23dff",
+          "title": "[용역계약특수조건( I )] 용역계약특수조건1(20190130).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2019-01-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d9a5bfa7-94ad-4c47-ac9d-6dfb61b20e90",
+          "title": "[터널기계설비공사 설계용역 사업수행능력 평가기준] 사업수행능력_평가기준(최종).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2018-12-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#07dc6b32-4080-4d4d-867a-0dd71212deb0",
+          "title": "[고속도로 시설개량공사 교통영향분석 용역 사업수행능력 평가기준] 사업수행능력 평가기준(고속도로 시설개량공사 교통영향분석 용역).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2018-10-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#9632ee9c-21ba-4c7d-9882-2a13d06c84cf",
+          "title": "[용역입찰유의서] 용역입찰유의서(20170118).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2017-01-17",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4d21d790-fbe4-4c72-a123-577a05aecc2e",
+          "title": "[전기공사 감리용역 사업수행능력 평가기준] 전기공사 감리용역 사업수행능력평가기준(최종).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2016-11-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#997999de-645f-40d3-9d8f-7dd7eb9aba36",
+          "title": "[매장문화재조사용역 적격심사 세부기준] 매장문화재 조사용역 적격심사 세부기준(20151007).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2016-03-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#c2a42759-4447-45ad-bd69-26f23f8895e2",
+          "title": "[용역 기타] 근로자 인권보호 이행 서약서.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-08-17",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#1d5723f8-8c1c-45b6-af7f-8e097bcebc66",
+          "title": "[전기설계 사업수행능력 평가기준] 2015년 전기설계용역 사업수행능력평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-08-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#a852ed8d-2dbb-45c8-93c8-250df18ac236",
+          "title": "[매장문화재조사용역 적격심사 세부기준] 매장문화재 조사용역 적격심사 세부기준(문화재청 고시 2015-22호).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-07-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#e8d7de57-c5cc-491f-acbe-55121b29dcb3",
+          "title": "[건설사업관리용역(시공단계) 기술자평가서 평가기준] 건설사업관리용역(시공단계)기술자평가서(SOQ)평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-06-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#8e3763be-e569-4ab9-920e-0004df7d3234",
+          "title": "[건설사업관리용역(시공단계) 사업수행능력 평가기준] 건설사업관리용역(시공단계)사업수행능력(PQ)평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-06-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#23d8b782-08fe-48b9-a582-a9678bc8a2f2",
+          "title": "[용역계약특수조건( II )] 용역계약특수조건(Ⅱ)(20150430).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-04-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#3d13ec9d-b84b-4132-9476-c97220f846a0",
+          "title": "[건설폐기물처리용역 적격업체 평가기준] 건설폐기물처리용역 적격업체_평가기준(2014-119호).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2015-01-23",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#5ee795a7-8b46-427a-a0ac-d2eed7cacf38",
+          "title": "[기본설계용역 사업수행능력 평가기준] 기본설계용역사업수행능력평가기준(2014.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2014-08-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#07427a89-d8c3-4e64-98a6-9ead096565a9",
+          "title": "[기술자문용역 사업수행능력 평가기준] 기술자문용역_사업수행능력_세부평가기준_(2014.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2014-03-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#ede73600-54ee-4ec0-a83e-b1334da04ac7",
+          "title": "[강교감리용역 과업수행계획서 평가기준] 강교감리용역_사업수행능력_평가기준(20140106).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2014-01-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#eefcef08-710b-4cda-a50e-52632bc3f1ea",
+          "title": "[강교감리용역 기술자평가서 평가기준] 강교감리용역_기술자평가서_평가기준(20140106).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2014-01-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#73af618a-cbb5-4e4e-93dd-35d5fe629353",
+          "title": "[검측감리용역 사업수행능력 평가기준] 검측감리용역_사업수행능력_평가기준(20131030).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2013-10-31",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#32e42655-63ce-4b08-ab97-33b99822f6d0",
+          "title": "[시공감리 사업수행능력 평가기준] 시공감리용역 사업수행능력 평가기준(20131030).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2013-10-31",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#342294c4-80d3-4708-8c53-b356f64b9e38",
+          "title": "[강교감리용역 과업수행계획서 평가기준] 강교감리용역_사업수행능력_평가기준(201307).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2013-07-15",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#6661d3a9-28cb-4e1f-a02d-94d9feaff27a",
+          "title": "[교통영향평가 용역 사업수행능력 평가기준] 06_통합용역_사업수행능력평가기준(2013).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2013-05-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#4ffc3db1-1b24-47f9-ba7d-8eae1e5bdc21",
+          "title": "[시공감리 사업수행능력 평가기준] 시공감리용역 사업수행능력 평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2011-09-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#6545adf7-828e-44e3-926a-c9b39d32952d",
+          "title": "[검측감리용역 기술제안서 평가기준] 검측감리용역_기술제안서_평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2011-09-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#10687cea-26d2-4568-a852-16cb15111f1e",
+          "title": "[검측감리용역 사업수행능력 평가기준] 검측감리용역_사업수행능력_평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2011-09-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#c3fcaee9-7f8b-4174-8099-6e9404b527f4",
+          "title": "[시공감리용역 기술제안서 평가기준] 시공감리용역_기술제안서_평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2011-09-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d324364a-2e83-4da0-bb4d-26145a846c9c",
+          "title": "[전면책임감리용역 사업수행능력 평가기준] 책임감리용역사업수행능력평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2011-09-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#41be7f86-0983-4078-a102-f3b6aa19a2b5",
+          "title": "[전면책임감리용역 사업수행능력 평가기준] 책임감리용역기술제안서평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2011-09-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#22f43fa0-f2a5-4269-9620-21158c0d61f4",
+          "title": "[시공감리 사업수행능력 평가기준] 시공감리용역_평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2010-06-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#092368e7-69b9-47e3-a60f-85c9bc43581c",
+          "title": "[강교감리용역 과업수행계획서 평가기준] 강교감리용역_사업수행능력_평가기준(200911).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2009-11-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#49180772-0e31-49ac-a014-29e230482c5d",
+          "title": "[검측감리용역 사업수행능력 평가기준] 검측감리용역_사업수행능력_평가기준(200907).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2009-07-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#add50a20-e9dd-465d-a0c1-7b31cabb065a",
+          "title": "[기술자문용역 사업수행능력 평가기준] 기술자문용역 사업수행능력 세부평가기준.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2008-01-23",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d10b4432-af8c-47de-bf40-872af518e91d",
+          "title": "[전면책임감리용역 사업수행능력 평가기준] 보완고지문.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2007-11-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#13cf66fb-0079-4742-9a1f-5e3c0ff06be0",
+          "title": "[용역계약특수조건( II )] 용역계약특수조건2(최종_07.hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2007-02-23",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.ex.co.kr/default.do#d1de9129-3de0-442d-94c4-3922f18bc3a7",
+          "title": "[용역계약특수조건( II )] 용역계약특수조건2(06.8.17시행).hwp",
+          "link": "https://ebid.ex.co.kr/default.do",
+          "date": "2006-08-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
@@ -1198,7 +2461,7 @@
       "home": "https://www.kwater.or.kr",
       "note": "홈페이지 검색으로 상시 설계 PQ 기준 게시를 확인 못 함(없다고 단정하지 않음)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1211,8 +2474,8 @@
       "home": "https://www.kr.or.kr",
       "note": "KR전자조달 자료실 — 설계등 건설엔지니어링 PQ(노반·궤도·교통·기계설비 등 철도 전용) 2025-11-04 시행분까지 확인. 단지·도시계획 해당 기준은 없음",
       "status": "ok",
-      "checked_at": "2026-12-22T10:47+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
+      "last_success": "2026-12-22T10:58+09:00",
       "errors": [],
       "items": [
         {
@@ -1345,7 +2608,7 @@
       "home": "https://www.korail.com",
       "note": "전자조달 규정서식(용역·심사기준)에 평가기준 다수 게시. 서버가 자동 수집을 막아 링크만 제공. 철도 전용 여부는 직접 열람 확인 못 함",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1358,7 +2621,7 @@
       "home": "https://www.ekr.or.kr",
       "note": "용역별 PQ 세부평가기준 공고만 확인(예: 저수지 비상대처계획 수립용역 2025-03-18). 상시 설계 PQ 기준 게시는 확인 못 함(없다고 단정하지 않음)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1371,7 +2634,7 @@
       "home": "https://www.keco.or.kr",
       "note": "홈페이지 검색으로 상시 설계 PQ 기준 게시를 확인 못 함(없다고 단정하지 않음)",
       "status": "pending",
-      "checked_at": "2026-12-22T10:47+09:00",
+      "checked_at": "2026-12-22T10:58+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
