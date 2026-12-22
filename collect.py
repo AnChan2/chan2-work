@@ -310,6 +310,49 @@ def from_attach_list(src):
     return found[: src.get("latest", 2)], []
 
 
+def from_ebid_ex(src):
+    """한국도로공사 전자조달(자바스크립트 화면). default.do 의 보안 토큰(CSRF)을 얻어
+    자료실 분류별 파일 목록(findListBbsDetail.do)을 직접 읽는다. 파일마다 수정일이 있다."""
+    found, errors = [], []
+    base = src.get("base", "https://ebid.ex.co.kr")
+    check_host(base)
+    sess = requests.Session()
+    try:
+        r = sess.get(base + "/default.do", headers=HEADERS, timeout=(8, TIMEOUT))
+        r.raise_for_status()
+        m = re.search(r'name="_csrf"\s+content="([^"]+)"', r.text)
+        if not m:
+            raise ValueError("보안 토큰을 찾지 못함")
+        token = m.group(1)
+    except Exception as ex:
+        mark_if_unreachable(base, ex)
+        return [], [f"{base}/default.do -> {ex}"]
+    hdr = {**HEADERS, "Content-Type": "application/json", "X-Requested-With": "XMLHttpRequest",
+           "menucode": src.get("menucode", "NBBS00004"), "X-CSRF-TOKEN": token,
+           "Accept": "application/json", "Referer": base + "/default.do"}
+    kst = timezone(timedelta(hours=9))
+    for gid, label in src["groups"]:
+        try:
+            r = sess.post(base + "/ui/sp/common/bbs/findListBbsDetail.do",
+                          data=json.dumps({"grp_cd": gid, "editable": False}), headers=hdr, timeout=(8, TIMEOUT))
+            r.raise_for_status()
+            files = r.json()
+        except Exception as ex:
+            errors.append(f"{label} -> {ex}")
+            continue
+        rows = []
+        for o in files:
+            try:
+                d = datetime.fromisoformat(o["mod_dt"].replace("Z", "+00:00")).astimezone(kst).strftime("%Y-%m-%d")
+            except Exception:
+                d = ""
+            rows.append({"id": f"{src['link']}#{o.get('file_att_id') or o.get('att_file_nm')}",
+                         "title": f"[{label}] {o.get('orgn_file_nm', '')}", "link": src["link"], "date": d})
+        rows.sort(key=lambda x: x["date"], reverse=True)
+        found += rows[: src.get("latest", 3)]
+    return found, errors
+
+
 def from_table_rows(src):
     """링크 없이 표 행만 있는 게시판(국가철도공단 자료실 등). url 의 {page} 를 쪽수로 바꿔 읽는다."""
     found, errors = [], []
@@ -422,6 +465,8 @@ def run_site(site, prev):
                 its, errs = from_json_list(src)
             elif kind == "table_rows":
                 its, errs = from_table_rows(src)
+            elif kind == "ebid_ex":
+                its, errs = from_ebid_ex(src)
             elif kind == "attach_list":
                 its, errs = from_attach_list(src)
             elif kind == "hash":
