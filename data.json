@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:58+09:00",
+  "updated_at": "2026-12-22T11:24+09:00",
   "sites": [
     {
       "id": "molit",
@@ -8,8 +8,8 @@
       "home": "https://www.molit.go.kr",
       "note": "법령자료 > 훈령·예규·고시, 입법예고·행정예고 — 전국 공통 「건설엔지니어링사업자 사업수행능력 세부평가기준」 제·개정(지자체·공사 기준의 바탕)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:21+09:00",
+      "last_success": "2026-12-22T11:21+09:00",
       "errors": [],
       "items": [
         {
@@ -102,8 +102,8 @@
       "home": "https://www.seoul.go.kr",
       "note": "주택 > 건설기술 자료실 > 사업수행능력 세부평가 기준(서울시 게시판 JSON)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:22+09:00",
+      "last_success": "2026-12-22T11:22+09:00",
       "errors": [],
       "items": [
         {
@@ -316,10 +316,10 @@
       "home": "https://www.busan.go.kr",
       "note": "자료실 (통합 공지사항은 접속이 끊겨 제외)",
       "status": "stale",
-      "checked_at": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:22+09:00",
       "last_success": "2026-12-16T09:29+09:00",
       "errors": [
-        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f5d5133b950>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
+        "https://www.busan.go.kr/depart/bireference?curPage=1&srchText=세부평가기준 -> HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/bireference?curPage=1&srchText=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f8a7fd39580>, 'Connection to www.busan.go.kr timed out. (connect timeout=8)'))"
       ],
       "items": [
         {
@@ -364,8 +364,8 @@
       "home": "https://www.daegu.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:22+09:00",
+      "last_success": "2026-12-22T11:22+09:00",
       "errors": [],
       "items": [
         {
@@ -426,8 +426,8 @@
       "home": "https://www.incheon.go.kr",
       "note": "건설 > 기술정보 게시판",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:22+09:00",
+      "last_success": "2026-12-22T11:22+09:00",
       "errors": [],
       "items": [
         {
@@ -454,11 +454,13 @@
       "name": "광주광역시",
       "url": "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.gwangju.go.kr",
-      "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:57+09:00",
+      "note": "광주 고시공고 시스템(옛 주소 sido.gwangju.go.kr, 현재 502 오류일 수 있음). 2026-07-01 이후 공고는 전남광주통합특별시 시스템(전라남도 카드에서 함께 수집)",
+      "status": "error",
+      "checked_at": "2026-12-22T11:23+09:00",
       "last_success": null,
-      "errors": [],
+      "errors": [
+        "https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> 502 Server Error: Bad Gateway for url: https://sido.gwangju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A"
+      ],
       "items": [],
       "group": "광역지자체"
     },
@@ -469,8 +471,8 @@
       "home": "https://www.daejeon.go.kr",
       "note": "고시/공고 게시판 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -555,8 +557,8 @@
       "home": "https://www.ulsan.go.kr",
       "note": "시정소식 > 고시공고 — 「사업수행능력 세부평가기준에 관한 규정」 제·개정 공고·행정예고",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -613,14 +615,191 @@
     {
       "id": "sejong",
       "name": "세종특별자치시",
-      "url": "https://www.sejong.go.kr",
+      "url": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/list.do",
       "home": "https://www.sejong.go.kr",
-      "note": "별도 게시판을 찾지 못함 (세종시 자체 기준은 있는 것으로 보임)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": null,
+      "note": "세종소식 > 고시/공고 (일반공고·고시, 제목 '세부평가기준' 검색). 상·하수도분야 기준과 용역별 공고(예: 세종 스마트 국가산단 기반시설 기본 및 실시설계 2026-03) 확인",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=68776",
+          "title": "사업수행능력 세부평가기준 공고(세종 스마트 국가산업단지 기반시설 기본 및 실시설계)",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=68776",
+          "date": "2026-03-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=72132",
+          "title": "세종특별자치시 상・하수도분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=72132",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=69040",
+          "title": "상하수도분야 건설사업관리용역사업자 사업수행능력평가서(PQ) 및 기술인평가서(SOQ) 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=69040",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=67495",
+          "title": "하수관로정비사업 기본 및 실시설계용역 사업수행능력평가서(PQ) 및 기술인평가서(SOQ) 세부평가기준 공고(정정)",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=67495",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=63921",
+          "title": "세종특별자치시 상수도관망 기술진단 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=63921",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=58568",
+          "title": "세종특별자치시 상하수도분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=58568",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=50383",
+          "title": "성능평가,정밀안전점검 및 정밀안전진단 용역(1억이상 적용) 사업수행능력 세부평가기준 변경공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=50383",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=40006",
+          "title": "도시계획분야 용역 사업수행능력 세부평가기준 변경 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=40006",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=38135",
+          "title": "세종특별자치시 기반시설 관리계획 수립 용역 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=38135",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=36891",
+          "title": "세종특별자치시 상하수도분야 건설사업관리용역사업자 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=36891",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=34647",
+          "title": "스마트그린산단 진입도로 개설사업 기본 및 실시설계용역 사업수행능력평가서 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=34647",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=27271",
+          "title": "김종서장군 역사테마공원 조성사업 기본 및 실시설계용역 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=27271",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=26815",
+          "title": "○○비행장 통합 이전사업 건설사업관리용역 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=26815",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=26814",
+          "title": "○○비행장 통합 이전사업 기본 및 실시설계용역 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=26814",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=25978",
+          "title": "세종특별자치시 도시계획분야(도시기본계획, 도시관리계획 등) 용역업자 사업수행능력 세부평가기준 변경 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=25978",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=23622",
+          "title": "세종특별자치시 하천분야 설계 등 용역업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=23622",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=17226",
+          "title": "상하수도분야 설계 등 용역업자의 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=17226",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=17070",
+          "title": "세종특별자치시 하천분야 설계 등 용역업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=17070",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=17012",
+          "title": "조치원 동서연결도로 건설사업 기본 및 실시설계용역 용역업자 사업수행능력 세부평가기준 정정공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=17012",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=16918",
+          "title": "조치원 서북부지구 도시개발사업 감독권한대행 등 건설사업관리용역업자 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=16918",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=16694",
+          "title": "조치원 동서연결도로 건설사업 기본 및 실시설계용역 용역업자 사업수행능력 세부평가기준 공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030301/C1_1/view.do?not_ancmt_mgt_no=16694",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030302/C1_2/view.do?not_ancmt_mgt_no=38449",
+          "title": "세종특별자치시 상하수도분야 건설사업관리용역사업자 사업수행능력 세부평가기준 변경공고",
+          "link": "https://www.sejong.go.kr/prog/publicNotice/kor/sub02_030302/C1_2/view.do?not_ancmt_mgt_no=38449",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "광역지자체"
     },
     {
@@ -630,8 +809,8 @@
       "home": "https://www.gg.go.kr",
       "note": "고시·공고 게시판 검색(제목) 결과 — 경기도 기준 및 분야별(도로터널 등) 기준",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -724,8 +903,8 @@
       "home": "https://www.provin.gangwon.kr",
       "note": "도정마당 > 공고/고시 (주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:57+09:00",
-      "last_success": "2026-12-22T10:57+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -754,8 +933,8 @@
       "home": "https://www.chungbuk.go.kr",
       "note": "고시/공고 (분야별 기준이 따로 올라옴)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -784,8 +963,8 @@
       "home": "https://www.chungnam.go.kr",
       "note": "도 및 산하기관 공고 (목록 주소 추정)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -806,8 +985,8 @@
       "home": "https://www.jeonbuk.go.kr",
       "note": "전북소식 > 공고/고시",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -824,13 +1003,16 @@
     {
       "id": "jeonnam",
       "name": "전라남도",
-      "url": "https://www.jeonnam.go.kr/T8279/boardList.do?menuId=jeonnam0915010300",
+      "url": "https://www.jeonnam.go.kr/J0203/boardList.do?menuId=jeonnam0203000000",
       "home": "https://www.jeonnam.go.kr",
-      "note": "전남광주통합특별시로 통합되어 통합 기준 미제정 — 비워둠",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
+      "note": "고시/공고 (제목 '세부평가기준' 검색). 전남 자체 「건설엔지니어링사업자 사업수행능력 세부평가기준」 변경 공고가 있음(2024-07-02, 2025-10-17 확인). 통합특별시 출범 후 기준은 별도 확인 필요 / 2026-07-01 이후 공고는 전남광주통합특별시 고시공고 시스템(sido.jeonnam.go.kr)에서도 수집",
+      "status": "stale",
+      "checked_at": "2026-12-22T11:23+09:00",
       "last_success": "2026-12-16T12:40+09:00",
-      "errors": [],
+      "errors": [
+        "https://www.jeonnam.go.kr/J0203/boardList.do -> HTTPSConnectionPool(host='www.jeonnam.go.kr', port=443): Max retries exceeded with url: /J0203/boardList.do (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+        "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPSConnectionPool(host='sido.jeonnam.go.kr', port=443): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      ],
       "items": [
         {
           "id": "https://www.jeonnam.go.kr/T8279/boardView.do?seq=1931902&menuId=jeonnam0915010300&boardId=T8279",
@@ -854,16 +1036,78 @@
     {
       "id": "gyeongbuk",
       "name": "경상북도",
-      "url": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1",
+      "url": "https://www.gb.go.kr/page/link.do?mn=10109&pageNo=67",
       "home": "https://www.gb.go.kr",
-      "note": "알림마당 > 공고 (목록 주소 추정)",
-      "status": "stale",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-17T16:47+09:00",
-      "errors": [
-        "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=1 -> 404 Client Error: Not Found for url: https://www.gb.go.kr/?ref=/Main/page.do&mnu_uid=6786"
-      ],
+      "note": "도정소식 > 고시공고 (제목 '세부평가기준' 검색, 자바스크립트 목록을 행 단위로 읽음). 경북 자체 기준 개정과 용역별 세부평가기준 공고가 함께 올라옴",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
+      "errors": [],
       "items": [
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1657910",
+          "title": "「경상북도 도로분야 환경영향평가 등」 사업수행능력 세부평가기준 공고(정정)",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2026-12-08",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1657416",
+          "title": "「경상북도 도로분야 환경영향평가 등」 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2026-11-25",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1343523",
+          "title": "노물항 정비공사 사후환경영향조사용역(공사시) 외 1건 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2026-07-21",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1335012",
+          "title": "사업수행능력 세부평가기준 공고(울릉 천부지구 급경사지 붕괴위험지역 정비사업 기본 및 실시설계 용역)",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2026-04-29",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1333307",
+          "title": "사업수행능력 세부평가기준 공고(울릉 구암지구 외 1개소 급경사지 붕괴위험지역 정비사업 기본 및 실시설계 용역)",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2026-03-11",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1325412",
+          "title": "경상북도 항만분여 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준 개정",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2025-07-31",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1315971",
+          "title": "경상북도 남부권 터널운영관리 용역사업자 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2024-11-28",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1306767",
+          "title": "경상북도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2024-03-21",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
         {
           "id": "https://www.gb.go.kr/Main/page.do?mnu_uid=6786&BD_CODE=bbs_gongji&cmd=2&B_NUM=394878801&B_STEP=394878800",
           "title": "경상북도 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고(제2024-640호)",
@@ -871,6 +1115,102 @@
           "date": "2024-03-21",
           "first_seen": "2026-12-16",
           "baseline": true
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1305557",
+          "title": "경상북도 건설기술엔지니어링사업자 사업수행능력 세부평가기준 개정",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2024-02-21",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1301610",
+          "title": "「강구항 개발사업 사후환경영향조사(운영시) 용역」 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2023-11-02",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1293615",
+          "title": "산포오산(지방도917호) 자연재해위험개선지구 정비사업 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2023-03-28",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1292758",
+          "title": "직산항 정비공사 사후환경영향조사(운영시) 용역 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2023-03-03",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1291047",
+          "title": "안전점검 수행기관 모집결과 및 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2023-01-16",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1288510",
+          "title": "「노물항 정비공사 등 2건 전략 및 환경영향평가용역」 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2022-11-09",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1285049",
+          "title": "「구룡포항 남방파제 확장공사 환경영향평가(재협의)용역」 사업수행능력 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2022-08-09",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1282217",
+          "title": "경상북도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2022-05-30",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1268956",
+          "title": "건설공사 안전점검 수행기관 모집결과 및 세부평가기준 공고",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2021-05-11",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1267753",
+          "title": "경상북도 건설기술용역사업자 사업수행능력 세부평가기준 개정 고시",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2021-04-07",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1261123",
+          "title": "경상북도 건설기술용역사업자 사업수행능력 세부평가기준 고시(20.10.8.일자)",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2020-10-08",
+          "first_seen": "2026-12-22",
+          "baseline": false
+        },
+        {
+          "id": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30#1253601",
+          "title": "경상북도 건설기술 용역업자 사업수행능력 세부평가기준 고시 (한글원본)",
+          "link": "https://www.gb.go.kr/page/10109/67.do?pageDtlOrdrNo=1&boardMngNo=71&searchStrtDt=2020-01-01&searchEndDt=2030-12-31&searchCondition=1&searchKeyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&recordCountPerPage=30",
+          "date": "2020-02-24",
+          "first_seen": "2026-12-22",
+          "baseline": false
         }
       ],
       "group": "광역지자체"
@@ -882,8 +1222,8 @@
       "home": "https://www.gyeongnam.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -935,12 +1275,10 @@
       "url": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
       "home": "https://www.jeju.go.kr",
       "note": "고시/공고 시스템 (제목 검색)",
-      "status": "stale",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:47+09:00",
-      "errors": [
-        "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A -> HTTPConnectionPool(host='sido.jeju.go.kr', port=80): Max retries exceeded with url: /citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A (Caused by ConnectTimeoutError(<HTTPConnection(host='sido.jeju.go.kr', port=80) at 0x7f5d5035cda0>, 'Connection to sido.jeju.go.kr timed out. (connect timeout=8)'))"
-      ],
+      "status": "ok",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
+      "errors": [],
       "items": [
         {
           "id": "http://sido.jeju.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&svp=Y&sido=&sno=62478&gosiGbn=A",
@@ -976,8 +1314,8 @@
       "home": "https://www.lh.or.kr",
       "note": "전자조달 자료실 ‘설계PQ 지침(단지조성 등 설계)’ 최신 개정분 — 제23차 2026-05-19 확인",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -1022,8 +1360,8 @@
       "home": "https://www.gh.or.kr",
       "note": "공지사항 제목 검색 (개정안 의견조회 포함) — 2026-05-15 ‘설계 등 건설엔지니어링사업자 사업수행능력 평가기준’ 개정(안) 확인",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
+      "last_success": "2026-12-22T11:23+09:00",
       "errors": [],
       "items": [
         {
@@ -1090,9 +1428,9 @@
       "name": "서울주택도시공사(SH)",
       "url": "https://www.i-sh.co.kr",
       "home": "https://www.i-sh.co.kr",
-      "note": "사규 공개 게시판(8페이지)에서 설계 PQ 기준은 못 찾음. 공고 및 공지 > 기타에 SH 자체 ‘건설사업관리용역 사업수행능력 세부평가기준’ 개정 공고(2025-09-05)는 확인. 설계용역은 서울시 기준 적용 여부 미확인",
+      "note": "확인한 게시판: 사규 공개(8페이지)·사규 제·개정 예고·구 입찰공고·계약관련 안내(제목 검색 '사업수행능력'·'세부평가기준'·'평가기준')에는 현재 유효한 설계 PQ 기준 게시가 없음(구 입찰공고는 2009~2014년 자료뿐). 입찰공고는 공고일 7일 단위 조회만 가능. 자체 건설사업관리용역 PQ 기준 개정 공고(2025-09-05)가 있었음. 자동 수집 가능한 게시판을 찾지 못해 링크만 제공",
       "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:23+09:00",
       "last_success": null,
       "errors": [],
       "items": [],
@@ -1101,79 +1439,617 @@
     {
       "id": "org-ih",
       "name": "인천도시공사(iH)",
-      "url": "https://www.ih.co.kr",
+      "url": "https://www.ih.co.kr/main/customer/notification/notice.jsp",
       "home": "https://www.ih.co.kr",
-      "note": "사규 게시판(12페이지)에 PQ 기준 없음. 인천시 세부평가기준을 따르며 용역별 PQ 세부평가기준(안)을 공지사항·입찰공고에 개별 게시(확인)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
+      "note": "iH알림 > 공지사항 (제목 '세부평가기준' 검색). 용역별 사업수행능력 세부평가기준(안) 공개·공고와 PQ작성지침이 올라옴(예: 인천 구월2 공공주택지구 사후환경영향조사 2026-10-12). 사규 게시판(12페이지)에는 PQ 기준 없음, 인천시 기준을 따름",
+      "status": "error",
+      "checked_at": "2026-12-22T11:24+09:00",
       "last_success": null,
-      "errors": [],
+      "errors": [
+        "https://www.ih.co.kr/main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 -> HTTPSConnectionPool(host='www.ih.co.kr', port=443): Max retries exceeded with url: /main/bbs/bbsMsgList.do?bcd=notice&keyfield=title&keyword=%EC%84%B8%EB%B6%80%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ih.co.kr', port=443) at 0x7f8a80227800>, 'Connection to www.ih.co.kr timed out. (connect timeout=8)'))"
+      ],
       "items": [],
       "group": "공사·공기업"
     },
     {
       "id": "org-bmc",
       "name": "부산도시공사",
-      "url": "https://www.bmc.busan.kr",
+      "url": "https://www.bmc.busan.kr/index.do?menuCd=DOM_000000101001001000",
       "home": "https://www.bmc.busan.kr",
-      "note": "건설사업관리 등은 조달청을 통해 PQ를 진행한 사례 확인(2025-12 서부산 행정복합타운). 자체 상시 기준 게시는 확인 못 함",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "BMC소식 > 공지사항 (제목 '세부평가기준' 검색). 용역별 사업수행능력 세부평가기준(안) 의견수렴 공고가 올라옴(단지사업처 센텀2지구 도시첨단산업단지 2024-08-05 등). 별도의 상시 PQ 규정은 확인하지 못함",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=707448",
+          "title": "센텀2지구 도시첨단산업단지 조성사업(1단계) 사후환경영향조사(공사시) 용역 사업수행능력 세부평가기준(안) 의견수렴 공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=707448",
+          "date": "2024-08-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=706908",
+          "title": "국제산업물류도시 일반산업단지 조성사업 사후환경영향조사(운영시) 용역 사업수행능력 세부평가기준(안) 의견수렴 공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=706908",
+          "date": "2023-11-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704467",
+          "title": "시공단계 건설사업관리용역 사업수행능력 세부평가기준(안) 의견수렴 공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704467",
+          "date": "2021-01-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704249",
+          "title": "부산국제아트센터 건설사업관리용역 사업수행능력 세부평가기준(안) 및 평가방법 의견수렴 공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704249",
+          "date": "2020-07-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704200",
+          "title": "서부산권 복합산업유통단지 조성사업 건설기술용역 사업수행능력 세부평가기준(안) 의견수렴 공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704200",
+          "date": "2020-06-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704107",
+          "title": "건설사업관리용역 세부평가기준 및 평가방법 의견수렴 공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=704107",
+          "date": "2020-03-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=703904",
+          "title": "건설사업관리용역 세부평가기준 및 평가방법 의견수렴공고",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=703904",
+          "date": "2019-11-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=703902",
+          "title": "부산·진해경제자유구역 미음지구 개발사업 사후환경영향조사(운영시)용역 사업수행능력 세부평가기준(안) 의겸수렴",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=703902",
+          "date": "2019-11-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=702383",
+          "title": "건설사업관리용역업자 사업수행능력 세부평가기준 및 평가방법 의견수렴",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=702383",
+          "date": "2018-10-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=702325",
+          "title": "대연공원 민간공원조성 특례사업 조사설계 용역 사업수행능력 세부평가기준(안) 의견수렴",
+          "link": "https://www.bmc.busan.kr/board/view.do?boardId=BBS_0000001&menuCd=DOM_000000101001001000&dataSid=702325",
+          "date": "2018-03-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
       "id": "org-duco",
       "name": "대구도시개발공사",
-      "url": "https://www.dudc.or.kr",
+      "url": "https://www.dudc.or.kr/ko/page.do?mnu_uid=100&appId=notice",
       "home": "https://www.dudc.or.kr",
-      "note": "공지사항에서 용역별 평가 자료만 확인, 상시 설계 PQ 기준 게시는 확인 못 함(없다고 단정하지 않음)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "공지 및 공고 > 공지사항 (제목 '사업수행능력' 검색). 용역별 세부평가기준 공개·확정 공고와 업무중첩도 자료 공개가 올라옴(예: 제2수성알파시티 환경영향평가 2025-09-03, 대구대공원 전기설계 2025-12-30). 별도의 상시 PQ 규정은 확인하지 못함",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8556&pageNo=1&cmd=2",
+          "title": "「대구대공원 아파트 건립사업(A1BL) 전기설계용역」사업수행능력평가(업무중첩도) 자료 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8556&pageNo=1&cmd=2",
+          "date": "2025-12-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8555&pageNo=1&cmd=2",
+          "title": "「대구대공원 아파트 건립사업(A4BL) 전기설계용역」사업수행능력평가(업무중첩도) 자료 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8555&pageNo=1&cmd=2",
+          "date": "2025-12-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8443&pageNo=1&cmd=2",
+          "title": "'제2수성알파시티 개발사업 조사설계용역' 사업수행능력평가(업무여유도) 자료공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8443&pageNo=1&cmd=2",
+          "date": "2025-10-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8423&pageNo=1&cmd=2",
+          "title": "'제2수성알파시티 전략환경영향평가 및 환경영향평가용역' 사업수행능력평가(업무여유도) 자료 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8423&pageNo=1&cmd=2",
+          "date": "2025-09-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8360&pageNo=1&cmd=2",
+          "title": "제2수성알파시티 전략환경영향평가 및 환경영향평가용역 사업수행능력 세부평가기준 확정 공고",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8360&pageNo=1&cmd=2",
+          "date": "2025-09-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8213&pageNo=1&cmd=2",
+          "title": "제2수성알파시티 전략환경영향평가 및 환경영향평가 용역 사업수행능력평가 세부평가기준(안) 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=8213&pageNo=1&cmd=2",
+          "date": "2025-08-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7673&pageNo=1&cmd=2",
+          "title": "대구대공원 민간공원조성 특례사업 사후환경영향조사 용역(공사시) 사업수행능력평가(업무여유도) 자료 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7673&pageNo=1&cmd=2",
+          "date": "2024-06-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7645&pageNo=1&cmd=2",
+          "title": "대구대공원 민간공원조성 특례사업 사후환경영향조사용역(공사시) 사업수행능력 세부평가기준 확정 공고",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7645&pageNo=1&cmd=2",
+          "date": "2024-06-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7628&pageNo=1&cmd=2",
+          "title": "대구대공원 민간공원조성 특례사업 사후환경영향조사용역(공사시) 사업수행능력 세부평가기준(안) 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7628&pageNo=1&cmd=2",
+          "date": "2024-05-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7381&pageNo=1&cmd=2",
+          "title": "대구대공원 조성공사 건설사업관리용역 사업수행능력 및 기술인평가서 평가기준(안) 공개",
+          "link": "https://www.dudc.or.kr/ko/page.do?appId=notice&srchKwd=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&srchColumn=board_title&mnu_uid=100&board_idx=7381&pageNo=1&cmd=2",
+          "date": "2023-12-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
       "id": "org-gjud",
       "name": "광주도시공사",
-      "url": "http://www.gmcc.co.kr",
+      "url": "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018",
       "home": "http://www.gmcc.co.kr",
-      "note": "광주시 건설엔지니어링 세부평가기준 + 국토부 고시를 적용하고, 용역별 PQ 안내를 공고와 함께 게시(확인). 상시 단독 기준은 확인 못 함",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
+      "note": "정보마당 > 공고·공지사항 (제목 '사업수행능력'·'평가기준' 검색). 용역별 세부평가기준·PQ 제출 안내가 올라옴(예: 광주 미래차 국가산단 전략·환경영향평가 2025-11-24, 광주 AI융복합지구 지식산업센터 2026-03). 별도의 상시 PQ 규정은 확인하지 못함. 일부 제목이 잘려서 표시될 수 있음",
+      "status": "error",
+      "checked_at": "2026-12-22T11:24+09:00",
       "last_success": null,
-      "errors": [],
+      "errors": [
+        "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018 -> ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+        "https://www.gmcc.co.kr/board.es?mid=a10402000000&bid=0018 -> www.gmcc.co.kr 접속 불가(이번 실행에서 이미 실패)",
+        "https://www.gmcc.co.kr/board.es?mid=a10401000000&bid=0001 -> www.gmcc.co.kr 접속 불가(이번 실행에서 이미 실패)"
+      ],
       "items": [],
       "group": "공사·공기업"
     },
     {
       "id": "org-djdsc",
       "name": "대전도시공사",
-      "url": "https://www.dcco.kr",
+      "url": "https://www.dcco.kr/web/board/list.do?mId=113",
       "home": "https://www.dcco.kr",
-      "note": "사규 게시판 검색에서 PQ 기준 없음. 공지사항에 용역별 세부평가기준(안)을 개별 게시(예: 단지개발팀 기본·실시설계 2020-06, 최근 게시는 적음)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "공지사항·입찰공고 (제목 검색). 용역별 사업수행능력 세부평가기준(안) 공개·공고와 PQ 제출안내가 올라옴(택지·도시개발: 서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 2026-10, 하기지구 국가산단 조사설계용역 등). 사규 게시판에는 PQ 기준 없음",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25399",
+          "title": "[택지개발] 서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 사업수행능력평가 참여기술인 면접평가 계획 공지",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25399",
+          "date": "2026-11-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25667",
+          "title": "서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 집행계획 및 사업수행능력평가서 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25667",
+          "date": "2026-10-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25544",
+          "title": "서남부지구 도시개발사업 사후환경영향조사용역 집행계획 및 사업수행능력평가서 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25544",
+          "date": "2026-02-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25183",
+          "title": "[발주/계약] 대덕연구개발특구 3단계(탑립·전민지구) 훼손지복구사업 조사설계용역 사업수행능력평가 사업책임기술인 기술능력 및 업무관리능력 평가결과 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25183",
+          "date": "2025-11-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25490",
+          "title": "오동지구 일반산업단지 조성공사 환경영향평가 및 기후변화영향평가 용역 사업수행능력평가 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25490",
+          "date": "2025-11-04",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25489",
+          "title": "오동지구 일반산업단지 조성공사 조사설계용역 사업수행능력평가 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25489",
+          "date": "2025-11-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25488",
+          "title": "취소공고[오동지구 일반산업단지 조성공사 조사설계용역] 사업수행능력평가서 제출안내 공고]",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25488",
+          "date": "2025-11-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25486",
+          "title": "봉곡지구 일반산업단지 개발사업 조사설계용역 사업수행능력평가 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25486",
+          "date": "2025-10-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25485",
+          "title": "오동지구 일반산업단지 조성공사 조사설계용역 사업수행능력평가 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25485",
+          "date": "2025-10-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25452",
+          "title": "봉곡지구 일반산업단지 개발사업 전략환경영향평가 및 환경영향평가용역 사업수행능력평가 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25452",
+          "date": "2025-09-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25451",
+          "title": "연구개발특구 3단계(탑립·전민지구) 훼손지복구사업 조사설계용역 용역사업 집행계획 및 사업수행능력평가서 제출안내 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25451",
+          "date": "2025-09-04",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25448",
+          "title": "연구개발특구 3단계(탑립·전민지구) 훼손지복구사업 조사설계용역 용역사업 집행계획 및 사업수행능력평가서 제출안내 공고 취소공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=191&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25448",
+          "date": "2025-09-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25004",
+          "title": "[기타] 하기지구 국가산업단지 개발사업 조사설계용역 사업수행능력평가 사업책임기술인 기술능력 및 업무관리능력 평가결과 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25004",
+          "date": "2024-11-04",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25003",
+          "title": "[발주/계약] 서남부종합스포츠타운 훼손지복구사업 조사설계용역 사업수행능력평가 사업책임기술인 기술능력 및 업무관리능력 평가결과 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=25003",
+          "date": "2024-11-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24839",
+          "title": "[발주/계약] 서남부종합스포츠타운 조성사업 교통영향평가 및 광역교통개선대책용 사업수행능력평가 사업책임기술인 기술능력 및 업무관리능력 평가결과 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24839",
+          "date": "2023-09-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24807",
+          "title": "[발주/계약] 서남부종합스포츠타운 조성사업 조사설계용역 사업수행능력평가 사업책임기술인 기술능력 및 업무관리능력 평가결과 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24807",
+          "date": "2023-08-17",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24769",
+          "title": "[발주/계약] 「갑천지구 2BL 민간참여 주택건설사업 소방공사 책임감리용역」 사업수행능력 평가(P.Q) 질의답변서 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24769",
+          "date": "2023-04-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24704",
+          "title": "[발주/계약] 「선량지구 도시개발사업 도시관리계획 변경 및 개발계획수립 용역」 사업수행능력평가 사업책임기술인 기술능력 및 업무관리능력 평가결과 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24704",
+          "date": "2022-08-04",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24651",
+          "title": "생태호수공원 감독 권한대행 등 건설사업관리용역 사업수행능력평가 참여기술인 면접평가 계획 공지",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24651",
+          "date": "2022-01-04",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24649",
+          "title": "[택지개발] 생태호수공원 조성공사 감독권한대행 등 건설사업관리용역 사업수행능력평가서 제출관련 추가질의 답변",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%EC%82%AC%EC%97%85%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5&brdIdx=24649",
+          "date": "2021-12-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=24603",
+          "title": "[발주/계약] 신탄진 낭월 다가온 공공주택사업 통합 건설사업관리 배치계획(안) 및 사업수행능력 세부평가기준(안) 의견수렴공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=24603",
+          "date": "2021-07-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=24501",
+          "title": "[건설업무] 대전유성 구암드림타운 건설공사 건설사업관리 배치계획(안) 및 사업수행능력 세부평가기준(안) 의견수렴공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=24501",
+          "date": "2020-11-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=24039",
+          "title": "[발주/계약] 상생 지하주차장 조성사업 도시관리계획변경및 기본실시설계용역 사업수행능력평가 세부평가기준및 작성안내서",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=24039",
+          "date": "2020-06-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23784",
+          "title": "[발주/계약] 제2매립장(1단계)조성사업 제영향평가용역(환경,재해) 사업수행능력 세부평가기준 공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23784",
+          "date": "2020-04-09",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23761",
+          "title": "[발주/계약] 제2매립장(1단계)조성사업 제영향평가용역(환경,재해) 사업수행능력 세부평가기준(안) 공개",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23761",
+          "date": "2020-03-31",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23173",
+          "title": "[발주/계약] 평촌지구 도시개발사업 사후환경영향 조사용역 사업수행능력평가 평가기준 일부 수정 게시",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23173",
+          "date": "2019-09-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23080",
+          "title": "[발주/계약] 대덕평촌지구 도시개발사업 사후환경영향조사용역(공사시) 사업수행능력 세부평가기준(안) 확정공고",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23080",
+          "date": "2019-08-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23037",
+          "title": "[발주/계약] 대덕 평촌지구 도시개발사업 사후환경영향조사용역(공사시) 사업수행능력 세부평가기준(안)",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=23037",
+          "date": "2019-07-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=2819",
+          "title": "[환경사업] 대전 음식물, 음폐수 바이오가스화시설 설치공사 책임감리용역 평가기준 의견수렴",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=2819",
+          "date": "2014-02-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=2579",
+          "title": "[기타] 감리전문회사 사업수행능력평가기준 질의에 대한 답변",
+          "link": "https://www.dcco.kr/web/board/view.do?mId=113&keyField=subject&key=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80&brdIdx=2579",
+          "date": "2009-08-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
       "id": "org-ucorp",
       "name": "울산도시공사",
-      "url": "https://www.umca.co.kr",
+      "url": "https://www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000001&mId=001001001000000000",
       "home": "https://www.umca.co.kr",
-      "note": "사규·정보공개 메뉴에서 상시 기준 못 찾음. 울산시 훈령 제547호 + 국토부 고시에 따라 용역별 세부평가기준(안)을 공지사항에 게시(예: U-밸리 산단 기본·실시설계 2025-08-13)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "공지/공고 > 공지사항 (제목 '평가기준'·'사업수행능력' 검색). 용역별 세부평가기준(안)·확정안과 업무중복도 자료 공개가 올라옴(단지·도시개발: 울산 U-밸리 산업단지 기본 및 실시설계 2025-08-13, 도심융합특구 기본 및 실시설계 2025-10-21, 자동차일반산업단지 건설사업관리 2026-07-20). 울산시 훈령 제547호·국토부 고시 제2025-387호를 따름",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4636",
+          "title": "유홈 율동·상안 공공주택 전기공사 통합책임감리용역 사업수행능력평가 업무중복도 평가자료 공개 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4636",
+          "date": "2026-11-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4504",
+          "title": "사업수행능력평가 업무중복도 평가자료 공개 공고(울산 자동차일반산업단지 조성공사 감독권한대행 등 건설사업관리용역)",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4504",
+          "date": "2026-08-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4449",
+          "title": "울산 자동차일반산업단지 조성공사 감독권한대행 등 건설사업관리용역 사업수행능력 세부평가기준(안) 의견 수렴",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4449",
+          "date": "2026-07-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4267",
+          "title": "여천 파크골프장 조성공사 감독권한대행 등 건설사업관리용역 사업수행능력평가 업무중복도 평가자료 공개 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4267",
+          "date": "2026-03-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4266",
+          "title": "울산 U-밸리 산업단지 조성사업 환경영향평가용역 사업수행능력평가 업무여유도 평가자료 공개 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4266",
+          "date": "2026-03-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4240",
+          "title": "울산 수소도시(3기) 조성사업 수소배관 실시설계 용역 사업수행능력평가 업무중복도 평가자료 공개 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4240",
+          "date": "2026-02-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4223",
+          "title": "울산 수소도시(3기) 조성사업 수소배관 실시설계 용역 사업수행능력평가서 제출 관련 서면질의에 대한 답변",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4223",
+          "date": "2026-02-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4190",
+          "title": "울산 U-밸리 산업단지 조성사업 환경영향평가용역 사업수행능력 세부평가기준(확정안) 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4190",
+          "date": "2026-01-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4179",
+          "title": "울산 U-밸리 산업단지 조성사업 환경영향평가 용역 대행 추진계획 및 사업수행능력평가 세부평가기준(안) 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4179",
+          "date": "2026-01-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4175",
+          "title": "울산 수소도시(3기) 조성사업 수소배관 실시설계 용역 사업수행능력 세부평가기준(안) 의견 수렴",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4175",
+          "date": "2026-01-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4074",
+          "title": "울산 도심융합특구 조성사업 기본 및 실시설계용역 사업수행능력 세부평가기준(안) 의견 수렴",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=4074",
+          "date": "2025-10-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3992",
+          "title": "울산 U-밸리 산업단지 조성사업 기본 및 실시설계용역 사업수행능력 세부평가기준(안) 의견 수렴",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3992",
+          "date": "2025-08-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3990",
+          "title": "건설공사 안전점검 수행기관 지정 사업수행능력 세부평가기준(안) 의견수렴",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3990",
+          "date": "2025-08-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3864",
+          "title": "대대일반산업단지 조성공사 감독권한대행 등 건설사업관리용역 사업수행능력 세부평가기준(확정안) 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3864",
+          "date": "2025-05-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3857",
+          "title": "대대일반산업단지 조성공사 감독권한대행 등 건설사업관리용역 사업수행능력 세부평가기준(안) 의견 수렴",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3857",
+          "date": "2025-04-17",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3790",
+          "title": "미포지구 조성사업 사후환경영향조사(공사시, 3년) 사업수행능력 세부평가기준(확정안) 공고",
+          "link": "https://www.umca.co.kr/umca/bbs/view.do?mId=001001001000000000&bbsId=BBS_0000000000000001&dataId=3790",
+          "date": "2025-03-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
@@ -1183,8 +2059,8 @@
       "home": "https://www.ex.co.kr",
       "note": "전자조달 > 고객광장 > 자료실 > 용역의 PQ·평가기준 64개 분류를 자동 수집(분류별 최신 3개 파일, 수정일 기준). 고속국도 설계·조경설계·교통영향평가·환경영향평가 등 포함. 단지·도시계획 전용 분류는 확인되지 않음(목록 전체 확인 기준)",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
       "items": [
         {
@@ -2457,14 +3333,519 @@
     {
       "id": "org-kwater",
       "name": "한국수자원공사",
-      "url": "https://www.kwater.or.kr",
+      "url": "https://ebid.kwater.or.kr/",
       "home": "https://www.kwater.or.kr",
-      "note": "홈페이지 검색으로 상시 설계 PQ 기준 게시를 확인 못 함(없다고 단정하지 않음)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "전자조달시스템 > 고객광장 > 자료실(용역)·공지사항 (제목 '사업수행능력' 검색, 자바스크립트 화면의 JSON 목록을 직접 읽음). 「기술용역 사업수행능력평가 공통기준」이 2026-01-07 개정본까지 게시됨. 수자원 분야 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://ebid.kwater.or.kr/#16087",
+          "title": "[공지사항] [호남권 수자원 확보사업 전략환경영향평가 용역] 사업수행능력평가 세부기준(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2026-12-07",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#15945",
+          "title": "[공지사항] 광역 및 공업용수도 수도건설사업 기술용역 유사용역 인정범위 변경 안내",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2026-10-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#15790",
+          "title": "[공지사항] [대청수력 발전설비 현대화사업 환경영향평가(자연생태조사) 용역] 사업수행능력평가 세부기준(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2026-08-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#15645",
+          "title": "[공지사항] [대청수력 발전설비 현대화사업 환경영향평가 용역] 사업수행능력평가 세부기준(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2026-07-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#15243",
+          "title": "[공지사항] [수도권(III) 광역상수도 노후관 개량사업 소규모 환경영향평가 용역] 사업수행능력평가 세부평가기준(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2026-04-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#15029",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(`26.1.7.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2026-01-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#14737",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(`25.9.15.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2025-09-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#14218",
+          "title": "[공지사항] 「용인 반도체 산업단지 통합용수공급사업(1단계) 소규모 환경영향평가 용역」 사업수행능력평가 세부평가기준(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2025-04-15",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#13651",
+          "title": "[용역] 기술용역사업수행능력평가공통기준('24.9.11.개정, 9.20.시행)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2024-09-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#12967",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2024. 02. 26. 개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2024-02-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#11848",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2023.3.2개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2023-03-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#11773",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2023.2.6개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2023-02-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#11593",
+          "title": "[공지사항] 기술용역 사업수행능력평가공통기준 개정(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2022-11-17",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#11178",
+          "title": "[공지사항] 충주댐 3차 수상태양광사업 소규모 환경영향평가 용역 사업수행능력평가 세부심사기준(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2022-07-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#10968",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2022.5.23개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2022-05-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#10485",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2021.12.22개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2022-01-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#10493",
+          "title": "[공지사항] 사업수행능력 평가 지연 알림(부산 에코델타시티 친수구역 조성사업 사후환경영향조사(‘22~’24) 용역)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2022-01-05",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#10427",
+          "title": "[공지사항] 기술용역 사업수행능력평가공통기준 개정(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2021-12-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#10178",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2021.9.30개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2021-10-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#9972",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2021.8.9개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2021-08-10",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#9906",
+          "title": "[용역] 기술용역 사업수행능력평가 공통기준(2021.07.19개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2021-07-19",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#9847",
+          "title": "[공지사항] 서낙동강 수질개선 방안 수립 용역 유사용역 인정 범위 및 가중치 안내",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2021-07-06",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#9239",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2020.12.30.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2021-01-04",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#9220",
+          "title": "[공지사항] 기술용역 사업수행능력평가공통기준 개정(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2020-12-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#8932",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2020.09.15.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2020-09-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#8679",
+          "title": "[공지사항] 부산EDC 사업계획 관리용역 사업수행능력평가(PQ) 가점항목 공지",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2020-07-28",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#8300",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2020.04.01.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2020-04-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#8278",
+          "title": "[공지사항] 기술용역 사업수행능력평가공통기준 개정(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2020-03-25",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#8121",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2020.01.14.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2020-01-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7890",
+          "title": "[공지사항] 기술용역 사업수행능력평가공통기준 개정(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2019-09-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7675",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2019.06.13.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2019-06-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7615",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2019.05.28.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2019-05-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7472",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2019.04.15.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2019-04-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7436",
+          "title": "[공지사항] 기술용역 사업수행능력평가공통기준 개정(안) 공개 및 의견수렴",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2019-04-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7262",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2019.01.08.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2019-01-23",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#7120",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2018.09.05.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2018-10-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6386",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2018.3.28.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2018-04-23",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6140",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2017.12.13.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2017-12-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#5302",
+          "title": "[공지사항] (18~19)시화지구 개발사업 사후환경영향조사 용역 사업수행능력평가기준 공개",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2017-11-21",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6139",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2017.07.20.개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2017-07-20",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6138",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2016.7.1개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2016-07-01",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#3046",
+          "title": "[공지사항] 전국토 물공급 안정화사업 기본조사 용역(2016-0021) 사업수행능력평가기준 관련 공지",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2016-01-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6137",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2014.11.17개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2014-11-14",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#2523",
+          "title": "[공지사항] 용역 사업수행능력 평가기준 개정(안) 신구 대비표 입니다.",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2014-09-26",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#2521",
+          "title": "[공지사항] 용역 사업수행능력 평가기준 개정(안) 의견조회",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2014-09-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6136",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2014.07.01개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2014-06-30",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6135",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2013.08.01개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-07-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6134",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2013.04.10개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6133",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2013.01.02개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6132",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2012.07.10개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6131",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2011.06.14개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6130",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2010.10.22개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6129",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2010.06.09개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6128",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2009.03.10개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6127",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2008.12.10개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6126",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2008.04.22개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6125",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2007.07.03개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6124",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2007.02.01개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6123",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2006.12.04개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#6122",
+          "title": "[용역] 기술용역사업수행능력평가공통기준(2006.02.01개정)",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2013-04-22",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#785",
+          "title": "[공지사항] 2006 용담댐 부유쓰레기 수거용역 유사용역 인정범위 공지",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2006-04-24",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#752",
+          "title": "[공지사항] 기술용역사업수행능력평가 공통기준 개정.시행",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2006-02-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.kwater.or.kr/#261",
+          "title": "[공지사항] \"기술용역 사업수행능력평가(PQ) 공통기준\" 제정 시행",
+          "link": "https://ebid.kwater.or.kr/",
+          "date": "2003-01-02",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
@@ -2474,8 +3855,8 @@
       "home": "https://www.kr.or.kr",
       "note": "KR전자조달 자료실 — 설계등 건설엔지니어링 PQ(노반·궤도·교통·기계설비 등 철도 전용) 2025-11-04 시행분까지 확인. 단지·도시계획 해당 기준은 없음",
       "status": "ok",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": "2026-12-22T10:58+09:00",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
       "items": [
         {
@@ -2606,12 +3987,181 @@
       "name": "한국철도공사",
       "url": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
       "home": "https://www.korail.com",
-      "note": "전자조달 규정서식(용역·심사기준)에 평가기준 다수 게시. 서버가 자동 수집을 막아 링크만 제공. 철도 전용 여부는 직접 열람 확인 못 함",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "전자조달시스템 > 고객지원센터 > 규정서식 > 용역 > 심사기준 (자바스크립트 표의 목록을 직접 읽음). 토목분야 설계 등 용역사업자 사업수행능력 세부평가기준(2025.05.01), 차량기지 건설엔지니어링사업자(2026.02.27), 궤도설계(2026.06.16) 등 게시. 철도 중심이며 단지·도시계획 전용 기준은 확인하지 못함",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-18",
+          "title": "[용역] 사업수행능력평가기준(궤도설계)(2026.06.16)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2026-06-16",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-64",
+          "title": "[용역] 사업수행능력평가기준(용산역세권 개발사업 영향평가분야 용역)(2021.05.25)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2026-05-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-17",
+          "title": "[용역] 사업수행능력평가기준(궤도 건설사업관리)(2026.03.17)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2026-03-18",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-35",
+          "title": "[용역] 사업수행능력평가기준(차량기지건설엔지니어링사업자)(2026.02.27)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2026-03-03",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-50",
+          "title": "[용역] 사업수행능력평가기준(안전점검 및 정밀안전진단, 성능평가 용역사업자)(2026.02.11)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2026-02-11",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-43",
+          "title": "[용역] 사업수행능력평가기준(토목분야 설계 등 용역사업자)(2025.05.01)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2025-04-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-42",
+          "title": "[용역] 사업수행능력평가기준(토목분야 건설사업관리)(2025.05.01)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2025-04-29",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-63",
+          "title": "[용역] 사업수행능력평가기준(철도차량 제작감독용역)(제2024-30호)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2025-01-13",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-58",
+          "title": "[용역] 사업수행능력평가기준(건축분야 정밀진단 및 성능평가용역)(2024.09.26)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2024-09-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-30",
+          "title": "[용역] 사업수행능력평가기준(건축공사 등 건설사업관리용역사업자)(2024.09.26)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2024-09-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-15",
+          "title": "[용역] 사업수행능력평가기준(건축설계 등 용역사업자)(2024.09.26)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2024-09-27",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-57",
+          "title": "[용역] 사업수행능력평가기준(궤도시설 정밀진단 및 성능평가용역)(2023.11.08)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2023-11-08",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-56",
+          "title": "[용역] 사업수행능력평가기준(전기분야 정밀진단 및 성능평가용역)(2022.07.11)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-45",
+          "title": "[용역] 사업수행능력평가기준(서울차량사업소 토양오염물질 위해성평가)(2021.06.17)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-44",
+          "title": "[용역] 사업수행능력평가기준(철도차량 정밀안전진단)(2021.04.20)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-41",
+          "title": "[용역] 사업수행능력평가기준(건설폐기물처리용역)(2019.10.08)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-40",
+          "title": "[용역] 사업수행능력평가기준(건축사법에 따른 설계자 선정)(2021.01.22)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-36",
+          "title": "[용역] 사업수행능력평가기준(전기분야 주요설비부품별 교체주기산정)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-32",
+          "title": "[용역] 사업수행능력평가기준(용산역세권개발부지불소기원증명)(2020.02.10)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-23",
+          "title": "[용역] 사업수행능력평가기준(철도전기분야)(2020.10.28)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2022-08-12",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        },
+        {
+          "id": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50#B03-A05-27",
+          "title": "[용역] 사업수행능력평가기준(측량용역)",
+          "link": "https://ebid.korail.com/board/ruleList.do?searchZzclass=B03&searchZzcode=A05&size=50",
+          "date": "2019-05-15",
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
@@ -2619,23 +4169,32 @@
       "name": "한국농어촌공사",
       "url": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
       "home": "https://www.ekr.or.kr",
-      "note": "용역별 PQ 세부평가기준 공고만 확인(예: 저수지 비상대처계획 수립용역 2025-03-18). 상시 설계 PQ 기준 게시는 확인 못 함(없다고 단정하지 않음)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "입찰정보 > 입찰·계약정보 > 입찰자료: 자체 PQ 규정을 두지 않고 조달청 건설엔지니어링사업자 사업수행능력 세부평가기준, 환경영향평가업자 사업수행능력 세부평가기준 등 외부 기준 링크를 게시(확인). 페이지 변경(게시 기준 추가·교체)을 감지함",
+      "status": "ok",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
-      "items": [],
+      "items": [
+        {
+          "id": "hash:7e6a6b37e2e13633",
+          "title": "페이지 내용 변경 감지",
+          "link": "https://www.ekr.or.kr/index.krc?contentUid=402880317cc0644a017cc0c2f7be00f8",
+          "date": null,
+          "first_seen": "2026-12-22",
+          "baseline": true
+        }
+      ],
       "group": "공사·공기업"
     },
     {
       "id": "org-keco",
       "name": "한국환경공단",
-      "url": "https://www.keco.or.kr",
+      "url": "https://www.keco.or.kr/web/lay1/bbs/S1T10C108/A/18/list.do",
       "home": "https://www.keco.or.kr",
-      "note": "홈페이지 검색으로 상시 설계 PQ 기준 게시를 확인 못 함(없다고 단정하지 않음)",
-      "status": "pending",
-      "checked_at": "2026-12-22T10:58+09:00",
-      "last_success": null,
+      "note": "열린공간 > 공지사항, 공고 및 자료실 (제목 검색). 두 게시판에서 '사업수행능력'·'평가기준'·'세부평가' 제목 검색 결과 0건(2026-12-22 확인). 새 게시물이 올라오면 감지하도록 연결해 둠",
+      "status": "empty",
+      "checked_at": "2026-12-22T11:24+09:00",
+      "last_success": "2026-12-22T11:24+09:00",
       "errors": [],
       "items": [],
       "group": "공사·공기업"
