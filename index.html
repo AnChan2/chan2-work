@@ -47,8 +47,8 @@
   }
   details.site > summary {
     list-style: none; cursor: pointer;
-    display: grid; grid-template-columns: 9.5em 1fr auto; gap: 4px 14px;
-    align-items: baseline; padding: 12px 14px;
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 14px;
+    align-items: baseline; padding: 9px 14px;
   }
   details.site > summary::-webkit-details-marker { display: none; }
   details.site > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
@@ -81,7 +81,6 @@
   .empty-msg, .load-err { color: var(--muted); padding: 24px 0; }
   @media (max-width: 600px) {
     details.site > summary { grid-template-columns: 1fr auto; }
-    .latest { grid-column: 1 / -1; grid-row: 2; }
   }
   nav.tabs { display:flex; gap:6px; margin:0 0 18px; border-bottom:1px solid var(--line); }
   nav.tabs a { padding:8px 14px; color:var(--muted); text-decoration:none; border-bottom:2px solid transparent; margin-bottom:-1px; }
@@ -97,6 +96,7 @@
   <div class="bar">
     <span class="summary" id="summary"></span>
     <span class="spacer"></span>
+    <button id="toggleAll" type="button" style="font:inherit;padding:3px 10px;border:1px solid var(--line);background:var(--panel);border-radius:6px;cursor:pointer">전체 펼치기</button>
     <label><input type="checkbox" id="onlyNew"> 새 항목이 있는 곳만 보기</label>
     <label><input type="checkbox" id="hidePending"> 수집 준비 중인 곳 숨기기</label>
   </div>
@@ -158,13 +158,13 @@ function render() {
     const errs = s.errors.length
       ? `<div class="errs">${s.errors.map(esc).join("<br>")}</div>` : "";
     return `
-      <details class="site"${s.newItems.length ? " open" : ""}>
+      <details class="site">
         <summary>
           <span class="name">${esc(s.name)}</span>
-          <span class="latest${s.newItems.length ? " has-new" : ""}">${latest}</span>
           <span>${newChip}<span class="chip ${esc(s.status)}">${STATUS[s.status] || esc(s.status)}</span></span>
         </summary>
         <div class="detail">
+          <p class="meta latest-line">최신: ${latest}</p>
           <p class="meta">확인 ${esc(fmt(s.checked_at))} · <a href="${esc(s.url)}" target="_blank" rel="noopener">원본 페이지</a> · 항목 ${s.items.length}개</p>
           ${rows ? `<ul class="items">${rows}</ul>` : ""}
           ${errs}
@@ -192,6 +192,12 @@ fetch("data.json", { cache: "no-store" })
     $("#list").innerHTML = `<p class="load-err">아직 수집된 자료(data.json)가 없습니다. GitHub의 Actions 탭에서 "자료 수집"을 한 번 실행하면 생깁니다.</p>`;
   });
 
+$("#toggleAll").addEventListener("click", () => {
+  const ds = [...document.querySelectorAll("details.site")];
+  const open = ds.some(d => !d.open);
+  ds.forEach(d => d.open = open);
+  $("#toggleAll").textContent = open ? "전체 접기" : "전체 펼치기";
+});
 $("#onlyNew").addEventListener("change", () => DATA && render());
 $("#hidePending").addEventListener("change", () => DATA && render());
 </script>
