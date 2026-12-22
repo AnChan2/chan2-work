@@ -1,205 +1,213 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" style="color-scheme:dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>사업수행능력 세부평가기준 모니터</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-  :root {
-    --ink: #17222b;
-    --muted: #5d6b77;
-    --line: #d5dde3;
-    --bg: #f6f8fa;
-    --panel: #ffffff;
-    --accent: #0b5c8f;
-    --new: #c2410c;
-    --new-bg: #fff1e6;
-    --ok: #1f7a4d;
-    --warn: #9a6700;
-    --err: #b42318;
-    --idle: #6b7782;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
-    line-height: 1.55;
-  }
-  main { max-width: 1280px; margin: 0; padding: 32px 28px 64px; }
-  h1 { font-size: 1.5rem; margin: 0 0 4px; letter-spacing: -0.01em; }
-  .sub { color: var(--muted); margin: 0 0 20px; font-size: .95rem; }
-  .bar {
-    display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
-    padding: 12px 0; margin-bottom: 8px; border-bottom: 1px solid var(--line);
-    font-size: .92rem;
-  }
-  .bar label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
-  .bar .spacer { flex: 1; }
-  .summary b { font-variant-numeric: tabular-nums; }
-  details.site {
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 6px;
-    margin-top: 8px;
-  }
-  details.site > summary {
-    list-style: none; cursor: pointer;
-    display: grid; grid-template-columns: 1fr auto; gap: 4px 14px;
-    align-items: baseline; padding: 9px 14px;
-  }
-  details.site > summary::-webkit-details-marker { display: none; }
-  details.site > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-  .name { font-weight: 650; }
-  .latest { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
-  .latest.has-new { color: var(--ink); }
-  .chip {
-    font-size: .78rem; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor;
-    white-space: nowrap;
-  }
-  .chip.ok { color: var(--ok); }
-  .chip.partial, .chip.empty, .chip.stale { color: var(--warn); }
-  .chip.error { color: var(--err); }
-  .chip.pending { color: var(--idle); }
-  .chip.new { color: var(--new); background: var(--new-bg); border-color: var(--new); font-weight: 650; }
-  .detail { padding: 0 14px 14px; border-top: 1px solid var(--line); }
-  .detail .meta { color: var(--muted); font-size: .85rem; margin: 10px 0; }
-  .detail .meta a { color: var(--accent); }
-  ul.items { list-style: none; margin: 0; padding: 0; }
-  ul.items li {
-    display: grid; grid-template-columns: 6.5em 1fr; gap: 10px;
-    padding: 8px 0; border-bottom: 1px solid var(--line);
-  }
-  ul.items li:last-child { border-bottom: 0; }
-  ul.items time { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
-  ul.items a { color: var(--ink); text-decoration: none; }
-  ul.items a:hover { color: var(--accent); text-decoration: underline; }
-  h2.group { font-size: 1.05rem; margin: 26px 0 4px; } h2.group small { color: var(--muted); font-weight: 400; font-size: .85rem; }
-  .errs { margin: 10px 0 0; padding: 8px 10px; background: #fef3f2; color: var(--err); font-size: .8rem; border-radius: 4px; word-break: break-all; }
-  .empty-msg, .load-err { color: var(--muted); padding: 24px 0; }
-  @media (max-width: 600px) {
-    details.site > summary { grid-template-columns: 1fr auto; }
-  }
-  nav.tabs { display:flex; gap:6px; margin:0 0 18px; border-bottom:1px solid var(--line); }
-  nav.tabs a { padding:8px 14px; color:var(--muted); text-decoration:none; border-bottom:2px solid transparent; margin-bottom:-1px; }
-  nav.tabs a.on { color:var(--accent); border-bottom-color:var(--accent); font-weight:650; }
+:root{color-scheme:dark;--blue:#ff8a1f;--blue-bg:rgba(255,138,31,.14);--ink:#f4f4f5;--ink2:#c7c7cc;--gray:#8e8e93;--line:#2c2c30;--bg:#0b0b0c;--card:#161618;--fill:#232326;--red:#f4f4f5;--amber:#d1d1d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.col{max-width:720px;margin:0 auto}
+.blk{background:var(--card);padding:28px 24px}
+.gap{height:12px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--blue);color:#1a1000;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* 상단 */
+.bar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+.bar .col{display:flex;align-items:center;gap:20px;padding:0 24px;height:56px;background:var(--card)}
+.bar b{font-size:1.05rem;letter-spacing:-.02em}
+.bar nav{display:flex;gap:4px;margin-left:auto}
+.bar nav a{display:flex;align-items:center;height:56px;padding:0 10px;text-decoration:none;color:var(--gray);font-weight:600;font-size:.95rem;border-bottom:2px solid transparent;white-space:nowrap}
+.bar nav a[aria-current=page]{color:var(--ink);border-color:var(--blue)}
+.bar nav a:hover{color:var(--ink)}
+
+/* 첫 영역 */
+.top .when{color:var(--gray);font-size:.9rem;margin:0 0 10px}
+.top h1{margin:0;font-size:2rem;line-height:1.35;letter-spacing:-.04em;font-weight:800}
+.top h1 em{font-style:normal;color:var(--blue)}
+.top .desc{margin:10px 0 0;color:var(--ink2)}
+.warn{display:flex;gap:10px;align-items:center;margin-top:22px;padding:14px 16px;border-radius:12px;background:var(--fill);color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:600;border-left:3px solid var(--blue)}
+.warn span+span{color:var(--blue)}
+.warn span{flex:1}
+.sample{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--fill);color:var(--ink2);font-size:.9rem}
+
+/* 섹션 제목 */
+h2{margin:0 0 6px;font-size:1.3rem;letter-spacing:-.03em;font-weight:800}
+.sub{margin:0 0 8px;color:var(--gray);font-size:.92rem}
+
+/* 목록 행 */
+.rows{list-style:none;margin:8px 0 0;padding:0}
+.row a{display:block;padding:16px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+.row:last-child a{border-bottom:0}
+.row a:hover .t{text-decoration:underline}
+.row .o{font-size:.84rem;color:var(--blue);font-weight:700;margin-bottom:2px}
+.row .t{font-size:1.04rem;font-weight:650;line-height:1.5;letter-spacing:-.01em}
+.row .d{font-size:.84rem;color:var(--gray);margin-top:3px;font-variant-numeric:tabular-nums}
+.empty{padding:20px 0;color:var(--gray)}
+.textbtn{margin-top:6px;min-height:44px;border:0;background:none;color:var(--gray);font-weight:600;cursor:pointer;padding:0}
+.textbtn:hover{color:var(--ink)}
+.morebtn{display:block;width:100%;margin-top:12px;min-height:48px;border:0;border-radius:12px;background:var(--fill);font-weight:700;cursor:pointer;color:var(--ink2)}
+.morebtn:hover{background:#2e2e32}
+
+/* 필터 */
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:14px -24px 0;padding:0 24px 2px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--fill);color:var(--ink2);font-weight:650;cursor:pointer;font-size:.93rem}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#111}
+.find{display:flex;gap:8px;margin-top:12px}
+.find input[type=search]{flex:1;min-width:0;min-height:48px;border:0;border-radius:12px;background:var(--fill);padding:0 16px}
+.find input::placeholder{color:#8e8e93}
+.tg{flex:none;min-height:48px;padding:0 14px;border-radius:12px;border:0;background:var(--fill);color:var(--ink2);font-weight:650;cursor:pointer;font-size:.9rem}
+.tg[aria-pressed=true]{background:var(--blue-bg);color:var(--blue)}
+
+/* 기관 아코디언 */
+.grp{margin-top:26px}
+.grp h3{margin:0;font-size:.9rem;color:var(--gray);font-weight:700}
+details.org{border-bottom:1px solid var(--line)}
+details.org summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:60px;cursor:pointer;padding:8px 0}
+details.org summary::-webkit-details-marker{display:none}
+.org .nm{flex:1;font-weight:700;font-size:1.04rem;letter-spacing:-.01em}
+.org .nb{color:var(--blue);font-weight:800;font-size:.9rem}
+.org .st{font-size:.86rem;color:var(--gray)}
+.org .st.bad,.org .st.mid{color:var(--ink);font-weight:700}
+.chev{width:20px;height:20px;color:#6b6b72;transition:transform .15s;flex:none}
+details[open] .chev{transform:rotate(180deg)}
+.org .in{padding:0 0 14px}
+.org .why{margin:0 0 8px;padding:12px 14px;background:var(--fill);border-radius:10px;font-size:.9rem;color:var(--ink2)}
+.org ul{list-style:none;margin:0;padding:0}
+.org li{padding:11px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:5.8em 1fr;gap:10px;font-size:.95rem}
+.org li:first-child{border-top:0}
+.org li time{color:var(--gray);font-size:.86rem;font-variant-numeric:tabular-nums;padding-top:2px}
+.org li a{text-decoration:none;line-height:1.5}
+.org li a:hover{text-decoration:underline}
+.org li .n{color:var(--blue);font-weight:800;margin-right:6px;font-size:.84rem}
+.org .ft{display:flex;gap:16px;align-items:center;margin-top:6px;font-size:.84rem;color:var(--gray)}
+.org .ft a{color:var(--blue);font-weight:650;text-decoration:none}
+.org .ft a:hover{text-decoration:underline}
+.xs{display:none}.xo .xs{display:grid}
+
+.foot{padding:28px 24px 48px;color:#76767c;font-size:.84rem;line-height:1.7}
+@media(max-width:520px){.top h1{font-size:1.7rem}.blk{padding:24px 20px}.tabs{margin:14px -20px 0;padding:0 20px 2px}.bar .col{padding:0 20px}.org li{grid-template-columns:1fr;gap:2px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-  <nav class="tabs"><a href="index.html" class="on">자료 모니터</a><a href="compare.html">PQ 기준 비교표</a></nav>
-  <h1>사업수행능력 세부평가기준 모니터</h1>
-  <p class="sub">광역지자체가 올리는 건설엔지니어링사업자 사업수행능력 세부평가기준 관련 게시물을 매일 확인합니다.</p>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="bar"><div class="col"><b>PQ 모니터</b><nav aria-label="주요 메뉴"><a href="index.html" aria-current="page">자료 모니터</a><a href="compare.html">PQ 기준 비교표</a></nav></div></header>
 
-  <div class="bar">
-    <span class="summary" id="summary"></span>
-    <span class="spacer"></span>
-    <button id="toggleAll" type="button" style="font:inherit;padding:3px 10px;border:1px solid var(--line);background:var(--panel);border-radius:6px;cursor:pointer">전체 펼치기</button>
-    <label><input type="checkbox" id="onlyNew"> 새 항목이 있는 곳만 보기</label>
-    <label><input type="checkbox" id="hidePending"> 수집 준비 중인 곳 숨기기</label>
-  </div>
-
-  <div id="list"><p class="load-err">불러오는 중…</p></div>
+<main id="main" class="col">
+  <section class="blk top" id="top"></section>
+  <div class="gap"></div>
+  <section class="blk" id="fresh" aria-labelledby="h1x"><h2 id="h1x">새로 올라온 공고</h2><p class="sub">최근 14일 안에 처음 확인된 공고예요</p><ul class="rows" id="freshList"></ul><div id="freshMore"></div></section>
+  <div class="gap"></div>
+  <section class="blk" id="orgs" aria-labelledby="h2x">
+    <h2 id="h2x">기관별로 보기</h2>
+    <div class="tabs" id="tabs" role="group" aria-label="기관 구분"></div>
+    <div class="find"><input type="search" id="q" placeholder="기관이나 공고 제목 검색" aria-label="기관이나 공고 제목 검색" autocomplete="off"><button class="tg" id="tgNew" type="button" aria-pressed="false">새 공고만</button><button class="tg" id="tgBad" type="button" aria-pressed="false">확인 필요만</button></div>
+    <div id="list" aria-live="polite"></div>
+  </section>
 </main>
+<div class="col foot">공고 목록은 각 기관 홈페이지에서 2시간마다 자동으로 모은 것이에요. 정확한 내용은 꼭 원문 공고에서 확인해 주세요.</div>
 
 <script>
-const NEW_DAYS = 14;
-const STATUS = {
-  ok: "정상", partial: "일부 실패", empty: "항목 없음",
-  error: "수집 실패", stale: "접속 실패(이전 결과)", pending: "수집 준비 중"
-};
+const GROUPS=["국토교통부","광역지자체","공사·공기업"];
+const STATUS={ok:["정상",""],partial:["일부만 확인",'mid'],empty:["공고 없음",""],error:["확인 못 했어요",'bad'],stale:["접속이 안 돼요",'mid'],pending:["준비 중",""]};
+const BAD=new Set(["error","stale","partial"]);
+const CH='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
+const state={data:null,group:"전체",q:"",onlyNew:false,onlyBad:false,open:new Set(),all:new Set(),freshAll:false,sample:false,now:Date.now()};
+const isNew=(i)=>!i.baseline&&i.first_seen&&(state.now-Date.parse(i.first_seen+"T00:00:00+09:00"))/864e5<=14&&!(i.date&&(Date.parse(i.first_seen)-Date.parse(i.date))/864e5>45);
+const fd=d=>d?d.replace(/-/g,"."):"날짜 없음";
+function fmtT(s){const m=/(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(s||"");return m?`${+m[2]}월 ${+m[3]}일 ${m[4]}:${m[5]}`:"-"}
+async function load(){try{const r=await fetch("data.json",{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();if(!d||!d.sites)throw 0;return d}catch(e){state.sample=true;return sampleData()}}
+const sites=()=>state.data.sites.map(s=>({...s,items:s.items||[],nw:(s.items||[]).filter(isNew)}));
 
-const $ = (s) => document.querySelector(s);
-const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt = (iso) => iso ? iso.replace("T", " ").slice(0, 16) : "-";
-
-function isNew(item) {
-  if (item.baseline || !item.first_seen) return false;
-  const days = (Date.now() - new Date(item.first_seen + "T00:00:00+09:00")) / 864e5;
-  return days <= NEW_DAYS;
+function renderTop(S){
+  const upd=state.data.updated_at||"",age=(state.now-Date.parse(upd))/36e5;
+  const nn=S.reduce((a,s)=>a+s.nw.length,0),bad=S.filter(s=>BAD.has(s.status)).length;
+  document.getElementById("top").innerHTML=
+   `<p class="when">${esc(fmtT(upd))}에 확인했어요</p>
+    <h1>${nn?`새 공고가 <em>${nn}건</em><br>올라왔어요`:`새로 올라온 공고가<br>아직 없어요`}</h1>
+    <p class="desc">${S.length}개 기관의 사업수행능력 세부평가기준 공고를 살펴보고 있어요.</p>
+    ${age>5&&!state.sample?`<div class="warn"><span>마지막 자동 확인이 ${Math.floor(age)}시간 전이에요. 수집이 멈췄는지 확인해 주세요.</span></div>`:""}
+    ${bad?`<a class="warn" href="#orgs" data-bad="1"><span>${bad}곳은 이번에 제대로 확인하지 못했어요</span><span style="flex:none">보기</span></a>`:""}
+    ${state.sample?`<div class="sample">지금은 미리보기용 샘플 자료예요. 실제 사이트에서는 최신 수집 결과가 보여요.</div>`:""}`;
 }
-
-let DATA = null;
-
-function render() {
-  const onlyNew = $("#onlyNew").checked;
-  const hidePending = $("#hidePending").checked;
-  let sites = DATA.sites.map(s => ({ ...s, newItems: s.items.filter(isNew) }));
-
-  const totalNew = sites.reduce((n, s) => n + s.newItems.length, 0);
-  const active = sites.filter(s => s.status !== "pending").length;
-  $("#summary").innerHTML =
-    `마지막 확인 <b>${esc(fmt(DATA.updated_at))}</b> · 수집 중 <b>${active}</b>/${sites.length}곳 · 최근 ${NEW_DAYS}일 새 항목 <b>${totalNew}</b>건`;
-
-  if (onlyNew) sites = sites.filter(s => s.newItems.length);
-  if (hidePending) sites = sites.filter(s => s.status !== "pending");
-  // 새 항목이 있는 곳을 위로, 그다음 원래 순서
-  sites = sites.map((s, i) => ({ s, i })).sort((a, b) =>
-    (b.s.newItems.length > 0) - (a.s.newItems.length > 0) || a.i - b.i).map(x => x.s);
-
-  if (!sites.length) {
-    $("#list").innerHTML = `<p class="empty-msg">조건에 맞는 곳이 없습니다. 필터를 해제해 보세요.</p>`;
-    return;
-  }
-
-  const card = (s) => {
-    const top = s.items[0];
-    const latest = top
-      ? `${esc(top.title)}${top.date ? " (" + esc(top.date) + ")" : ""}`
-      : (s.status === "pending" ? esc(s.note || "게시판 주소를 추가하면 수집을 시작합니다") : "수집된 항목이 없습니다");
-    const newChip = s.newItems.length ? `<span class="chip new">새 ${s.newItems.length}</span> ` : "";
-    const rows = s.items.map(i => `
-      <li>
-        <time>${esc(i.date || i.first_seen || "")}</time>
-        <span>${isNew(i) ? '<span class="chip new">새</span> ' : ""}<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></span>
-      </li>`).join("");
-    const errs = s.errors.length
-      ? `<div class="errs">${s.errors.map(esc).join("<br>")}</div>` : "";
-    return `
-      <details class="site">
-        <summary>
-          <span class="name">${esc(s.name)}</span>
-          <span>${newChip}<span class="chip ${esc(s.status)}">${STATUS[s.status] || esc(s.status)}</span></span>
-        </summary>
-        <div class="detail">
-          <p class="meta latest-line">최신: ${latest}</p>
-          <p class="meta">확인 ${esc(fmt(s.checked_at))} · <a href="${esc(s.url)}" target="_blank" rel="noopener">원본 페이지</a> · 항목 ${s.items.length}개</p>
-          ${rows ? `<ul class="items">${rows}</ul>` : ""}
-          ${errs}
-        </div>
-      </details>`;
-  };
-  const groups = [];
-  sites.forEach(s => {
-    const g = s.group || "광역지자체";
-    let e = groups.find(x => x.g === g);
-    if (!e) groups.push(e = { g, list: [] });
-    e.list.push(s);
-  });
-  const ORDER = ["국토교통부", "광역지자체", "공사·공기업"];  // 그룹 표시 순서 고정(국토부 맨 위)
-  groups.sort((x, y) => (ORDER.indexOf(x.g) + 1 || 99) - (ORDER.indexOf(y.g) + 1 || 99));
-  $("#list").innerHTML = groups.map(e =>
-    `<h2 class="group">${esc(e.g)} <small>${e.list.length}곳</small></h2>` + e.list.map(card).join("")).join("");
+function renderFresh(S){
+  const f=[];S.forEach(s=>s.nw.forEach(i=>f.push({o:s.name,...i})));
+  f.sort((a,b)=>(b.date||b.first_seen||"").localeCompare(a.date||a.first_seen||""));
+  const lim=state.freshAll?f.length:6,ul=document.getElementById("freshList");
+  ul.innerHTML=f.length?f.slice(0,lim).map(i=>`<li class="row"><a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer"><div class="o">${esc(i.o)}</div><div class="t">${esc(i.title)}</div><div class="d">${fd(i.date)}</div></a></li>`).join(""):`<li class="empty">최근 14일 안에 새로 올라온 공고가 없어요. 2시간 뒤에 다시 확인할게요.</li>`;
+  document.getElementById("freshMore").innerHTML=f.length>6&&!state.freshAll?`<button class="morebtn" type="button" id="fm">공고 ${f.length-6}건 더 보기</button>`:"";
 }
-
-fetch("data.json", { cache: "no-store" })
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { DATA = d; render(); })
-  .catch(() => {
-    $("#summary").textContent = "";
-    $("#list").innerHTML = `<p class="load-err">아직 수집된 자료(data.json)가 없습니다. GitHub의 Actions 탭에서 "자료 수집"을 한 번 실행하면 생깁니다.</p>`;
+function renderTabs(S){
+  const c=g=>S.filter(s=>g==="전체"||s.group===g).length;
+  document.getElementById("tabs").innerHTML=["전체",...GROUPS].map(g=>`<button type="button" data-g="${esc(g)}" aria-pressed="${state.group===g}">${esc(g)} ${c(g)}</button>`).join("");
+}
+function renderList(S){
+  const q=state.q.trim().toLowerCase();let out="";
+  GROUPS.forEach(g=>{
+    if(state.group!=="전체"&&state.group!==g)return;
+    const rows=S.filter(s=>s.group===g).filter(s=>{
+      if(state.onlyNew&&!s.nw.length)return false;if(state.onlyBad&&!BAD.has(s.status))return false;
+      if(q&&!(s.name.toLowerCase().includes(q)||s.items.some(i=>(i.title||"").toLowerCase().includes(q))))return false;return true}).map(s=>org(s,q));
+    if(rows.length)out+=`<div class="grp"><h3>${esc(g)} ${rows.length}곳</h3>${rows.join("")}</div>`;
   });
-
-$("#toggleAll").addEventListener("click", () => {
-  const ds = [...document.querySelectorAll("details.site")];
-  const open = ds.some(d => !d.open);
-  ds.forEach(d => d.open = open);
-  $("#toggleAll").textContent = open ? "전체 접기" : "전체 펼치기";
+  document.getElementById("list").innerHTML=out||`<p class="empty">조건에 맞는 기관이 없어요. 검색어나 필터를 바꿔 보세요.</p>`;
+}
+function org(s,q){
+  const [lab,cl]=STATUS[s.status]||[s.status,""];
+  const nameHit=s.name.toLowerCase().includes(q);
+  const items=q&&!nameHit?s.items.filter(i=>(i.title||"").toLowerCase().includes(q)):s.items;
+  const open=state.open.has(s.name)||(q&&items.length&&!nameHit),all=state.all.has(s.name);
+  const li=(i,x)=>`<li class="${x?"xs":""}"><time>${fd(i.date)}</time><a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">${isNew(i)?'<span class="n">새</span>':""}${esc(i.title)}</a></li>`;
+  const why=s.status==="error"?`<p class="why">이번 확인에서 자료를 가져오지 못했어요.${s.errors&&s.errors[0]?" ("+esc(String(s.errors[0]).slice(0,80))+")":""} 원본 페이지에서 직접 확인해 주세요.</p>`:s.status==="stale"?`<p class="why">기관 사이트에 접속하지 못해서 이전에 모은 공고를 보여 드려요.</p>`:s.status==="partial"?`<p class="why">일부 게시판만 확인했어요. 빠진 공고가 있을 수 있어요.</p>`:s.status==="pending"?`<p class="why">아직 자동 수집을 준비하고 있어요. 원본 페이지에서 직접 확인해 주세요.</p>`:"";
+  return `<details class="org ${all?"xo":""}" data-n="${esc(s.name)}" ${open?"open":""}><summary><span class="nm">${esc(s.name)}</span>${s.nw.length?`<span class="nb">새 ${s.nw.length}</span>`:""}<span class="st ${cl}">${s.items.length&&!cl?s.items.length+"건":esc(lab)}</span>${CH}</summary>
+   <div class="in">${why}${items.length?`<ul>${items.slice(0,5).map(i=>li(i,false)).join("")}${items.slice(5).map(i=>li(i,true)).join("")}</ul>`:""}
+   <div class="ft">${items.length>5?`<button type="button" class="textbtn" data-all="${esc(s.name)}">${all?"접기":`전체 ${items.length}건 보기`}</button>`:""}<span>${esc(fmtT(s.checked_at))} 확인</span>${s.url&&s.url!=="#"?`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">원본 페이지</a>`:""}</div></div></details>`;
+}
+function render(){const S=sites();renderTop(S);renderFresh(S);renderTabs(S);renderList(S)}
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-g]");if(g){state.group=g.dataset.g;const S=sites();renderTabs(S);renderList(S);return}
+  if(e.target.closest("#fm")){state.freshAll=true;renderFresh(sites());return}
+  const a=e.target.closest("[data-all]");if(a){const n=a.dataset.all;state.all.has(n)?state.all.delete(n):state.all.add(n);state.open.add(n);renderList(sites());return}
+  const b=e.target.closest("[data-bad]");if(b){state.onlyBad=true;document.getElementById("tgBad").setAttribute("aria-pressed","true");renderList(sites())}
 });
-$("#onlyNew").addEventListener("change", () => DATA && render());
-$("#hidePending").addEventListener("change", () => DATA && render());
+document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("org")){d.open?state.open.add(d.dataset.n):state.open.delete(d.dataset.n)}},true);
+document.getElementById("q").addEventListener("input",e=>{state.q=e.target.value;renderList(sites())});
+for(const [id,k] of [["tgNew","onlyNew"],["tgBad","onlyBad"]])document.getElementById(id).addEventListener("click",e=>{state[k]=!state[k];e.currentTarget.setAttribute("aria-pressed",state[k]);renderList(sites())});
+
+/* 미리보기용 샘플(data.json을 못 불러올 때만 사용) */
+function sampleData(){
+ const mk=(group,name,status,c,items,nw,extra={})=>({name,group,status,url:"#",checked_at:"2026-12-22T13:30+09:00",errors:[],items:items.map((x,k)=>({title:x[1],link:"#",date:x[0]||null,first_seen:(nw&&k<nw)?"2026-12-18":"2026-12-16",baseline:!(nw&&k<nw)})),...extra});
+ const G=GROUPS;
+ return {updated_at:"2026-12-22T13:31+09:00",sites:[
+ mk(G[0],"국토교통부","ok",10,[["2025-07-09","건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-387호)"],["2025-03-13","건설엔지니어링사업자 사업수행능력 세부평가기준 일부 개정안 (고시 제2025-120호)"]]),
+ mk(G[1],"서울특별시","ok",25,[["2025-12-04","건설엔지니어링사업자 사업수행능력 세부평가기준 개정(서공고 제2025-3404호)"],["2025-10-23","건설엔지니어링사업자 사업수행능력 세부평가기준 개정(서공고 제2025-2978호)"],["2025-07-17","건설엔지니어링사업자 사업수행능력 세부평가기준 개정(서공고 제2025-2170호)"],["2025-02-20","건설엔지니어링사업자 사업수행능력 세부평가기준 개정(서공고 제2025-530호)"]]),
+ mk(G[1],"경기도","ok",10,[["2026-09-23","도로터널관리분야 건설엔지니어링사업자 사업수행능력평가 세부평가기준 개정 공고(정정)"],["2026-05-04","도로터널관리분야 건설엔지니어링사업자 사업수행능력 세부평가기준 개정 공고"],["2025-07-04","경기도 건설엔지니어링사업자 사업수행능력 세부평가기준 일부개정 공고(제2025-5734호)"]],2),
+ mk(G[1],"경상북도","ok",21,[["2026-12-08","도로분야 환경영향평가 등 사업수행능력 세부평가기준 공고(정정)"],["2026-11-25","도로분야 환경영향평가 등 사업수행능력 세부평가기준 공고"],["2026-07-21","노물항 정비공사 사후환경영향조사용역(공사시) 외 1건 사업수행능력 세부평가기준 공고"],["2026-04-29","사업수행능력 세부평가기준 공고(울릉 천부지구 급경사지 붕괴위험지역 정비사업)"]],4),
+ mk(G[1],"충청북도","ok",2,[["2025-04-09","도시계획 및 도시개발분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준(변경) 공고"],["2025-04-09","도시공원분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준(변경) 공고"]]),
+ mk(G[1],"세종특별자치시","ok",22,[["2026-03-03","사업수행능력 세부평가기준 공고(세종 스마트 국가산업단지 기반시설 기본 및 실시설계)"],["","상・하수도분야 설계 등 건설엔지니어링사업자 사업수행능력 세부평가기준"]]),
+ mk(G[1],"부산광역시","stale",4,[["2024-06-20","건설엔지니어링 PQ 사업수행능력 세부평가기준 개정 알림"]]),
+ mk(G[1],"광주광역시","error",0,[]),
+ mk(G[2],"한국토지주택공사(LH)","ok",4,[["2026-09-30","[종합심사낙찰제] 건설엔지니어링 종합심사낙찰제 세부심사기준(설계)(제14차 개정)"],["2026-05-19","[사업수행능력평가 지침(설계)] 설계PQ 제23차 개정"]]),
+ mk(G[2],"울산도시공사","ok",16,[["2026-11-16","유홈 율동·상안 공공주택 전기공사 통합책임감리용역 사업수행능력평가 업무중복도 평가자료 공개 공고"],["2026-07-20","울산 자동차일반산업단지 조성공사 감독권한대행 등 건설사업관리용역 사업수행능력 세부평가기준(안) 의견 수렴"]],3),
+ mk(G[2],"대전도시공사","ok",30,[["2026-11-10","[택지개발] 서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 면접평가 계획 공지"],["2026-10-01","서남부지구 도시개발사업 단지조성공사 통합건설사업관리용역 집행계획 및 사업수행능력평가서 제출안내 공고"]]),
+ mk(G[2],"한국도로공사","ok",158,[["2026-12-14","[용역계약 종합심사낙찰제 세부심사기준] (설계) 용역계약종합심사낙찰제 세부심사기준(20261204)"],["2026-12-11","[고속도로 건설공사 품질시험용역] 사업수행능력(PQ) 평가기준.hwp"]]),
+ mk(G[2],"한국수자원공사","ok",63,[["2026-12-07","[호남권 수자원 확보사업 전략환경영향평가 용역] 사업수행능력평가 세부기준(안) 공개 및 의견수렴"],["2026-10-20","광역 및 공업용수도 수도건설사업 기술용역 유사용역 인정범위 변경 안내"]]),
+ mk(G[2],"서울주택도시공사(SH)","pending",0,[]),
+ mk(G[2],"인천도시공사(iH)","error",0,[])
+ ]};
+}
+
+(async()=>{state.data=await load();state.now=state.sample?Date.parse("2026-12-22T14:00:00+09:00"):Date.now();render()})();
 </script>
 </body>
 </html>

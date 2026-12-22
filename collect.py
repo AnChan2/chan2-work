@@ -27,6 +27,15 @@ TIMEOUT = 25
 MAX_ITEMS = 200
 
 
+def is_old_date(d, days=45):
+    """게시일이 오늘보다 days일 넘게 지난 공고는 '새 항목'이 아니라 기존 공고로 본다."""
+    try:
+        dt = datetime.strptime(str(d)[:10], "%Y-%m-%d").date()
+    except Exception:
+        return False
+    return (datetime.now(timezone(timedelta(hours=9))).date() - dt).days > days
+
+
 def today():
     return datetime.now(KST).strftime("%Y-%m-%d")
 
@@ -621,7 +630,7 @@ def run_site(site, prev):
                 "date": it.get("date"),
                 "first_seen": today(),
                 # 첫 수집분은 기준본이라 '새 항목'으로 표시하지 않는다.
-                "baseline": not had_prev,
+                "baseline": (not had_prev) or is_old_date(it.get("date")),
             }
 
     for sd in site.get("seed", []):
