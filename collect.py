@@ -9,12 +9,13 @@
 import hashlib
 import html as htmllib
 import json
+import os
 import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, unquote, urlencode, urljoin, urlsplit, urlunsplit
 
 import feedparser
 import requests
@@ -25,8 +26,17 @@ KST = timezone(timedelta(hours=9))
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; site-dashboard/1.0)"}
 TIMEOUT = 25
 MAX_ITEMS = 200
-# 사용자가 필요 없다고 한 분야(환경영향평가·감리·건설사업관리)는 제목에 포함되면 수집 결과에서 뺀다.
-EXCLUDE_TITLE = re.compile(r"환경\s*영향|감리|건설\s*사업\s*관리")
+# COLLECT_MODE: hosted = GitHub 서버(전부 시도하되, 막혀서 실패한 "runner":"local" 사이트는 내 PC가 모아 둔 결과를 덮어쓰지 않음),
+#               local  = 내 PC(source에 "runner":"local"이 붙은 접속 차단 사이트만 수집)
+MODE = os.environ.get("COLLECT_MODE", "").strip().lower()
+
+
+def src_wanted(src):
+    if MODE == "local":
+        return src.get("runner") == "local"
+    return True
+# 사용자가 필요 없다고 한 분야(환경영향평가·감리·건설사업관리·도로·상하수도·수자원·교통·조경)는 제목에 포함되면 수집 결과에서 뺀다.
+EXCLUDE_TITLE = re.compile(r"환경\s*영향|감리|건설\s*사업\s*관리|도로|상\W?하수도|하수|상수도|수자원|교통(?!부)|조경|하천|비행장|공원|안전\s*점검|안전\s*진단|성능\s*평가|항만|터널\s*운영\s*관리|급경사지|(?<!이)전기|정보\s*통신|궤도|철도|건축\s*설계|업무\s*여유도")
 
 
 def is_old_date(d, days=45):
@@ -390,11 +400,89 @@ def from_onclick_rows(src):
             dm = DATE_RX.search(tr.get_text(" ", strip=True))
             date = dm.group(0).replace(".", "-").replace("/", "-") if dm else ""
             iid = f"{src['link']}#{m.group(1)}"
+            link = src["link_tpl"].replace("{id}", m.group(1)) if src.get("link_tpl") else src["link"]
             if iid in seen:
                 continue
             seen.add(iid)
-            found.append({"id": iid, "title": title, "link": src["link"], "date": date})
+            found.append({"id": iid, "title": title, "link": link, "date": date})
     return found, errors
+
+
+G2B_BASE = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService"
+
+
+def from_g2b(src):
+    """조달청 나라장터 입찰공고정보서비스(공공데이터포털 API)에서 기관별 용역 입찰공고를 읽는다.
+    인증키는 환경변수 G2B_API_KEY(GitHub Secrets)로 받는다. 키가 없으면 건너뛰고 안내만 남긴다."""
+    key = os.environ.get("G2B_API_KEY", "").strip()
+    if not key:
+        return [], ["G2B_API_KEY가 없어 나라장터 조회를 건너뜀(저장소 Settings > Secrets에 등록 필요)"]
+    key = unquote(key)
+    op = src.get("operation", "getBidPblancListInfoServc")
+    url = f"{src.get('base', G2B_BASE)}/{op}"
+    days = int(src.get("days", 10))
+    now = datetime.now(KST)
+    bgn = (now - timedelta(days=days)).strftime("%Y%m%d0000")
+    end = now.strftime("%Y%m%d2359")
+    found, errors, seen = [], [], set()
+    for inst in src.get("institutions", []):
+        for page in range(1, int(src.get("pages", 5)) + 1):
+            params = {
+                "serviceKey": key, "pageNo": page, "numOfRows": 100, "type": "json",
+                "inqryDiv": "1", "inqryBgnDt": bgn, "inqryEndDt": end, "ntceInsttNm": inst,
+            }
+            try:
+                r = get_params(url, params)
+                body = r.json().get("response", {})
+            except Exception as ex:
+                errors.append(f"나라장터 {inst} -> {str(ex)[:120]}")
+                break
+            head = body.get("header", {})
+            if str(head.get("resultCode", "00")) not in ("00", "0"):
+                errors.append(f"나라장터 {inst} -> {head.get('resultCode')} {head.get('resultMsg')}")
+                break
+            b = body.get("body", {}) or {}
+            its = b.get("items") or []
+            if isinstance(its, dict):
+                its = its.get("item") or []
+            if isinstance(its, dict):
+                its = [its]
+            its = [x.get("item", x) if isinstance(x, dict) else x for x in its]
+            if page == 1 and its:
+                print(f"          (나라장터 응답 필드: {', '.join(list(its[0].keys())[:14])})")
+            for x in its:
+                title = (x.get("bidNtceNm") or "").strip()
+                no = x.get("bidNtceNo") or ""
+                if not title or not no or no in seen or not passes(title, src):
+                    continue
+                if inst not in (x.get("ntceInsttNm") or "") and inst not in (x.get("dminsttNm") or ""):
+                    continue
+                seen.add(no)
+                link = x.get("bidNtceDtlUrl") or x.get("bidNtceUrl") or "https://www.g2b.go.kr"
+                found.append({
+                    "id": f"g2b:{no}", "title": f"[나라장터] {title}", "link": link,
+                    "date": (x.get("bidNtceDt") or "")[:10] or None,
+                })
+            try:
+                total = int(b.get("totalCount") or 0)
+            except (TypeError, ValueError):
+                total = 0
+            if page * 100 >= total:
+                break
+    return found, errors
+
+
+def get_params(url, params):
+    last = None
+    for n in range(3):
+        try:
+            r = requests.get(url, params=params, headers=HEADERS, timeout=(8, TIMEOUT))
+            r.raise_for_status()
+            return r
+        except requests.RequestException as ex:
+            last = ex
+            time.sleep(2 * (n + 1))
+    raise last
 
 
 def dig(obj, path):
@@ -576,6 +664,8 @@ def run_site(site, prev):
 
     fetched, errors, ok_sources = [], [], 0
     for src in site.get("sources", []):
+        if not src_wanted(src):
+            continue
         try:
             kind = src["type"]
             if kind == "feed":
@@ -598,6 +688,8 @@ def run_site(site, prev):
                 its, errs = from_ebid_ex(src)
             elif kind == "attach_list":
                 its, errs = from_attach_list(src)
+            elif kind == "g2b":
+                its, errs = from_g2b(src)
             elif kind == "hash":
                 its, errs = from_hash(src)
             else:
@@ -741,7 +833,17 @@ def main():
 
     sites = []
     for site in config["sites"]:
-        result = run_site(site, prev_by_id.get(site["id"]))
+        prev = prev_by_id.get(site["id"])
+        if prev and site.get("sources") and not any(src_wanted(x) for x in site["sources"]):
+            sites.append(prev)  # 이번 실행에서 맡을 게시판이 없으면 이전 결과를 그대로 둔다
+            continue
+        result = run_site(site, prev)
+        if (MODE == "hosted" and prev and prev.get("status") == "ok"
+                and result["status"] in ("error", "stale")
+                and any(x.get("runner") == "local" for x in site.get("sources", []))):
+            print(f"          (GitHub 서버에서 막힘 → 내 PC가 모아 둔 이전 결과 유지)")
+            sites.append(prev)
+            continue
         result["group"] = site.get("group", "광역지자체")
         sites.append(result)
         print(f"[{result['status']:>7}] {result['name']} 항목 {len(result['items'])}개")
