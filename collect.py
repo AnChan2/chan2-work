@@ -67,7 +67,10 @@ def clean_link(link):
     return urlunsplit((p.scheme, p.netloc, p.path, urlencode(q), ""))
 
 
-def passes(title, src):
+HIDDEN = set()  # 이번 사이트에서 찾았지만 제외 기준 때문에 숨긴 공고 제목
+
+
+def passes(title, src, track=True):
     """제목 필터. keywords(하나라도), require(모두), exclude(하나라도 있으면 제외)."""
     kw = src.get("keywords") or []
     if kw and not any(k in title for k in kw):
@@ -75,6 +78,8 @@ def passes(title, src):
     if any(r not in title for r in src.get("require", [])):
         return False
     if any(x in title for x in src.get("exclude", [])):
+        if track:
+            HIDDEN.add(" ".join(title.split()))
         return False
     return True
 
@@ -678,6 +683,7 @@ def from_hash(src):
 
 
 def run_site(site, prev):
+    HIDDEN.clear()
     prev_items = (prev or {}).get("items", [])
     had_prev = bool(prev_items)
     merged = {i["id"]: i for i in prev_items}
@@ -722,6 +728,9 @@ def run_site(site, prev):
             errors.append(f"{src.get('url') or src.get('urls')} -> {ex}")
 
     # 제외 분야 제거(이미 쌓인 항목 포함). 페이지 변경 감지용 hash 항목은 그대로 둔다.
+    for it in fetched:
+        if EXCLUDE_TITLE.search(it.get("title") or ""):
+            HIDDEN.add(" ".join((it.get("title") or "").split()))
     fetched = [it for it in fetched if not EXCLUDE_TITLE.search(it.get("title") or "")]
     merged = {
         k: v for k, v in merged.items()
@@ -731,7 +740,7 @@ def run_site(site, prev):
     if filters:
         merged = {
             k: v for k, v in merged.items()
-            if k.startswith("hash:") or any(passes(v["title"], f) for f in filters)
+            if k.startswith("hash:") or any(passes(v["title"], f, track=False) for f in filters)
         }
 
     for it in fetched:
@@ -795,6 +804,8 @@ def run_site(site, prev):
         ),
         "errors": errors,
         "items": items,
+        # 찾았지만 제외 기준(환경영향·전기·(안) 의견수렴 등) 때문에 숨긴 공고. 화면에서 '관련 공고 없음' 이유를 보여 주려고 남긴다.
+        "hidden": sorted(h for h in HIDDEN if h not in {i["title"] for i in items})[:30],
     }
 
 

@@ -427,7 +427,8 @@
             "결과",
             "수행실적평가서"
           ],
-          "verify": false
+          "verify": false,
+          "runner": "local"
         }
       ],
       "url": "https://sido.jeonnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchList&flag=gosiGL&svp=Y&sido=&gosiGbn=A",
@@ -812,7 +813,8 @@
             "수행실적평가서"
           ],
           "link_regex": "boardView\\.do\\?seq=\\d+",
-          "verify": false
+          "verify": false,
+          "runner": "local"
         },
         {
           "type": "citynet",
@@ -834,7 +836,8 @@
             "수행실적평가서",
             "광주광역시"
           ],
-          "verify": false
+          "verify": false,
+          "runner": "local"
         }
       ],
       "url": "https://www.jeonnam.go.kr/J0203/boardList.do?menuId=jeonnam0203000000",
@@ -904,7 +907,8 @@
             "수행실적평가서",
             "용역)",
             "공사)"
-          ]
+          ],
+          "runner": "local"
         }
       ],
       "seed": [
@@ -1039,9 +1043,35 @@
       "name": "서울주택도시공사(SH)",
       "group": "공사·공기업",
       "home": "https://www.i-sh.co.kr",
-      "url": "https://www.i-sh.co.kr",
-      "note": "자체 게시판에서 기준 공고를 찾지 못해(입찰공고는 공고일 7일 단위 조회만 가능) 링크만 제공",
-      "sources": []
+      "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/list.do?multi_itm_seqs=1,2,4,8,16,32,64,128,256,512,1024",
+      "note": "SH소식 > 공고 및 공지(제목 '평가기준' 검색). 소방시설 설계·건설사업관리 등 용역별 사업수행능력 세부평가기준 공고가 올라옴. 입찰공고 게시판은 공고일 7일 단위 조회만 가능해 이 게시판으로 확인 / 2026-12-22 확인해 수집 설정 추가. 게시판에서 확인된 도시계획·단지 분야 기준 공고는 아직 없음",
+      "sources": [
+        {
+          "type": "onclick_rows",
+          "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/list.do?page={page}&multi_itm_seq=0&multi_itm_seqsStr=1,2,4,8,16,32,64,128,256,512,1024&notType1=0&srchTp=0&srchWord=%ED%8F%89%EA%B0%80%EA%B8%B0%EC%A4%80",
+          "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/list.do?multi_itm_seqs=1,2,4,8,16,32,64,128,256,512,1024",
+          "link_tpl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq={id}",
+          "row_selector": "table tbody tr",
+          "title_selector": "td a",
+          "pages": 2,
+          "keywords": [
+            "평가기준"
+          ],
+          "require": [
+            "평가기준"
+          ],
+          "exclude": [
+            "(안)",
+            "의견수렴",
+            "의견청취",
+            "면접",
+            "업무중복도",
+            "결과",
+            "수행실적평가서"
+          ],
+          "runner": "local"
+        }
+      ]
     },
     {
       "id": "org-ih",
@@ -1173,7 +1203,8 @@
           "keywords": [
             "평가기준"
           ],
-          "link_regex": "brdIdx=\\d+"
+          "link_regex": "brdIdx=\\d+",
+          "runner": "local"
         },
         {
           "type": "links",
@@ -1181,7 +1212,8 @@
           "keywords": [
             "사업수행능력"
           ],
-          "link_regex": "brdIdx=\\d+"
+          "link_regex": "brdIdx=\\d+",
+          "runner": "local"
         },
         {
           "type": "links",
@@ -1189,7 +1221,8 @@
           "keywords": [
             "사업수행능력"
           ],
-          "link_regex": "brdIdx=\\d+"
+          "link_regex": "brdIdx=\\d+",
+          "runner": "local"
         }
       ]
     },

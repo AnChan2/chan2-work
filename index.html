@@ -50,6 +50,7 @@ h2{margin:0 0 6px;font-size:1.3rem;letter-spacing:-.03em;font-weight:800}
 .row .t{font-size:1.04rem;font-weight:650;line-height:1.5;letter-spacing:-.01em}
 .row .d{font-size:.84rem;color:var(--gray);margin-top:3px;font-variant-numeric:tabular-nums}
 .empty{padding:20px 0;color:var(--gray)}
+.hid{margin:8px 0 4px;color:var(--gray);font-size:.88rem}.hid summary{cursor:pointer;padding:4px 0}.hid ul{margin:6px 0 0;padding-left:18px}.hid li{margin:3px 0;line-height:1.45}
 .textbtn{margin-top:6px;min-height:44px;border:0;background:none;color:var(--gray);font-weight:600;cursor:pointer;padding:0}
 .textbtn:hover{color:var(--ink)}
 .morebtn{display:block;width:100%;margin-top:12px;min-height:48px;border:0;border-radius:12px;background:var(--fill);font-weight:700;cursor:pointer;color:var(--ink2)}
@@ -91,6 +92,7 @@ details[open] .chev{transform:rotate(180deg)}
 .org .ft a{color:var(--blue);font-weight:650;text-decoration:none}
 .org .ft a:hover{text-decoration:underline}
 .nb:empty{display:none}
+.yr h4{margin:14px 0 4px;font-size:.85rem;color:var(--gray);font-weight:700}.yr h4 span{color:var(--ink2);font-weight:500;margin-left:4px}
 .pastnote{margin:14px 0 0;color:var(--gray);font-size:.9rem}
 .tabs .pastTab{opacity:.9}
 .xs{display:none}.xo .xs{display:grid}
@@ -163,7 +165,7 @@ details[open] .chev{transform:rotate(180deg)}
 
 <script>
 const GROUPS=["국토교통부","광역지자체","공사·공기업"];
-const STATUS={ok:["정상",""],partial:["일부만 확인",'mid'],empty:["공고 없음",""],error:["확인 못 했어요",'bad'],stale:["접속이 안 돼요",'mid'],pending:["준비 중",""]};
+const STATUS={ok:["정상",""],partial:["일부만 확인",'mid'],empty:["관련 공고 없음",""],error:["확인 못 했어요",'bad'],stale:["접속이 안 돼요",'mid'],pending:["준비 중",""]};
 const BAD=new Set(["error","stale","partial"]);
 const CH='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -173,7 +175,7 @@ const isNew=(i)=>!i.baseline&&i.first_seen&&(state.now-Date.parse(i.first_seen+"
 const fd=d=>d?d.replace(/-/g,"."):"날짜 없음";
 function fmtT(s){const m=/(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(s||"");return m?`${+m[2]}월 ${+m[3]}일 ${m[4]}:${m[5]}`:"-"}
 async function load(){try{const r=await fetch("data.json",{cache:"no-store"});if(!r.ok)throw 0;const d=await r.json();if(!d||!d.sites)throw 0;return d}catch(e){state.sample=true;return sampleData()}}
-const EXCL= /환경\s*영향|감리|건설\s*사업\s*관리|도로|상\W?하수도|하수|상수도|수자원|교통(?!부)|조경/;
+const EXCL= /환경\s*영향|감리|건설\s*사업\s*관리|도로|상\W?하수도|하수|상수도|수자원|교통(?!부)|조경|하천|비행장|공원|안전\s*점검|안전\s*진단|성능\s*평가|항만|터널\s*운영\s*관리|급경사지|(?<!이)전기|정보\s*통신|궤도|철도|건축\s*설계|업무\s*여유도/;
 const PAST="과거 자료";
 function cutoff(){ // 서울 시간 기준 오늘에서 3년 전 날짜(YYYY-MM-DD)
   const t=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(state.now));
@@ -228,16 +230,22 @@ function renderList(S){
   const oldN=S.reduce((a,s)=>a+s.old.length,0);
   document.getElementById("list").innerHTML=(out||`<p class="empty">조건에 맞는 기관이 없어요. 검색어나 필터를 바꿔 보세요.</p>`)+(oldN?`<button class="morebtn" type="button" data-g="${PAST}" style="margin-top:20px">3년이 지난 ${PAST} ${oldN}건 보기</button>`:"");
 }
+function byYear(items,li){
+  const g={};items.forEach(i=>{const y=(i.date||"").slice(0,4)||"날짜 없음";(g[y]=g[y]||[]).push(i)});
+  return Object.keys(g).sort().reverse().map(y=>`<div class="yr"><h4>${y==="날짜 없음"?y:y+"년"} <span>${g[y].length}건</span></h4><ul>${g[y].map(i=>li(i,false)).join("")}</ul></div>`).join("");
+}
 function org(s,q){
   const [lab,cl]=STATUS[s.status]||[s.status,""];
   const K=(s._k||"")+s.name;const nameHit=s.name.toLowerCase().includes(q);
   const items=q&&!nameHit?s.items.filter(i=>(i.title||"").toLowerCase().includes(q)):s.items;
   const open=state.open.has(K)||(q&&items.length&&!nameHit),all=state.all.has(K);
   const li=(i,x)=>`<li class="${x?"xs":""}"><time>${fd(i.date)}</time><a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">${isNew(i)?'<span class="n">새</span>':""}${esc(i.title)}</a></li>`;
-  const why=s.status==="error"?`<p class="why">이번 확인에서 자료를 가져오지 못했어요.${s.errors&&s.errors[0]?" ("+esc(String(s.errors[0]).slice(0,80))+")":""} 원본 페이지에서 직접 확인해 주세요.</p>`:s.status==="stale"?`<p class="why">기관 사이트에 접속하지 못해서 이전에 모은 공고를 보여 드려요.</p>`:s.status==="partial"?`<p class="why">일부 게시판만 확인했어요. 빠진 공고가 있을 수 있어요.</p>`:s.status==="pending"?`<p class="why">아직 자동 수집을 준비하고 있어요. 원본 페이지에서 직접 확인해 주세요.</p>`:"";
+  const hid=Array.isArray(s.hidden)?s.hidden:[];
+  const why=s.status==="error"?`<p class="why">이번 확인에서 자료를 가져오지 못했어요.${s.errors&&s.errors[0]?" ("+esc(String(s.errors[0]).slice(0,80))+")":""} 원본 페이지에서 직접 확인해 주세요.</p>`:s.status==="stale"?`<p class="why">기관 사이트에 접속하지 못해서 이전에 모은 공고를 보여 드려요.</p>`:s.status==="partial"?`<p class="why">일부 게시판만 확인했어요. 빠진 공고가 있을 수 있어요.</p>`:s.status==="pending"?`<p class="why">아직 자동 수집을 준비하고 있어요. 원본 페이지에서 직접 확인해 주세요.</p>`:s.status==="empty"?(hid.length?`<p class="why">제목 검색에서 ${hid.length}건이 나왔지만 모두 제외 기준(환경영향·전기·건설사업관리·(안) 의견수렴 등)에 해당해서 숨겼어요.</p>`:Array.isArray(s.hidden)?`<p class="why">이 기관 게시판에서 관련 공고가 검색되지 않았어요. 새로 올라오면 알려 드릴게요.</p>`:`<p class="why">제외 기준을 적용하고 나니 보여 드릴 공고가 없어요. 다음 수집부터 이유를 자세히 보여 드려요.</p>`):"";
+  const hidBox=hid.length?`<details class="hid"><summary>제외 기준으로 숨긴 공고 ${hid.length}건 보기</summary><ul>${hid.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:"";
   return `<details class="org ${all?"xo":""}" data-n="${esc(K)}" ${open?"open":""}><summary><span class="nm">${esc(s.name)}</span>${s.items[0]?`<span class="lt"><time>${fd(s.items[0].date)}</time>${esc(s.items[0].title)}</span>`:`<span class="lt"></span>`}<span class="nb">${s.nw.length?"새 "+s.nw.length:""}</span><span class="st ${cl}">${s.items.length&&!cl?s.items.length+"건":(!s.items.length&&s.old&&s.old.length&&!cl?"3년 내 없음":esc(lab))}</span>${CH}</summary>
-   <div class="in">${why}${items.length?`<ul>${items.slice(0,5).map(i=>li(i,false)).join("")}${items.slice(5).map(i=>li(i,true)).join("")}</ul>`:""}
-   <div class="ft">${items.length>5?`<button type="button" class="textbtn" data-all="${esc(K)}">${all?"접기":`전체 ${items.length}건 보기`}</button>`:""}<span>${esc(fmtT(s.checked_at))} 확인</span>${s.url&&s.url!=="#"?`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">원본 페이지</a>`:""}</div></div></details>`;
+   <div class="in">${why}${hidBox}${s._k&&items.length?byYear(items,li):""}${!s._k&&items.length?`<ul>${items.slice(0,5).map(i=>li(i,false)).join("")}${items.slice(5).map(i=>li(i,true)).join("")}</ul>`:""}
+   <div class="ft">${!s._k&&items.length>5?`<button type="button" class="textbtn" data-all="${esc(K)}">${all?"접기":`전체 ${items.length}건 보기`}</button>`:""}<span>${esc(fmtT(s.checked_at))} 확인</span>${s.url&&s.url!=="#"?`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">원본 페이지</a>`:""}</div></div></details>`;
 }
 const mq=window.matchMedia("(min-width:1024px)");
 function placeCtl(){const c=document.getElementById("ctl");(mq.matches?document.getElementById("slotSide"):document.getElementById("slotMain")).appendChild(c)}
