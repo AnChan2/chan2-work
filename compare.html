@@ -72,13 +72,15 @@ table.cmp tbody tr:hover td:not(.d):not(.m){background:#1A1B20}
 .legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
 .pend{margin:14px 0 0;color:var(--gray);font-size:.88rem}
 .pend .chip{display:inline-block;margin:2px 4px 2px 0;padding:1px 10px;border-radius:999px;border:1px solid #3A3C44;font-size:.8rem}
+.chg{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--blue);color:#101114;font-size:.68rem;font-weight:900;vertical-align:1px;white-space:nowrap}
+.chgbox{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:10px;background:var(--card);font-size:.88rem}.chgbox b{font-weight:900}.chgbox ul{margin:6px 0 0;padding-left:18px;color:var(--ink2)}.chgbox li{margin:2px 0}
 .load-err{color:var(--gray);padding:24px}
 @media(max-width:700px){.col{padding:0 20px}h1{font-size:1.55rem}table.cmp .rowh{min-width:130px;max-width:130px}table.cmp .pts{left:130px}.btn.printbtn{display:none}}
 @page{size:A4 landscape;margin:6mm}
 @media print{
   :root{--card:#fff;--bg:#fff;--fill:#eee;--ink:#000;--ink2:#222;--gray:#444;--dim:#222;--line:#999;--line2:#ccc;--blue:#c2410c;--hi:#c2410c;--diff:#ffe9d6}
   body{font-size:7pt;line-height:1.35}
-  .bar,.tools,.regsbox,.skip,.legend{display:none!important}
+  .bar,.tools,.regsbox,.skip,.legend,.chgbox{display:none!important}
   .col,main.col{padding:0!important;max-width:none}
   h1{font-size:12pt}.note{font-size:7pt;max-width:none}h2{font-size:9pt;margin:8px 0 2px}.sub{font-size:6.5pt;margin:0 0 3px;max-width:none}
   .wrap{overflow:visible!important;max-height:none!important;border:0;border-radius:0}
@@ -120,6 +122,8 @@ table.cmp tbody tr:hover td:not(.d):not(.m){background:#1A1B20}
     <div class="regs" id="regs"></div>
   </details>
 
+  <div class="chgbox" id="chg" hidden></div>
+
   <h2 id="h1x">1. 평가항목별 배점과 만점 기준</h2>
   <p class="sub" id="note1"></p>
   <div class="wrap" id="tbl1" tabindex="0" aria-labelledby="h1x"><p class="load-err">불러오는 중…</p></div>
@@ -147,6 +151,9 @@ function render(){
   document.getElementById("regCnt").textContent=SHOW.size+"곳 선택됨";
   if(!regs.length){document.getElementById("tbl1").innerHTML="<p class='load-err'>위에서 비교할 기관을 하나 이상 선택해 주세요.</p>";document.getElementById("tbl").innerHTML="";return}
   const sum=document.getElementById("sum").checked,onlyDiff=document.getElementById("onlyDiff").checked;
+  const CHG={};(D.changes||[]).slice().sort((a,b)=>String(a.date).localeCompare(String(b.date))).forEach(c=>{if((Date.now()-Date.parse(c.date))/864e5<=90)CHG[c.region+"|"+c.item]=c});
+  const cl=Object.values(CHG).sort((a,b)=>String(b.date).localeCompare(String(a.date))),cb=document.getElementById("chg");
+  if(cl.length){cb.hidden=false;cb.innerHTML="<b>최근 90일 안에 바뀐 기준 "+cl.length+"건</b><ul>"+cl.map(c=>"<li>"+esc(String(c.date).replace(/-/g,"."))+" · "+esc(hd(c.region))+" · "+esc(c.item)+": "+esc(c.old)+" → "+esc(c.new)+"</li>").join("")+"</ul>"}else{cb.hidden=true;cb.innerHTML=""}
   let h="<table class='cmp'>"+head(regs,true)+"<tbody>",g="",buf="",rows=0;
   const flush=()=>{if(rows)h+=buf;buf="";rows=0};
   for(const it of D.items||[]){
@@ -158,11 +165,14 @@ function render(){
     if(onlyDiff&&same)continue;
     if(it.group!==g){flush();g=it.group;buf+="<tr class='grp'><th colspan='"+(regs.length+2)+"' scope='colgroup'>"+esc(g)+"</th></tr>"}
     buf+="<tr><th class='rowh' scope='row'>"+esc(it.label)+"</th><td class='pts' style='border-left:0'>"+esc(it.pts)+"</td>"+t.map(x=>{
-      const tip=x.sm&&x.full&&x.full!==x.txt?" title='"+esc(x.full)+"'":"";
-      if(x.r===MOLIT)return "<td class='m"+(x.sm?" sm":"")+"'"+tip+">"+esc(x.txt)+"</td>";
+      const cg=CHG[x.r+"|"+it.label];
+      const tt=(cg?"이전: "+cg.old+" → 지금: "+cg.new+"\n":"")+(x.sm&&x.full&&x.full!==x.txt?x.full:"");
+      const tip=tt?" title='"+esc(tt)+"'":"";
+      const bd=cg?"<span class='chg'>변경 "+esc(String(cg.date).slice(5).replace("-","."))+"</span>":"";
+      if(x.r===MOLIT)return "<td class='m"+(x.sm?" sm":"")+"'"+tip+">"+esc(x.txt)+bd+"</td>";
       if(none(x.txt))return "<td class='n'>자료 없음</td>";
       const d=maj!==null&&x.txt!==maj;
-      return "<td class='"+(d?"d ":"")+(x.sm?"sm":"")+"'"+tip+">"+esc(x.txt)+"</td>"}).join("")+"</tr>";
+      return "<td class='"+(d?"d ":"")+(x.sm?"sm":"")+"'"+tip+">"+esc(x.txt)+bd+"</td>"}).join("")+"</tr>";
     rows++;
   }
   flush();
